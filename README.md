@@ -208,10 +208,6 @@ No install and no build step.
 2. Open it in a modern browser (Chrome, Edge or Firefox).
 3. Click in and put on headphones. 🎧
 
-**GitHub Pages:**
-1. In *Settings → Pages*, choose the `main` branch and the `/ (root)` folder.
-2. The game will be playable at `https://<user>.github.io/<repo>/`.
-
 > If pointer lock is blocked (e.g. inside an embedded iframe), the game switches to edge-of-screen camera turning.
 
 ### Controls
