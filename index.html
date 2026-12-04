@@ -420,6 +420,54 @@ kbd{font-family:inherit;font-size:.85em;border:1px solid #6a5f50;padding:0 4px;c
 #menu.sub .mlogo{width:min(340px,26vw);margin:-90px 0 -10px -50px}
 .msheet{margin-top:76px;padding-top:34px!important;padding-bottom:28px!important}.msheet .msub{margin:6px 0 22px!important}.msheet .mi{padding-top:6px;padding-bottom:6px}
 .slogo{width:min(520px,60vw);margin-bottom:18px;filter:drop-shadow(0 10px 20px rgba(0,0,0,.8))}
+
+#mg.dlgm{align-items:flex-end;padding-bottom:6vh}
+#mg.dlgm .mgbox{width:min(780px,92vw);text-align:left;padding:16px 22px}
+.dlgn{font-weight:bold;letter-spacing:.14em;font-size:12px;margin-bottom:6px;text-transform:uppercase;color:#7a1208}
+.dlgt{font-size:17px;line-height:1.55}
+.dlgo{margin-top:12px;display:flex;flex-direction:column;gap:6px}
+.dlgb{padding:7px 10px;border:1px solid rgba(70,40,25,.4);cursor:pointer;background:rgba(255,250,235,.3)}
+.dlgb:hover{background:rgba(140,30,15,.15);border-color:#7a1208}
+.dlgh{margin-top:10px;font-size:11px;opacity:.55;text-align:right}
+.jwrap{max-height:60vh;overflow:auto;text-align:left;padding-right:6px}
+.jgrp{margin:14px 0 6px;font-weight:bold;letter-spacing:.14em;border-bottom:1px solid rgba(70,40,25,.45);color:#7a1208}
+.jgrp small{opacity:.6;font-weight:normal}
+.jent{padding:7px 2px;font-size:14px;line-height:1.45;border-bottom:1px dashed rgba(70,40,25,.25)}
+.jno{opacity:.35;letter-spacing:.3em}
+.ckh{position:relative;height:22px;margin:6px 0;border:1px solid #3a2a22;background-image:none!important;background:linear-gradient(90deg,#2a3a6a 0,#2a3a6a 40%,#2f6a2f 40%,#2f6a2f 70%,#7a2a14 70%)}
+#ckz{position:absolute;top:0;bottom:0;left:40%;width:30%;background:rgba(90,220,90,.45)!important;border-left:2px solid #2a6a2a;border-right:2px solid #2a6a2a}
+#ckm{position:absolute;top:-4px;bottom:-4px;width:4px;margin-left:-2px;background:#fff;box-shadow:0 0 6px #fff}
+.tbar{height:4px!important;opacity:.7}
+#mg.bigm .mgbox{width:min(920px,95vw);text-align:left;padding:14px 16px}
+.bbar{display:flex;gap:8px;align-items:center;background:#d8d4cc;padding:6px 8px;border:1px solid #888;color:#111}
+.bbar input{flex:1;font:15px Tahoma,Verdana,sans-serif;padding:5px 8px;border:1px solid #777;background:#fff;color:#111;cursor:text}
+.bbar button,.bpage button{font:bold 12px Tahoma,sans-serif;padding:5px 12px;border:1px solid #555;background:#ece9e2;color:#111;cursor:pointer}
+.bback{display:inline-block;transform:scaleX(-1);cursor:pointer;color:#333;padding:0 4px}
+.bchips{display:flex;flex-wrap:wrap;gap:5px;margin:7px 0}
+.bchip{font:12px Tahoma,sans-serif;padding:2px 9px;border:1px solid #6a4a2a;color:#2a1a10;background:rgba(255,250,235,.45);cursor:pointer;border-radius:10px}
+.bchip:hover{background:rgba(140,30,15,.15)}
+.bbody{background:#f4f2ee;color:#1a1a1a;font:14px/1.5 Tahoma,Verdana,sans-serif;min-height:240px;max-height:56vh;overflow:auto;padding:10px 14px;border:1px solid #888}
+.bres{padding:8px 4px;border-bottom:1px solid #ddd;cursor:pointer}
+.bres b{color:#1a0dab;text-decoration:underline}
+.bres:hover{background:#e8e6f4}
+.burl{color:#0a6a20;font-size:12px}
+.bpage h3{margin:4px 0 8px;font:bold 19px Georgia,serif;color:#222}
+.bpage p{margin:6px 0}
+.bpage input{font:14px Tahoma;padding:4px 6px;border:1px solid #777;background:#fff;color:#111;cursor:text}
+.bhome{text-align:center;padding-top:40px}
+.blogo{font:bold italic 44px Georgia,serif;color:#2a4a8a;letter-spacing:-1px}
+.bhint{color:#8a5a00;font-style:italic}.berr{color:#b00}
+.fpost{border:1px solid #bbb;background:#fff;padding:8px 10px;margin:8px 0;font-size:13px}
+.fpost.pm{background:#fff6e0;border-color:#d8b060}
+.fmap{background:#efe4c8;border:1px solid #a89060;margin:6px 0;max-width:420px}
+.fmap svg{display:block;width:100%;height:auto;font-family:Georgia,serif}
+#dash{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);z-index:12;font:bold 15px 'Courier New',monospace;color:#9fe0a0;background:rgba(0,0,0,.55);padding:6px 16px;border:1px solid #2a4a2a;letter-spacing:.08em;text-shadow:0 0 6px #4f4;pointer-events:none}
+#dash small{color:#d8c060;text-shadow:none;margin-left:14px;font-weight:normal}
+#c2fl{position:fixed;inset:0;background:#fff;opacity:0;pointer-events:none;z-index:45}
+.ncard.c2card .nnum{font-size:15px}
+#jrnM{position:fixed;inset:0;z-index:60;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,.65)}
+#jrnM.hidden{display:none}
+#jrnM .mgbox{width:min(660px,92vw);text-align:left}
 </style>
 </head>
 <body>
@@ -511,6 +559,8 @@ kbd{font-family:inherit;font-size:.85em;border:1px solid #6a5f50;padding:0 4px;c
    <div class="mi ncard" data-act="n2"><div class="nnum">II.</div><div><div class="nt">SZILVESZTER</div><div class="nd">2026. DECEMBER 31. · 14:30</div><div class="nde">A szobádban, a gép előtt adminkodsz hajnali háromig. Anya, apa, a kutyák és a telefon: mind figyelmet követelnek.</div><div class="nst" id="nst2"></div></div></div>
    <div class="mi ncard" data-act="n3"><div class="nnum">III.</div><div><div class="nt">UTÓHANG</div><div class="nd">2027. JANUÁR 1. · 18:30</div><div class="nde">A maradék petárdáktól a kutyák kitörtek. Zseblámpával és füttyel keresd meg őket a ködös kiskertekben. Nem vagy egyedül odakint, és ő tudja, hol laksz.</div><div class="nst" id="nst3"></div></div></div>
    <div class="mi ncard n4card locked" data-act="n4" id="n4card"><div class="nnum">IV.</div><div><div class="nt" id="n4t">???</div><div class="nd" id="n4d">2027. JANUÁR 2. · ??:??</div><div class="nde" id="n4de"></div><div class="nst" id="nst4"></div></div></div>
+   <div class="mi ncard c2card locked" data-act="c2" id="c2card"><div class="nnum">II.F</div><div><div class="nt">II. FEJEZET · NINCS OTT</div><div class="nd">2027. JANUÁR 3. · VASÁRNAP DÉLUTÁN</div><div class="nde" id="c2de">Szabadon bejárható utca, a géped, és egy húszéves eltűnés. Kérdezd ki a szomszédokat, keress rá a neten, aztán vezess fel a Hollókői kőfejtőhöz. Ki az a „nincs_ott”?</div><div class="nst" id="nstc2"></div></div></div>
+   <div class="mi ncard" data-act="journal"><div class="nnum"><i data-ic="glass"></i></div><div><div class="nt">NAPLÓ</div><div class="nd" id="jrnD">0 / 22 nyom</div><div class="nde">Az összegyűjtött nyomok, levelek és feljegyzések. Játék közben: <b>J</b></div></div></div>
   </div>
   <div class="mfoot"><div class="mi" data-act="back"><i data-ic="arrowL"></i> VISSZA</div></div>
  </div></div>
@@ -583,6 +633,7 @@ kbd{font-family:inherit;font-size:.85em;border:1px solid #6a5f50;padding:0 4px;c
  <div id="rec"></div><div id="ver">v1.2 · PS1 HORROR · 2026</div>
  <div class="mhelp">↑↓ navigálás · ←→ állítás · ENTER kiválaszt · ESC vissza</div>
 </div>
+<div id="dash" class="hidden"><span id="dashV">0</span> km/h<small id="dashR">RÁDIÓ: recsegés</small></div>
 <div id="card"><div class="c1">2026. DECEMBER 31.</div><div class="c2">CSÜTÖRTÖK · 14:30</div><div class="c3">Mindenki bulizik. Te nem.</div></div>
 <div id="fps" class="hidden"></div>
 
@@ -614,7 +665,7 @@ if(!REC.n)REC.n={1:{won:0,best:0},2:{won:REC.wins||0,best:REC.best||0},3:{won:0,
 if(!REC.n[4])REC.n[4]={won:0,best:0};
 function saveSet(){try{localStorage.setItem(SKEY,JSON.stringify(SET));}catch(e){}}
 function saveRec(){try{localStorage.setItem(RKEY,JSON.stringify(REC));}catch(e){}}
-var ARC_ON=false,H1_NOCP=false;const DF=()=>ARC_ON?1:([1,1,0.72][SET.diff]||1);
+var ARC_ON=false,H1_NOCP=false,SKIPD31=false;const DF=()=>ARC_ON?1:([1,1,0.72][SET.diff]||1);
 const pct=v=>Math.round(v*100)+'%',ONOFF=[[true,'BE'],[false,'KI']];
 const SCHEMA={
  kep:[
@@ -1175,7 +1226,7 @@ function sub(t,d=4.5,fromQ){if(t){if(!SET.subs)return;if(!SET.cues&&t.indexOf('<
  if(t){const L=t.replace(/<[^>]+>/g,'').length;SUBQ.cur={t,age:0,min:Math.min(d,1.6+L/16)};}else{SUBQ.q=[];SUBQ.cur=null;}
  e.innerHTML=t;G.subT=d;e.style.opacity=t?1:0;}
 function toast(t,col='#ddd'){const d=document.createElement('div');d.innerHTML=tok(t);d.style.color=col;$('#toast').appendChild(d);setTimeout(()=>d.remove(),3400);while($('#toast').children.length>4)$('#toast').firstChild.remove();}
-function showRoomUI(on){const play=G.state==='play',n2=!G.mode||G.mode==='n2';$('#hud').classList.toggle('hidden',!play);$('#chaosWrap').classList.toggle('hidden',!(play&&n2));['#arrowL','#arrowR','#arrowB'].forEach(s=>$(s).classList.toggle('hidden',!(on&&play&&n2&&G.ui==='room')));$('#hud2').classList.toggle('hidden',!(play&&!n2));$('#xh').classList.toggle('hidden',!(play&&(G.mode==='n3'||G.mode==='h1')));$('#lbBtn').classList.toggle('hidden',!(play&&G.mode==='n1'));}
+function showRoomUI(on){const play=G.state==='play',n2=!G.mode||G.mode==='n2';$('#hud').classList.toggle('hidden',!play);$('#chaosWrap').classList.toggle('hidden',!(play&&n2));['#arrowL','#arrowR','#arrowB'].forEach(s=>$(s).classList.toggle('hidden',!(on&&play&&n2&&G.ui==='room')));$('#hud2').classList.toggle('hidden',!(play&&!n2));$('#xh').classList.toggle('hidden',!(play&&(G.mode==='n3'||G.mode==='h1'||(G.mode==='fr'&&G.fr&&!G.fr.car))));$('#lbBtn').classList.toggle('hidden',!(play&&G.mode==='n1'));}
 function flav(k){if(k==='p1'){ACH.p1=(ACH.p1||0)+1;saveAch();if(ACH.p1>=5)ach('poster');}sub('<i>'+pick(FLAV[k])+'</i>',3.5);S.click();}
 function addChaos(v){G.chaos=clamp(G.chaos+v,0,100);}
 
@@ -1281,7 +1332,7 @@ function phReply(n,i){const P=G.ph;const pd=P.pend[n];if(!pd)return;const o=pd.o
  setTimeout(()=>{if(G.state!=='play')return;if(o.g){P.th[n].push({me:false,t:pick(PH_OK)});}else{P.th[n].push({me:false,t:pick(PH_ANGRY)});momTrigger(rnd(3,6));}P.dirty=true;S.buzz(panOf([-0.38,0.77,-1.42]));},1200);P.dirty=true;}
 function phUpd(dt){
  const P=G.ph;
- if(G.gm>=880&&G.gm<1575){P.next-=dt;if(P.next<=0){P.next=lerp(36,19,G.p)*rnd(0.8,1.25)*DF()*AF('msg');phEvent();}}
+ if(G.gm>=880&&G.gm<1575){P.next-=dt;if(P.next<=0){P.next=lerp(36,19,G.p)*rnd(0.8,1.25)*DF()*AF('msg')/n2PhoneF();phEvent();}}
  for(const n in P.pend){if(G.rt>P.pend[n].dl){delete P.pend[n];P.dirty=true;handleIgnore(n,0.8);}}
  P.bz-=dt;if(P.bz<=0){P.bz=8;if(Object.keys(P.pend).length)S.buzz(panOf([-0.38,0.77,-1.42]));}
  const c=P.call;
@@ -1374,7 +1425,7 @@ function dadUpd(dt){
 }
 
 /* ================= DOGS ================= */
-function dogsRelease(){const D=G.dogs;D.out=true;D.ret=false;D.base=lerp(40,25,G.p)*DF()*AF('dogs')*(storyF().virsli==='home'?1.15:1);D.timer=D.base;D.bark=0.3;
+function dogsRelease(){const D=G.dogs;D.out=true;D.ret=false;D.base=lerp(40,25,G.p)*DF()*AF('dogs')*(storyF().virsli==='home'?1.15:1)*n2DogF();D.timer=D.base;D.bark=0.3;
  D.list.forEach(o=>{o.tx=rnd(-4,5);o.tz=rnd(4,14);});sub('<i>*nyikorog a kennel ajtaja… a kutyák ugatnak!*</i>',3.5);}
 function callDogs(){const D=G.dogs;D.ret=true;D.list.forEach((o,i)=>{o.tx=DOGS[i].home[0];o.tz=DOGS[i].home[1];});
  sub('<b>Te:</b> <i>(kihajolsz az ablakon)</i> Bodri! Morzsa! Befelé, de gyorsan!',3);tone({f:1800,f2:2400,dur:.25,g:.08});tone({f:2400,f2:1700,dur:.3,g:.08,delay:.28});}
@@ -1398,6 +1449,7 @@ function dogsUpd(dt){
 /* ================= FIREWORKS ================= */
 /* ================= HOTSPOTS ================= */
 const HOT=[
+ {v:[0],b:()=>[0.57,0.74,-1.66,0.9,0.95,-1.5],l:()=>'[[zzz]] Animal energiaital ('+(G.cans||0)+' db)',c:()=>drinkAnimal(),cond:()=>G.cans>0,pri:2},
  {v:[0],b:()=>[-0.36,0.85,-1.86,0.36,1.3,-1.7],l:'Számítógép',c:()=>openPC()},
  {v:[0],b:()=>[-0.46,0.74,-1.53,-0.3,0.82,-1.3],l:()=>'Telefon'+(phAlert()?' (!)':''),c:()=>openPhone(),pri:1},
  {v:[0,3],b:()=>[-0.93,0.76,-1.96,-0.69,1.23,-1.49],l:'Gépház',c:()=>flav('pc')},
@@ -1440,22 +1492,24 @@ $('#arrowL').addEventListener('click',()=>turn(-1));$('#arrowR').addEventListene
 const CUR={x:-50,y:-50,hot:false,el:null};const CURHOT='button,.arrow,.tab,.pcx,.ban,.phbtn,.thr,.ppb,.chopt,.mgb,.ctab,.camx,.fb,.phb,.bda,.kpg b,.wb,.arr,#csTable button,#lbBtn,.phh span,#ramC,#bdc,#pcStart,.lpin,.mi,.ropts button,.copts button,.cbtns button,[data-k],.note';
 addEventListener('mousemove',e=>{CUR.x=e.clientX;CUR.y=e.clientY;CUR.hot=!!(e.target&&e.target.closest&&e.target!==cv&&e.target.closest(CURHOT));G.mx=e.clientX/innerWidth;G.my=e.clientY/innerHeight;const hr=$('#holdRing');hr.style.left=e.clientX+'px';hr.style.top=e.clientY+'px';});
 cv.addEventListener('mousedown',e=>{if(e.button===0)MB.l=true;if(e.button===2)MB.r=true;if(G.state!=='play')return;
- if(G.mode==='n1'&&!G.mg&&!G.ch&&document.pointerLockElement!==cv&&!LOOKFB)tryLock();
+ if(G.mode==='n1'&&!G.mg&&!G.ch&&document.pointerLockElement!==cv)tryLock(true);
  if(G.mode==='ep'){if(e.button===0)epClick();return;}
  if(G.mode==='n4'){if(e.button===0)n4Click();return;}
- if(G.mode==='h1'){if(G.mg){if(document.pointerLockElement===cv&&G.mg.click&&e.button===0)G.mg.click({target:document.body});return;}if(G.h1.sit)return;if(document.pointerLockElement!==cv&&!LOOKFB){tryLock();return;}if(e.button===0)h1Interact();return;}
- if(G.mode==='n3'){if(G.mg){if(document.pointerLockElement===cv&&e.button===0)n3Interact();return;}if(document.pointerLockElement!==cv&&!LOOKFB){tryLock();return;}if(e.button===0)n3Interact();else if(e.button===2)n3Whistle();return;}
+ if(G.mode==='h1'){if(G.mg){if(document.pointerLockElement===cv&&G.mg.click&&e.button===0)G.mg.click({target:document.body});return;}if(G.h1.sit||G.h1.ui)return;if(document.pointerLockElement!==cv){tryLock(true);if(!LOOKFB)return;}if(e.button===0)h1Interact();return;}
+ if(G.mode==='n3'){if(G.mg){if(document.pointerLockElement===cv&&e.button===0)n3Interact();return;}if(document.pointerLockElement!==cv){tryLock(true);if(!LOOKFB)return;}if(e.button===0)n3Interact();else if(e.button===2)n3Whistle();return;}
+ if(G.mode==='fr'){frMouseDown(e);return;}
  if(G.mode!=='n2')return;
  if(e.button!==0||G.ui!=='room')return;const h=findHover();if(!h)return;if(h.hold){G.hold={h,t:0};}else h.c();});
 addEventListener('mousedown',e=>{if(e.button===0)MB.any=true;});
 addEventListener('mouseup',e=>{G.hold=null;if(e.button===0){MB.l=false;MB.any=false;}if(e.button===2)MB.r=false;if(G.n1)G.n1.lbHeld=false;});
 addEventListener('contextmenu',e=>{e.preventDefault();if(G.state==='play'&&G.mg&&(G.mg.esc||G.mg.close)&&!G.mg.grab){(G.mg.esc||G.mg.close).call(G.mg);return;}if(G.state==='play'&&G.mode==='n2')closeOv();if(G.state==='play'&&G.mode==='n4')n4Cam(false);});
-addEventListener('mousemove',e=>{if(document.pointerLockElement===cv&&G.mode==='n1'&&G.state==='play'){G.mx=clamp(G.mx+e.movementX/innerWidth*1.1,0,1);G.my=clamp(G.my+e.movementY/innerHeight*1.1,0,1);return;}
+addEventListener('mousemove',e=>{if(G.mode==='fr'&&G.fr&&G.state==='play'&&(document.pointerLockElement===cv||(LOOKFB&&!G.mg&&!G.ch))){G.fr.dyaw+=e.movementX;G.fr.dpitch+=e.movementY;return;}if(document.pointerLockElement===cv&&G.mode==='n1'&&G.state==='play'&&G.n1){const n=G.n1,s=0.0026*(0.6+0.8*(SET.parallax||1));n.lx=clamp((n.lx||0)+e.movementX*s,-1.45,1.45);n.ly=clamp((n.ly||0)+e.movementY*s*0.8,-0.55,0.5);return;}
  if(LOOKFB&&!document.pointerLockElement&&G.state==='play'&&!G.mg&&!G.ch){if(G.mode==='n3'&&G.n3&&!G.n3.locked){G.n3.dyaw+=e.movementX;G.n3.dpitch+=e.movementY;}else if(G.mode==='h1'&&G.h1&&!G.h1.sit&&!G.h1.lock){G.h1.dyaw+=e.movementX;G.h1.dpitch+=e.movementY;}}
  if(document.pointerLockElement===cv&&G.mode==='n3'&&G.n3&&G.state==='play'){G.n3.dyaw+=e.movementX;G.n3.dpitch+=e.movementY;}else if(document.pointerLockElement===cv&&G.mode==='h1'&&G.h1&&G.state==='play'){G.h1.dyaw+=e.movementX;G.h1.dpitch+=e.movementY;}});
 function softUnlock(){G.softT=performance.now();G.relock=true;if(document.pointerLockElement)document.exitPointerLock();}
-function tryLock(){try{const pr=cv.requestPointerLock();if(pr&&pr.catch)pr.catch(()=>{});}catch(e){}}
-document.addEventListener('pointerlockchange',()=>{if(document.pointerLockElement){G.relock=false;return;}if((G.rt||0)<1.5||G.mg||G.ch||(G.softT&&performance.now()-G.softT<1500))return;if(!document.pointerLockElement&&G.state==='play'&&G.mode==='h1'&&G.h1&&!G.mg&&!G.h1.sit&&!G.h1.lock&&G.h1.st!=='end')pauseGame();if(!document.pointerLockElement&&G.state==='play'&&G.mode==='n3'&&G.n3&&!G.n3.won)pauseGame();if(!document.pointerLockElement&&G.state==='play'&&G.mode==='n1'&&G.n1&&!G.n1.won)pauseGame();});
+var LOCKREQ={user:false,fails:0,t:0};
+function tryLock(user){const ua=navigator.userActivation;if(!user&&ua&&!ua.isActive)return;LOCKREQ.user=!!user;LOCKREQ.t=performance.now();try{const pr=cv.requestPointerLock();if(pr&&pr.catch)pr.catch(()=>{});}catch(e){}}
+document.addEventListener('pointerlockchange',()=>{if(document.pointerLockElement){G.relock=false;return;}if((G.rt||0)<1.5||G.mg||G.ch||(G.softT&&performance.now()-G.softT<1500))return;if(!document.pointerLockElement&&G.state==='play'&&G.mode==='h1'&&G.h1&&!G.mg&&!G.h1.sit&&!G.h1.lock&&G.h1.st!=='end')pauseGame();if(!document.pointerLockElement&&G.state==='play'&&G.mode==='n3'&&G.n3&&!G.n3.won)pauseGame();if(!document.pointerLockElement&&G.state==='play'&&G.mode==='n1'&&G.n1&&!G.n1.won)pauseGame();if(!document.pointerLockElement&&G.state==='play'&&G.mode==='fr'&&G.fr&&!G.fr.lock&&!G.fr.car)pauseGame();});
 $('#lbBtn').addEventListener('mousedown',e=>{if(G.n1)G.n1.lbHeld=true;e.stopPropagation();});
 addEventListener('keydown',e=>{
  const k=e.key.toLowerCase();
@@ -1463,6 +1517,7 @@ addEventListener('keydown',e=>{
  if(G.state==='menu'||G.state==='pause'){if(k.length===1){DEVBUF=(DEVBUF+k).slice(-9);if(DEVBUF==='developer'){DEV.on=true;DEVBUF='';renderDev();setPanel('dev');S.sel();toast('[DEV] fejlesztői mód','#9fd');return;}}menuKey(e,k);return;}
  if(G.state!=='play')return;
  if(G.mode!=='n2'){
+  if(G.mg&&G.mg.keyRaw&&G.mg.keyRaw(e))return;
   if(G.mode==='n4'&&G.ui==='cam'){if(k==='escape'||e.code==='KeyS'||e.code==='ArrowDown'){n4Cam(false);return;}if(['KeyA','ArrowLeft','KeyD','ArrowRight'].includes(e.code)){camTab(1-G.n4.camI);return;}}
   if(k==='escape'&&G.mg&&(G.mg.esc||G.mg.close)){(G.mg.esc||G.mg.close).call(G.mg);return;}
   if(k==='escape'||k==='p'){pauseGame();return;}
@@ -1472,7 +1527,8 @@ addEventListener('keydown',e=>{
   if(G.mode==='n1'){if(e.code==='KeyF'&&G.n1.items.lampa){G.n1.lamp=!G.n1.lamp;S.click();}}
   else if(G.mode==='n3'){if(e.code==='KeyF'&&!G.n3.noLamp){G.n3.lamp=!G.n3.lamp;S.click();}else if(e.code==='KeyQ')n3Whistle();else if(e.code==='KeyE')n3Interact();}
   else if(G.mode==='ep'){if(e.code==='KeyA'||e.code==='ArrowLeft')epTurn(-1);else if(e.code==='KeyD'||e.code==='ArrowRight')epTurn(1);else if(e.code==='KeyS'||e.code==='ArrowDown')epTurn(2);else if(e.code==='KeyE'||e.code==='Enter')epClick();}
-  else if(G.mode==='h1'){if(e.code==='KeyE'&&!e.repeat)h1Interact();else if(e.code==='KeyF'){G.h1.lamp=!G.h1.lamp;S.click();}}
+  else if(G.mode==='h1'){if(e.code==='KeyE'&&!e.repeat)h1Interact();else if(e.code==='KeyF'){G.h1.lamp=!G.h1.lamp;S.click();}else if(e.code==='KeyJ'&&(G.c2||G.d31))journalOpen();}
+  else if(G.mode==='fr'){frKey(e);}
   else if(G.mode==='n4'){if(e.code==='KeyA'||e.code==='ArrowLeft')turn(-1);else if(e.code==='KeyD'||e.code==='ArrowRight')turn(1);else if(e.code==='KeyS'||e.code==='ArrowDown')turn(2);else if((e.code==='KeyE'||e.code==='Enter')&&!e.repeat)n4Click();}
   return;}
  if(G.tut&&G.tut.on&&k==='enter'){tutEnd();return;}
@@ -1482,7 +1538,7 @@ addEventListener('keydown',e=>{
  if(k==='a'||k==='arrowleft')turn(-1);else if(k==='d'||k==='arrowright')turn(1);else if(k==='s'||k==='arrowdown')turn(2);});
 document.addEventListener('visibilitychange',()=>{if(document.hidden&&G.state==='play')pauseGame();});
 $('#splash').addEventListener('click',()=>splashGo());
-$('#ovB').addEventListener('click',()=>startNight(modeNum()));$('#winB').addEventListener('click',()=>startNight(modeNum()));
+$('#ovB').addEventListener('click',()=>{if(G.mode==='n2'&&!ARC_ON)SKIPD31=true;startNight(modeNum());});$('#winB').addEventListener('click',()=>startNight(modeNum()));
 $('#ovM').addEventListener('click',()=>toMenu());$('#ovC').addEventListener('click',()=>cpGo(CP));$('#winM').addEventListener('click',()=>toMenu());
 $('#winN').addEventListener('click',e=>startNight(+e.currentTarget.dataset.k));
 
@@ -1523,6 +1579,7 @@ function menuAct(a){
  if(a==='new'){S.sel();storyPanel();setPanel('nights');}
  else if(a==='arc'){if(storyDone()||RUN.devUnl){S.sel();renderArc();setPanel('arc');renderArc();}else{S.err();toast('[[lock]] Az ARCADE mód a történet befejezése után nyílik meg.','#e0a090');}}
  else if(a==='arcgo'){S.sel();startNight('arc');}
+ else if(a==='arcweek'){REC.arcWeekOn=!REC.arcWeekOn;if(REC.arcWeekOn){REC.arcPrev=Object.assign({},REC.arc);Object.assign(REC.arc,weekPreset());}else if(REC.arcPrev){Object.assign(REC.arc,REC.arcPrev);}saveRec();S.tick();const f=MENU.foc;renderArc();MENU.foc=f;refreshFocus();}
  else if(a.startsWith('arc_')){arcAdj(a.slice(4),1);}
  else if(a==='cont'){S.sel();cpGo(CP);}
  else if(a.startsWith('dev')){devAct(a);}
@@ -1531,6 +1588,8 @@ function menuAct(a){
  else if(a==='n1'||a==='n2'||a==='n3'){if(+a[1]>storyMax()){S.err();toast('[[lock]] A történet sorrendben halad. Előbb teljesítsd az előző éjszakát.','#e0a090');}else{S.sel();startNight(+a[1]);}}
  else if(a==='n4'){if(n4Unlocked()){S.sel();startNight(4);}else{S.err();toast('[[lock]] Zárolva. Teljesítsd mindhárom éjszakát RÉMÁLOM fokozaton.','#e0a090');}}
  else if(a==='ach'){S.sel();setPanel('ach');}
+ else if(a==='c2'){if(storyDone()){S.sel();startNight('c2');}else{S.err();toast('[[lock]] A II. fejezet az I. fejezet befejezése után nyílik meg.','#e0a090');}}
+ else if(a==='journal'){S.sel();menuJournal();}
  else if(a==='clrach'){ACH={u:{},js:{},d:0,segs:{},p1:0};saveAch();recText();S.err();toast('Achievementek törölve.','#c9bc9f');}
  else if(a==='resume'){S.sel();resumeGame();}
  else if(a==='set'){S.sel();setPanel('set');}
@@ -1566,7 +1625,7 @@ function splashGo(){if(G.state!=='splash')return;aInit();if(AC&&AC.state==='susp
 function placeMenuScene(){n4Hide();DAD.forEach(o=>{o.visible=true;o.model=M4.trs(-2.4,-0.2,12.5,Math.PI*0.95);});MOM.forEach(o=>o.visible=false);FIG.visible=false;
  DOGS.forEach(d=>{const mm=M4.trs(d.home[0],-0.33,d.home[1],d.home[2]);d.body.model=mm;d.eyes.model=mm;d.eyes.emis=[0.55,0.65,0.22];});
  DOOR.model=M4.trs(1.98,0,-1.75,-0.35);GATEW.model=GATEF.model=M4.trs(0.8,-0.2,6,0);HALLLAMP.emis=[0,0,0];}
-function toMenu(){if(document.pointerLockElement)document.exitPointerLock();newGame();G.state='menu';G.gm=1300;G.dark=1;showRoomUI(false);$('#hint').textContent='';$('#holdRing').classList.add('hidden');$('#menu').classList.remove('paused');placeMenuScene();showMenu('main');audioLevels();}
+function toMenu(){if(document.pointerLockElement)document.exitPointerLock();try{fatClear();midHide();$('#dash').classList.add('hidden');}catch(e){}newGame();G.state='menu';G.gm=1300;G.dark=1;showRoomUI(false);$('#hint').textContent='';$('#holdRing').classList.add('hidden');$('#menu').classList.remove('paused');placeMenuScene();showMenu('main');audioLevels();}
 function startNew(){hideMenu();$('#menu').classList.remove('paused');newGame();audioLevels();const c=$('#card');c.classList.remove('show');void c.offsetWidth;c.classList.add('show');}
 function pauseGame(){if(G.state!=='play')return;if(document.pointerLockElement)document.exitPointerLock();G.pausedAt=timeAcc;if(G.ui!=='room')closeOv();G.state='pause';G.hold=null;if(G.mode==='h1')h1Pause(true);$('#hint').textContent='';$('#holdRing').classList.add('hidden');showRoomUI(false);$('#sub').style.opacity=0;G.subT=0;$('#menu').classList.add('paused');$('#pauseClock').textContent=clockStr(G.gm);showMenu('main');audioLevels();}
 function resumeGame(){if(G.state!=='pause')return;G.state='play';if(G.mode==='h1')h1Pause(false);hideMenu();$('#menu').classList.remove('paused');showRoomUI(true);audioLevels();}
@@ -1607,7 +1666,7 @@ function drawJS(t,ty){
  const sh=(dl||SET.jsmode==='reduced')?0:Math.max(0,30-t*10);JSC.style.transform=`translate(${rnd(-sh,sh)}px,${rnd(-sh,sh)}px) scale(${dl?1:1+Math.min(t,0.4)*0.4})`;
 }
 function gameOver(){
- G.state='over';JSC.style.display='none';
+ G.state='over';JSC.style.display='none';try{fatClear();$('#dash').classList.add('hidden');}catch(e){}
  const R={mom:['ANYA BENYITOTT.','Valaki felhívta. Anya nem kopogott.'],dad:['APA AZ ABLAKBAN.','Nem fordultál meg időben.'],dogs:['A KUTYÁK KISZÖKTEK.','A ködben már soha nem találod meg őket.'],admin:['ELVESZTETTED AZ ADMINT.','A szerver káoszba fulladt… és valaki más vette át az irányítást.'],
   dogs1:['A KUTYÁK KISZÖKTEK.','Nem értél haza időben. A petárdák elől a ködbe menekültek.'],follower:['VALAKI MÖGÖTTED VOLT.','Nem néztél hátra időben.'],tunnel:['A SÖTÉTBEN NEM VOLTÁL EGYEDÜL.','Megmozdultál, amikor kialudt a fény.'],
   creature:['A KÖDEMBER.','Túl közel engedted magadhoz.'],kennel:['BENT VOLT A HÁZBAN.','Nem jutottál ki időben a kennelből.'],time3:['22:00. TÚL KÉSŐ.','Bodri és Morzsa nem került haza.'],n4win:['AZ ABLAKBAN VOLT.','Nem világítottál ki időben.'],n4door:['BEJÖTT.','Az ajtó soha nem záródott rendesen.'],n4dark:['SÖTÉT.','Lemerült a szünetmentes. Ő nem fél a sötéttől.'],house:['NEM VOLTÁL EGYEDÜL.','Végig odabent várt rád, a sötétben.'],grab:['ELKAPOTT.','A rácson át is elér.']}[G.jsType]||['VÉGE',''];
@@ -1615,8 +1674,9 @@ function gameOver(){
  if(G.mode==='n1'){const n=G.n1;$('#ovP').innerHTML=`Útvonal: ${n.route.join(' → ')}<br>Idő: ${fmtTime(G.rt)} · Kutyák pánikja: ${Math.round(n.panic)}%`;}
  else if(G.mode==='n3'){const n=G.n3;$('#ovP').innerHTML=`Megtalált kutyák: ${n.dogs.filter(d=>d.st==='follow'||d.st==='home').length}/2 · Kennelben: ${n.dogs.filter(d=>d.st==='home').length}/2<br>Idő: ${clockStr(G.gm)} · Elem: ${Math.round(n.bat)}%`;}
  else if(G.n3end){$('#ovP').innerHTML='III. éjszaka · a sötét házban<br>Idő: '+fmtTime(G.rt);}
+ else if(G.mode==='fr'||(G.mode==='h1'&&(G.c2||G.d31))){const ch=modeNum()==='c2';$('#ovP').innerHTML=(ch?'II. fejezet · Nincs ott':'Szilveszter napja')+'<br>Nyomok: '+Object.keys(REC.lore||{}).filter(k=>LOREALL.includes(k)).length+'/'+LOREALL.length+' · Idő: '+fmtTime(G.rt);}
  else if(G.mode==='n4'){const n=G.n4;$('#ovP').innerHTML=`Kibírtad: <b>${clockStr(G.gm)}</b>-ig (cél: 06:00)<br>Szünetmentes: ${Math.round(n.ups)}% · Telefon: ${Math.round(n.bat)}%`;REC.n[4].best=Math.max(REC.n[4].best||0,G.gm);}
- else{$('#ovP').innerHTML=`Kibírtad: <b>${clockStr(G.gm)}</b>-ig (cél: 03:00)<br>Jogos ban: ${G.stats.good} · Rossz ban: ${G.stats.bad} · Elmulasztott: ${G.stats.miss} · Válaszok: ${G.stats.rep}`;REC.n[2].best=Math.max(REC.n[2].best||0,G.gm);}
+ else{$('#ovP').innerHTML=`Kibírtad: <b>${clockStr(G.gm)}</b>-ig (cél: 03:00)<br>Jogos ban: ${G.stats.good} · Rossz ban: ${G.stats.bad} · Elmulasztott: ${G.stats.miss} · Válaszok: ${G.stats.rep}`+arcEnd(false);REC.n[2].best=Math.max(REC.n[2].best||0,G.gm);}
  JSC.style.transform='';$('#ovC').classList.toggle('hidden',!(CP&&CP.night===modeNum()&&!ARC_ON));$('#ovB').textContent=ARC_ON?'ÚJRA':'ELEJÉTŐL';
  $('#over').classList.remove('hidden');showRoomUI(false);saveRec();
 }
@@ -1663,12 +1723,14 @@ function drawScreens(){
 /* ================= UPDATE ================= */
 const INTRO=[[0,'<i>Szilveszter, 14:30. Anya és apa délelőtt hazaértek a mamától. A barátaid buliba készülnek, te ma este adminkodsz.</i>'],[5,'<b>[A]/[D]</b> vagy a nyilak: fordulás · <b>[S]</b>: megfordulás · kattints a <b>monitorra</b> vagy a <b>telefonra</b>.'],[11,'<i>Jobbra az ajtó résnyire nyitva. Mögötted az ablak, kint a kutyák kennele.</i>'],[17,'Ha a folyosón fény gyullad és anya jön: nézz az ajtóra és <b>kattints rá</b>.<br>Ha apa a ködből az ablakhoz jön: fordulj meg és <b>kattints rá</b>.'],[24,'Ha apa kiengedi a kutyákat: az ablakból <b>nyomva tartott kattintással</b> hívd be őket.']];
 function updPlay(dt){
- const TUT=!!(G.tut&&G.tut.on);if(TUT)tutUpd(dt);if(!TUT)G.rt+=dt;const rate=TUT?0:(G.gm<900?1.0:720/(RLEN()*60-30));G.gm=Math.min(1620,G.gm+dt*rate);G.p=clamp((G.gm-900)/720,0,1);cpN2();storyN2();
+ if(G.mid){midUpd(dt);return;}
+ const TUT=!!(G.tut&&G.tut.on);if(TUT)tutUpd(dt);if(!TUT)G.rt+=dt;const rate=TUT?0:(G.gm<900?1.0:720/(RLEN()*60-30));const gm0=G.gm;G.gm=Math.min(1620,G.gm+dt*rate);if(!TUT)fatUpd(dt,G.gm-gm0);
+ if(G.gm>=1438&&!G.midDone&&!ARC_ON&&!RUN.dev&&REC.story.d31&&G.ui==='room'&&!G.mg&&!G.ch){G.midDone=1;midStart();return;}G.p=clamp((G.gm-900)/720,0,1);cpN2();storyN2();
  if(G.intro===1&&REC.tut2)G.intro=2;if(SET.tips&&!G.tut&&G.intro<INTRO.length&&G.rt>=INTRO[G.intro][0]){sub(INTRO[G.intro][1],7);G.intro++;}
  if(G.gm>=900&&!G.dusk){G.dusk=1;sub('<i>15:00. Besötétedett. Kezdődik.</i>',4);}
  if(!TUT){dcUpd(dt);csUpd(dt);phUpd(dt);momUpd(dt);dadUpd(dt);dogsUpd(dt);}fwUpd(dt);
  if(G.gm>=1440&&!G.midnight){G.midnight=true;ach('n2_mid');sub('<b>ÉJFÉL. BOLDOG ÚJ ÉVET.</b><br><i>Kint mindenhol robbannak a petárdák… a kutyák pánikolnak.</i>',6);
-  FRIENDS.forEach((f,i)=>setTimeout(()=>{if(G.state==='play')phMsg(f,'BÚÉÉÉK!!! [[fw]][[fw]][[fw]]',false);},800+i*1500));
+  FRIENDS.forEach((f,i)=>setTimeout(()=>{if(G.state==='play'&&G.mode==='n2')phMsg(f,'BÚÉÉÉK!!! [[fw]][[fw]][[fw]]',false);},800+i*1500));
   for(let i=0;i<7;i++)setTimeout(()=>{const on=dcOnline();if(G.state==='play'&&on.length)dcAdd(pick(on),pick(DC_MID),'ok');},i*700);}
  if(!G.allGone){const pend=G.dc.msgs.some(m=>m.type==='viol'&&!m.done)||G.cs.pl.some(p=>p.cheat);if(pend)G.chaos=Math.max(0,G.chaos-dt*0.05);else G.chaos=Math.max(0,G.chaos-dt*0.5);}
  if(G.chaos>=100)jumpscare('admin');
@@ -1780,7 +1842,7 @@ Object.assign(S,{
 /* ================= SHARED: input, timers, UI ================= */
 let SCN='room',BS='room',BG=undefined;
 const KEYS={},MB={l:false,r:false,any:false};
-addEventListener('keydown',e=>{KEYS[e.code]=true;if(G.state==='play'&&G.mode!=='n2'&&['Space','ArrowUp','ArrowDown','ArrowLeft','ArrowRight','Tab'].includes(e.code))e.preventDefault();});
+addEventListener('keydown',e=>{const inp=e.target&&(e.target.tagName==='INPUT'||e.target.tagName==='TEXTAREA');if(!inp)KEYS[e.code]=true;if(G.state==='play'&&G.mode!=='n2'&&!inp&&['Space','ArrowUp','ArrowDown','ArrowLeft','ArrowRight','Tab'].includes(e.code))e.preventDefault();});
 addEventListener('keyup',e=>{KEYS[e.code]=false;if(G.mode==='n4'&&(e.code==='KeyE'||e.code==='Enter'))G.hold=null;});
 addEventListener('blur',()=>{for(const k in KEYS)KEYS[k]=false;MB.l=MB.r=MB.any=false;});
 function later(t,fn){if(G.tq)G.tq.push({t:G.rt+t,fn});}
@@ -1908,7 +1970,7 @@ const N1D={
    d.swing=MO(g().box(-0.3,-1.9,-0.12,0.3,-1.84,0.12,4).box(-0.29,-1.84,-0.01,-0.27,0,0.01,4).box(0.27,-1.84,-0.01,0.29,0,0.01,4),T.desk);d.swingP=[sx,2.45,sz];},
   onEnter(d){d.swingA=0.04;d.cr=0;},
   tick(d,dt){const n=G.n1;if(n.swingOn)d.swingA=Math.min(0.75,d.swingA+dt*0.06);const a=Math.sin(G.rt*1.8)*d.swingA;d.swing.model=M4.mul(M4.trs(d.swingP[0],d.swingP[1],d.swingP[2],0),M4.rx(a));d.cr-=dt;if(n.swingOn&&d.cr<=0&&Math.abs(Math.sin(G.rt*1.8))>0.98){d.cr=1.2;S.creak(0.06,panOf(d.swingP),0.5);}},
-  events:[[1,d=>sub('<i>December 30. 19:40. A barátaid még a parkban maradnak. Neked haza kell érned: a szüleid a mamánál alszanak, a kutyák egyedül vannak.</i>',6)],
+  events:[[42,d=>{sub('<i>Egy villanyoszlopon félig letépett plakát: „KERESSÜK – Varga Dániel (16)”.</i>',4.5);lore('plakat');}],[1,d=>sub('<i>December 30. 19:40. A barátaid még a parkban maradnak. Neked haza kell érned: a szüleid a mamánál alszanak, a kutyák egyedül vannak.</i>',6)],
    [7,d=>{if(SET.tips)sub('<b>[W]</b> / bal klikk nyomva: séta · <b>[Shift]</b>: futás · <b>[S]</b> / jobb klikk nyomva: hátranézés · <b>egér</b>: körbenézés',7);}],
    [15,d=>ppop('Apa','Anyáddal a mamánál maradunk éjszakára. A kutyák egyedül vannak, és már most durrogtatnak. Siess haza, és zárd be őket!',['Indulok, mindjárt otthon vagyok.','Oké.'],()=>{})],
    [26,d=>{G.n1.fwOn=true;fwNear(26);sub('<i>*Valahol a város felett felrobban az első rakéta…*</i>',4);}],
@@ -1958,7 +2020,7 @@ const N1D={
    wLamp(d,1.8,3);wLamp(d,-1.8,67);wTrees(d,T.bare,10,7,20,0,6,4);
    d.tfig=MO(figGeo(),T.hair,{tint:[0.2,0.2,0.22]});},
   onEnter(d){d.tfig.visible=false;G.n1.tunI=1;},
-  events:[[3,d=>ppop('Ismeretlen','ha kialszik a fény, ne mozdulj.')],[12,d=>{G.n1.tun={st:'on',t:rnd(2.5,4),mv:0,fig:0,first:true};}],[61,d=>{ach('n1_tunnel');G.n1.tun=null;G.n1.tunI=1;d.tfig.visible=false;sub('<i>Kiérsz az aluljáróból. Mögötted újra felkapcsolnak a lámpák.</i>',3);}]]},
+  events:[[24,d=>{sub('<i>A falon fekete festékkel: NINCS OTT. Alatta kisebb betűkkel: „…de mindig hallja.”</i>',5);lore('graffiti');}],[3,d=>ppop('Ismeretlen','ha kialszik a fény, ne mozdulj.')],[12,d=>{G.n1.tun={st:'on',t:rnd(2.5,4),mv:0,fig:0,first:true};}],[61,d=>{ach('n1_tunnel');G.n1.tun=null;G.n1.tunI=1;d.tfig.visible=false;sub('<i>Kiérsz az aluljáróból. Mögötted újra felkapcsolnak a lámpák.</i>',3);}]]},
  sin:{name:'A SÍNEK MENTÉN',sh:'Sínek',L:105,follow:false,next:'C',
   build(d){wGround(d,T.grass,[0.5,0.55,0.45]);wStrip(d,-1.2,6.8,T.gravel,[0.8,0.78,0.74],0.6,0.008);wStrip(d,-0.9,0.9,T.dirt,[0.9,0.9,0.9],1,0.016);
    const X=d.ox;MO(g().box(X+2.95,0.1,-45,X+3.05,0.2,d.L+55,1).box(X+3.95,0.1,-45,X+4.05,0.2,d.L+55,1),T.rail);
@@ -2050,9 +2112,10 @@ function n1Upd(dt){
  for(const e of n.evs){if(!e.done&&n.z>=e.z){e.done=true;e.fn(d);if(G.state!=='play')return;}}
  if(!d.noEnd&&n.z>=d.L&&!n.busy)n1Leave(d.next);
  if(sp>0){n.ph+=dt*sp*1.7;if(n.ph>=1){n.ph-=1;S.step(run?0.16:0.09,rnd(-0.1,0.1));}}
- const tY=n.force?n.force.yaw:(Math.PI+(lookBack?Math.PI:0)+(G.mx-0.5)*2.0*SET.parallax);
- G.yaw+=angDiff(tY,G.yaw)*Math.min(1,dt*(lookBack||n.force?7:5));
- G.pitch+=(-(G.my-0.5)*0.8*SET.parallax-G.pitch)*Math.min(1,dt*5);
+ const LK=document.pointerLockElement===cv;
+ const tY=n.force?n.force.yaw:(Math.PI+(lookBack?Math.PI:0)+(LK?(n.lx||0):(G.mx-0.5)*2.0*SET.parallax));
+ G.yaw+=angDiff(tY,G.yaw)*Math.min(1,dt*(n.force?7:LK?14:(lookBack?7:5)));
+ G.pitch+=((LK?-(n.ly||0):-(G.my-0.5)*0.8*SET.parallax)-G.pitch)*Math.min(1,dt*(LK?14:5));
  const bob=sp>0?Math.sin(n.ph*Math.PI*2)*0.035*(run?1.6:1):0;
  G.eye=[d.ox+Math.sin(G.rt*0.7)*0.05,1.62+bob,n.z];G.fov=SET.fov;
  if(!n.won){n.panic+=dt*100/(820*DF());
@@ -2289,7 +2352,7 @@ function n3Upd(dt){const n=G.n3;G.rt+=dt;G.gm=1110+Math.min(210,G.rt*210/(510*DF
  if(!mv||!sh)n.stam=Math.min(100,n.stam+dt*(mv?8:14));n.still=mv?0:n.still+dt;
  if(mv){n.ph+=dt*mv*1.1;if(n.ph>=1){n.ph-=1;S.grass(mv>2?0.18:0.1,0);}}
  G.yaw=n.yaw;G.pitch=n.pitch;G.eye=[n.x,1.65+(mv?Math.sin(n.ph*Math.PI*2)*0.04:0),n.z];G.fov=SET.fov;
- if(n.lamp&&n.bat>0)n.bat=Math.max(0,n.bat-dt*0.55);if(n.bat<25&&!n.lowMsg){n.lowMsg=true;ppop('nincs_ott','fogy az elem.');}
+ if(n.lamp&&n.bat>0)n.bat=Math.max(0,n.bat-dt*(n2S().elem?0.42:0.55));if(n.bat<25&&!n.lowMsg){n.lowMsg=true;ppop('nincs_ott','fogy az elem.');}
  const cd=Math.hypot(n.cre.x-n.x,n.cre.z-n.z);let fl=1;if(n.cre.st!=='off'&&n.cre.st!=='gone'&&cd<9&&Math.random()<0.25)fl=0.15;if(n.bat<15&&Math.random()<0.08)fl=0.3;
  G.spot=n.noLamp?(N3.lampM.visible?{p:[0.45,0.18,4.5],d:[0.36,0.12,0.92],c:[1.5,1.4,1.2],r:9}:null):((n.lamp&&n.bat>0)?{p:[n.x+Math.cos(n.yaw)*0.2,1.4,n.z+Math.sin(n.yaw)*0.2],d:fwd3(),c:[2.3*fl,2.15*fl,1.85*fl],r:22}:null);
  if(n.whCd>0)n.whCd-=dt;
@@ -2385,12 +2448,18 @@ function epWindow(){const e=G.ep;e.ph='end';e.free=false;
   sub('<i>A ködben, a kerítésen túl ott áll valaki. Bodri és Morzsa őt ugatja.</i>',5);
   later(3.5,()=>{e.figWalk=true;});later(7,()=>{FIG.visible=false;e.figWalk=false;e.bark=false;S.whoosh();sub('<i>…aztán eltűnik a ködben. A kutyák elhallgatnak.</i>',4);});
   later(11.5,()=>{sub('<i>Csend. Csak a radiátor kattog.</i>',3);});
+  if(!ARC_ON&&!RUN.dev&&end1Kind()==='good'){
+   later(13,()=>ppop('Rozi néni','Láttam a lámpádat a kertben, kicsim. Minden rendben? Holnap átviszem a bejglit.'));
+   later(17,()=>{ppop('nincs_ott','köszönöm, hogy hazahoztad őket. én nem tudtam.');S.sting(0.25);});
+   later(21,()=>{fadeTo(1);});
+   later(23,()=>{ach('end1_good');showWin(3,'BOLDOG ÚJ ÉVET','2027. JANUÁR 2. · '+clockStr(G.gm),`A kutyák biztonságban alszanak.<br>A szomszédok figyeltek rád. Nem voltál egyedül.<br><br><i>A gépen azóta is ott világít egy név: „nincs_ott”. Ki vagy te?</i><br><br><b>Megnyílt: II. FEJEZET · NINCS OTT</b><br><br>Idő: ${fmtTime(G.rt)}`);});
+   return;}
   later(14.5,()=>{S.creak(0.2,0.6,0.7);sub('<i>*Mögötted halkan nyikordul az ajtó.*</i>',3);});
   later(17.5,()=>{e.yawT=0.05;e.pitchT=-0.02;S.whoosh();});
   later(18.6,()=>{CURBUS=JSBUS;S.scream();CURBUS=null;G.ffT=1.5;G.ffType='creature';G.ffBig=true;G.ffStyle='lunge';G.shake=0.9;});
   later(20.0,()=>{const f=$('#fade');f.style.transition='none';f.style.opacity=1;});
   later(20.3,()=>$('#fade').style.transition='');
-  later(22,()=>showWin(3,'VÉGE?','2027. JANUÁR 2. · '+clockStr(G.gm),`Nem álmodtad.<br>A zsebedben ott a meghajlított drót, a kennelen új lakat lóg.<br>A szüleid csak délben érnek haza.<br><br><i>Ő pedig tudja, hogy egyedül vagy.</i><br><br>Idő: ${fmtTime(G.rt)}`));});}
+  later(22,()=>showWin(3,'VÉGE?','2027. JANUÁR 2. · '+clockStr(G.gm),`Nem álmodtad.<br>A zsebedben ott a meghajlított drót, a kennelen új lakat lóg.<br>A szüleid csak délben érnek haza.<br><br><i>Ő pedig tudja, hogy egyedül vagy.</i>${!ARC_ON&&!RUN.dev?'<br><br><b>Megnyílt: II. FEJEZET · NINCS OTT</b>':''}<br><br>Idő: ${fmtTime(G.rt)}`));});}
 function epUpd(dt){const e=G.ep;G.rt+=dt;e.t+=dt;G.gm=1634+e.t/25;
  if(e.path){const P=e.path;P.t+=dt;const k=sstep(clamp(P.t/P.dur,0,1)),n=P.pts.length-1,f=k*n,i=Math.min(n-1,Math.floor(f)),u=f-i,a=P.pts[i],b=P.pts[i+1];
   G.eye=[lerp(a.p[0],b.p[0],u),lerp(a.p[1],b.p[1],u)+Math.abs(Math.sin(P.t*5.5))*0.025,lerp(a.p[2],b.p[2],u)];G.yaw=a.y+angDiff(b.y,a.y)*u;G.pitch=lerp(a.pi,b.pi,u);
@@ -2733,7 +2802,7 @@ function h1Items(){const IT=(z,b,l,c,o)=>H1.it.push(Object.assign({z:Array.isArr
  SW(['hall1','stairs'],[8.9,3.9,-1.6,9.0,4.15,-1.4],'hall1','emelet');
  DO('study',[1.9,2.8,-1.33,2.1,4.85,-0.37]);DO('bath',[3.17,2.8,0.1,4.03,4.85,0.3]);DO('bed',[6.97,2.8,0.1,7.83,4.85,0.3]);
  // STUDY
- IT('study',[-1.9,3.55,-1.92,-1.44,4.05,-1.4],()=>h1OldPcLabel(),()=>h1OldPc(),{pri:2});
+ IT('study',[-1.9,3.55,-1.92,-1.44,4.05,-1.4],()=>h1OldPcLabel(),()=>h1OldPc(),{pri:2});IT('study',[1.15,2.75,1.25,1.75,3.2,1.75],'Régi doboz',()=>{h1Seen('doboz');S.pick();sub('<i>Az előző lakóktól maradt doboz. Egy CD van benne: „KÖDFALVA CS 1.6 · Dani – NE NYÚLJ HOZZÁ!”</i>',5);lore('doboz');},{pri:1});
  FL('study',[-1.92,3.55,-1.3,-1.4,4.0,-0.76],'CRT monitor',['Apa régi CRT monitora. Vastag por van rajta.']);
  IT('study',[-1.52,3.54,-0.68,-1.4,3.62,-0.38],'Csavarhúzó',()=>{h1Seen('scr');G.h1.scr=true;H1.m.scr.visible=false;S.pick();sub('<i>Elteszed a csavarhúzót.</i>',2.5);},{pri:3,cond:()=>!G.h1.scr});
  FL('study',[-1.6,2.8,-2.6,0.6,4.8,-2.25],'Polc',['Iratrendezők: »ADÓ 2019«, »GARANCIÁK«, »NE NYÚLJ HOZZÁ«.']);
@@ -2772,7 +2841,7 @@ function h1Items(){const IT=(z,b,l,c,o)=>H1.it.push(Object.assign({z:Array.isArr
  YI([3.9,0,-0.1,5.1,2.2,0.35],'Bemenni a házba',()=>h1EnterHouse(),{pri:1});
  YI([8.85,0,15.85,9.85,0.7,16.95],'Felvenni a cetlit',()=>h1NotePick(),{pri:2,cond:()=>H1Y.note.visible});
  YI([-0.6,0,5.9,3.1,1.5,9.1],'Kennel',()=>{const s=G.h1.st;sub('<i>'+(s==='dogs'||s==='end'?'Bodri és Morzsa a kapu felé ugat. Rám se néznek.':'Bodri és Morzsa a kennelben. Morognak valamire a ködben.')+'</i>',3.5);S.whimper(0.08,0);});
- YI([7.9,0,17.6,11.2,1.6,18.4],'Kapu',()=>sub('<i>'+(N3.yg.visible?'Tárva-nyitva. Én biztosan bezártam, amikor hazajöttem.':'Bezárva. Ahogy hagytam.')+'</i>',3.5));}
+ YI([7.9,0,17.4,11.2,2.2,18.4],'Kapu',()=>sub('<i>'+(N3.yg.visible?'Tárva-nyitva. Én biztosan bezártam, amikor hazajöttem.':'Bezárva. Ahogy hagytam.')+'</i>',3.5));}
 const h1={carry(){const h=G.h1;return h&&(h.plate==='hand'||h.cola==='hand');}};
 function h1Seen(k){if(!ACH.hseen)ACH.hseen={};if(!ACH.hseen[k]){ACH.hseen[k]=1;saveAch();if(Object.keys(ACH.hseen).length>=40)ach('h1_curious');}}
 function h1Switch(sw){const h=G.h1;const ls=Object.values(H1.lamps).filter(l=>l.sw===sw);const on=!ls[0].on;ls.forEach(l=>l.on=on);tone({f:1600,dur:.03,g:.06,type:'square',lp:3000});if(!h.power&&on)sub('<i>Kattan a kapcsoló. Semmi. Nincs áram.</i>',2.5);}
@@ -2808,7 +2877,7 @@ function h1Mirror(){const h=G.h1;if(h.st==='dogs'&&!h.mirScare){h.mirScare=true;
 function h1MomNote(){softUnlock();
  mgOpen({render(){$('#mgbox').innerHTML=`<div class="note"><div class="nh">Kicsim!</div>Apával a mamánál alszunk ma éjjel, <b>holnap délelőtt jövünk haza</b>, és hozzuk a szilveszteri kaját is. A hűtőben van rántott hús, krumplipüré és uborkasaláta: <b>tedd tányérra, és melegítsd meg a mikróban</b>. A kólát ne idd meg mind!<br>A kutyákat zárd be a kennelbe, petárdáznak.<div class="ns">Puszi, Anya ${ic('heart')}<br><small>dec. 30.</small></div></div><div class="mgH">kattints vagy <kbd>E</kbd> / <kbd>ENTER</kbd>: bezár</div>`;$('#mgbox').onclick=()=>this.close();},
   key(c){if(c==='Enter'||c==='Space'||c==='KeyE'||c==='Escape')this.close();},close(){$('#mgbox').onclick=null;mgClose();G.h1.noteRead=true;}});}
-function h1CanGoOut(){const s=G.h1.st;return s==='fuse'||s==='dogs'||s==='end';}
+function h1CanGoOut(){const s=G.h1.st;return s==='fuse'||s==='dogs'||s==='end'||s==='d31'||s==='c2';}
 function h1BackDoor(){const h=G.h1;h1Seen('backdoor');if(!h1CanGoOut()){sub('<i>'+pick(['Most nincs mit keresnem kint a ködben.','A kutyák rendben vannak. Maradok bent.'])+'</i>',3);return;}
  H1.doors.back.tgt=1.3;S.creak(0.1,0,1.1);h.lock=true;later(0.7,()=>fadeTo(1));later(1.4,()=>{h1GoYard();fadeTo(0);});}
 function h1Desk(){const h=G.h1;h1Seen('desk');
@@ -2914,7 +2983,7 @@ function h1Upd(dt){const h=G.h1;G.rt+=dt;if(!h.lock&&h.st!=='end')G.gm=Math.min(
  // flashlight
  const lampOn=h.lamp||(!h.power&&!h.sit);
  if(lampOn&&!h.sit){const fl=0.92+Math.random()*0.08;G.spot={p:[h.x+Math.cos(h.yaw)*0.18,G.eye[1]-0.25,h.z+Math.sin(h.yaw)*0.18],d:fwd3(),c:[2.2*fl,2.1*fl,1.8*fl],r:h.sc==='room'?10:18};}else G.spot=null;
- if(h.sc==='room')h1Scares(dt);else h1YardUpd(dt);if(G.n3end)n3eUpd(dt);
+ if(h.st==='d31'||h.st==='c2'){if(h.sc!=='room')h1YardUpd(dt);if(G.xupd)G.xupd(dt);}else if(h.sc==='room')h1Scares(dt);else h1YardUpd(dt);if(G.n3end)n3eUpd(dt);
  // dogs barking (dogs state)
  if(h.st==='dogs'&&!h.dogQuiet){h.barkT-=dt;if(h.barkT<=0){h.barkT=rnd(0.3,0.8);const far=h.sc==='room'?(h.y>1.4?0.12:0.16):0.35;S.bark(far,h.sc==='room'?0.3:panOf([1.2,0,7.5]));}}
  fwUpd(dt);ppopUpd();if(G.mg&&G.mg.upd)G.mg.upd(dt);
@@ -2963,7 +3032,7 @@ function h1Lights(){const h=G.h1,px=G.eye[0],pz=G.eye[2],plv=G.eye[1]>3.3?1:0,c=
  c.sort((a,b)=>a[0]-b[0]);const LP=[],LC=[],LR=[];for(let i=0;i<3;i++){const l=c[i]&&c[i][1];if(l){LP.push(...l.p);LC.push(...l.c);LR.push(l.r);}else{LP.push(0,-50,0);LC.push(0,0,0);LR.push(1);}}
  const dk=G.dark,yl=h.power?1:0,fw=G.fw,fc=G.fwCol;LP.push(4.5,3.2,15,...G.fwPos);LC.push(1.9*dk*yl,1.05*dk*yl,0.42*dk*yl,fc[0]*fw*2.4,fc[1]*fw*2.4,fc[2]*fw*2.4);LR.push(15,48);return {LP,LC,LR};}
 function h1Target(){const h=G.h1;if(G.n3end)return null;if(G.mg||h.sit||h.lock)return null;const r={o:G.eye,d:fwd3()};let best=null,bp=-9,bt=9;
- const list=h.sc==='room'?H1.it:H1Y.it;
+ const list=h.sc==='room'?(G.xit||H1.it):(G.xitY||H1Y.it);
  for(const it of list){if(h.sc==='room'){let ok=it.z.includes(h.zone);if(!ok&&h.zone==='stairs')ok=it.z.includes('hall')||it.z.includes('hall1');if(!ok)continue;}
   if(it.cond&&!it.cond())continue;const t=rayBox(r,it.b);if(t<0||t>(h.sc==='room'?2.3:2.6))continue;const p=it.pri||0;if(p>bp||(p===bp&&t<bt)){best=it;bp=p;bt=t;}}
  return best;}
@@ -2973,7 +3042,7 @@ function h1Tasks(){const h=G.h1,f=h.food,ck=(b,t)=>`<span class="dg ${b?'home':'
  if(h.st==='ram'||h.st==='ram2')return [ck(h.scr,'Csavarhúzó'),ck(h.ram==='got','RAM apa gépéből'),ck(false,'RAM csere')].join('');
  return '';}
 function h1Obj(){const h=G.h1;return {food:(h.mw.done&&h.plate==='mw')?'Kész a kaja! Vedd ki a tányért a mikróból.':h.noteRead?'Vacsora: tányér, kaja a hűtőből, mikró. Plusz egy kóla.':'Olvasd el anya cetlijét a hűtőn (konyha).',fuse:h.sc==='yard'?'Biztosítéktábla: a ház falán, az ajtó mellett.':'Áramszünet. Nézd meg a biztosítékot kint, a hátsó ajtó mellett.',fuse2:(h.mw.done&&h.plate==='mw')?'Kész a kaja! Vedd ki a tányért a mikróból.':(h.heater||h.kettle.on)?'Kapcsold ki a hősugárzót, aztán melegítsd meg a kaját.':'Most már mehet: melegítsd meg a kaját a mikróban.',room:(h.plate==='hand'&&h.cola==='fridge')?'Vedd ki a kólát a hűtőből, aztán vidd a vacsorát a szobádba.':(h.plate==='desk'||h.cola==='desk')?'Tedd le a másikat is az asztalodra a szobádban.':'Vidd a tányért és a kólát a szobádba (földszint, a folyosó végén), és tedd le az asztalodra.',eat:'',pc:'Indítsd újra a gépet: a szerver áll.',ram:'Szerezz RAM-ot apa régi gépéből (emelet, dolgozószoba).',ram2:'Cseréld ki a RAM-ot a gépedben.',wc:'Irány a mosdó (emelet).',dogs:h.sc==='yard'?'Nézd meg, mit ugatnak a kutyák.':'A kutyák megőrültek. Nézd meg, mi van kint (hátsó ajtó).',end:''}[h.st]||'';}
-function h1Hud(){const h=G.h1;if(G.n3end){n3eHud();return;}const zn=h.sc==='yard'?'A KERT':(h.zone==='stairs'?'LÉPCSŐ':(H1.zones.find(z=>z.id===h.zone)||{name:''}).name);
+function h1Hud(){const h=G.h1;if(G.xhud){G.xhud();return;}if(G.n3end){n3eHud();return;}const zn=h.sc==='yard'?'A KERT':(h.zone==='stairs'?'LÉPCSŐ':(H1.zones.find(z=>z.id===h.zone)||{name:''}).name);
  $('#h2loc').innerHTML=`${ic('home')} OTTHON · ${zn}`;$('#h2m').innerHTML=h.power?'':`<span class="dg miss">${ic('warn')} ÁRAMSZÜNET</span>`;
  const inv=[];if(h.plate==='hand')inv.push('tányér'+(h1FoodCnt(2)===3?' (kaja)':''));['meat','puree','salad'].forEach(k=>{if(h.food[k]===1)inv.push({meat:'rántott hús',puree:'püré',salad:'saláta'}[k]);});if(h.cola==='hand')inv.push('kóla');if(h.scr&&h.st==='ram')inv.push('csavarhúzó');if(h.ram==='got'&&h.st==='ram2')inv.push('RAM');
  $('#h2items').innerHTML=h1Tasks()+(inv.length?`<span class="dg with">${ic('key')} Nálad: ${inv.join(', ')}</span>`:'');
@@ -3183,6 +3252,17 @@ const ACHS=[
  {id:'ar_one',n:'Brutális íz',d:'Nyerj egy ARCADE kört legalább egy BRUTÁLIS beállítással.',r:'r',i:'fire',s:1},
  {id:'ar_nm',n:'Rémálomgép',d:'Nyerj egy ARCADE kört úgy, hogy minden beállítás legalább RÉMÁLOM.',r:'e',i:'devil',s:1},
  {id:'ar_brutal',n:'BRUTÁLIS',d:'Nyerj egy ARCADE kört úgy, hogy minden beállítás BRUTÁLIS.',r:'l',i:'skull',s:1},
+ {id:'lore1',n:'Nyomkereső',d:'Találd meg az első nyomot (napló: J).',r:'c',i:'glass'},
+ {id:'lore_all',n:'Minden nyom',d:'Gyűjtsd össze mind a 22 nyomot.',r:'l',i:'glass'},
+ {id:'d31_lencse',n:'Szerencselencse',d:'Főzz tökéletes lencsét anyával.',r:'c',i:'fire'},
+ {id:'d31_rozi',n:'Jó szomszéd',d:'Segíts Rozi néninek a fával.',r:'c',i:'heart'},
+ {id:'animal3',n:'Vadállati',d:'Igyál meg 3 Animalt egy éjszaka alatt.',r:'r',i:'zzz'},
+ {id:'week_win',n:'Heti bajnok',d:'Teljesítsd a heti arcade kihívást.',r:'r',i:'trophy'},
+ {id:'end1_good',n:'Nem voltál egyedül',d:'Érd el az I. fejezet jó befejezését.',r:'e',i:'heart'},
+ {id:'drive_clean',n:'Óvatos sofőr',d:'Vezess fel a kőfejtőhöz úgy, hogy nem gázolod el az alakot.',r:'r',i:'route'},
+ {id:'c2_good',n:'Hazavárunk',d:'Érd el a II. fejezet jó befejezését.',r:'e',i:'dog'},
+ {id:'c2_bad',n:'Nincs ott',d:'Érd el a II. fejezet rossz befejezését.',r:'c',i:'skull'},
+ {id:'c2_secret',n:'Fecske',d:'Érd el a titkos befejezést: minden nyommal a zsebedben.',r:'l',i:'star'},
  {id:'plat',n:'Ködoszlás',d:'Szerezd meg az összes többi achievementet.',r:'l',i:'trophy'}];
 const JS_ALL=['mom','dad','dogs','admin','dogs1','follower','tunnel','creature','kennel','time3'];
 function achDef(id){return ACHS.find(a=>a.id===id);}
@@ -3388,15 +3468,15 @@ function n4Dawn(){const n=G.n4;n.won=true;G.gm=360;n.chg=false;G.spot=null;G.hol
  later(13,()=>{FIG.visible=false;S.whoosh();toast('[[chat]] nincs_ott kilépett a szerverről.','#9ab');G.dc.msgs.push({type:'sys',text:'x',done:true});});
  later(15.5,()=>sub('<i>A dérben lábnyomok vezetnek a kerítéstől az ablakod alá. Visszafelé egy sincs.</i>',5));
  later(21,()=>fadeTo(1));
- later(23,()=>showWin(4,'HAJNAL','2027. JANUÁR 2. · 06:00',`Túlélted az utolsó éjszakát.<br>Szünetmentes: ${Math.round(n.ups)}% · Telefon: ${Math.round(n.bat)}%${n.camUsed?'':' · kamera nélkül'}<br><br>Délben a szüleid hazaérnek. Nem fogod elmondani nekik.<br><i>A szerver tagjai között „nincs_ott” soha nem szerepelt.</i><br><br>Köszönöm, hogy végigjátszottad.`));}
+ later(23,()=>{lore('n4tag');return showWin(4,'HAJNAL','2027. JANUÁR 2. · 06:00',`Túlélted az utolsó éjszakát.<br>Szünetmentes: ${Math.round(n.ups)}% · Telefon: ${Math.round(n.bat)}%${n.camUsed?'':' · kamera nélkül'}<br><br>Délben a szüleid hazaérnek. Nem fogod elmondani nekik.<br><i>A szerver tagjai között „nincs_ott” soha nem szerepelt.</i><br><br>Köszönöm, hogy végigjátszottad.`);});}
 
 /* ================= NIGHT FLOW ================= */
-const CARDS={arc:['ARCADE','SZILVESZTER · 14:30','Te szabod a szabályokat.'],h1:['2026. DECEMBER 30.','SZERDA · ESTE','Otthon.'],4:['2027. JANUÁR 2.','SZOMBAT · 03:40','Nincs ott.'],1:['2026. DECEMBER 30.','SZERDA · 19:40','Hazaút a parkból.'],2:['2026. DECEMBER 31.','CSÜTÖRTÖK · 14:30','Mindenki bulizik. Te nem.'],3:['2027. JANUÁR 1.','PÉNTEK · 18:30','Utóhang.']};
+const CARDS={d31:['2026. DECEMBER 31.','CSÜTÖRTÖK · DÉLELŐTT','Az év utolsó napja.'],c2:['II. FEJEZET','2027. JANUÁR 3. · VASÁRNAP','Nincs ott.'],arc:['ARCADE','SZILVESZTER · 14:30','Te szabod a szabályokat.'],h1:['2026. DECEMBER 30.','SZERDA · ESTE','Otthon.'],4:['2027. JANUÁR 2.','SZOMBAT · 03:40','Nincs ott.'],1:['2026. DECEMBER 30.','SZERDA · 19:40','Hazaút a parkból.'],2:['2026. DECEMBER 31.','CSÜTÖRTÖK · 14:30','Mindenki bulizik. Te nem.'],3:['2027. JANUÁR 1.','PÉNTEK · 18:30','Utóhang.']};
 function showCard(k){const c=$('#card'),t=CARDS[k];c.querySelector('.c1').textContent=t[0];c.querySelector('.c2').textContent=t[1];c.querySelector('.c3').textContent=t[2];c.classList.remove('show');void c.offsetWidth;c.classList.add('show');}
-function modeNum(){if(ARC_ON&&G.mode==='n2')return 'arc';if(G.n3end)return 3;return (G.mode==='n1'||G.mode==='h1')?1:G.mode==='n4'?4:(G.mode==='n3'||G.mode==='ep')?3:2;}
+function modeNum(){if(ARC_ON&&G.mode==='n2')return 'arc';if(G.mode==='fr')return G.fr&&G.fr.chap==='c2'?'c2':2;if(G.mode==='h1'&&G.c2)return 'c2';if(G.mode==='h1'&&G.d31)return 2;if(G.n3end)return 3;return (G.mode==='n1'||G.mode==='h1')?1:G.mode==='n4'?4:(G.mode==='n3'||G.mode==='ep')?3:2;}
 function startNight(k){MENU.night=k;hideMenu();$('#menu').classList.remove('paused');if(document.pointerLockElement)document.exitPointerLock();
- RUN.diff=SET.diff;RUN.dev=false;ARC_ON=k==='arc';if(k==='arc'){SCN='room';newGame();G.arcade=true;audioLevels();showCard('arc');return;}if(k===2&&!REC.tut2){SCN='room';newGame();audioLevels();showCard(2);setTimeout(()=>{if(G.mode==='n2'&&G.state==='play'&&!G.arcade)tutStart();},4200);return;}if(k==='h1'){startH1();audioLevels();showCard('h1');return;}if(k===1)startN1();else if(k===3)startN3();else if(k===4)startN4();else{SCN='room';newGame();}audioLevels();showCard(k);}
-function showWin(k,title,subt,html){G.state='win';fadeTo(0);if(document.pointerLockElement)document.exitPointerLock();const r=REC.n[k];if(!RUN.dev)r.won++;if(k===3&&!ARC_ON&&!RUN.dev)REC.done=1;if(k===2)r.best=1620;else if(!r.best||G.rt<r.best)r.best=Math.round(G.rt);(ARC_ON?arcWin():achWin(k));if(!ARC_ON&&CP&&CP.night===k)cpClear();saveRec();
+ RUN.diff=SET.diff;RUN.dev=false;ARC_ON=k==='arc';if(k==='arc'){SCN='room';newGame();G.arcade=true;audioLevels();showCard('arc');return;}if(k==='c2'){C2S=null;startC2({fresh:true});audioLevels();showCard('c2');return;}if(k===2&&!ARC_ON&&!SKIPD31){startD31();audioLevels();showCard('d31');return;}SKIPD31=false;if(k===2&&!REC.tut2){SCN='room';newGame();audioLevels();showCard(2);setTimeout(()=>{if(G.mode==='n2'&&G.state==='play'&&!G.arcade)tutStart();},4200);return;}if(k==='h1'){startH1();audioLevels();showCard('h1');return;}if(k===1)startN1();else if(k===3)startN3();else if(k===4)startN4();else{SCN='room';newGame();}audioLevels();showCard(k);}
+function showWin(k,title,subt,html){G.state='win';try{fatClear();$('#dash').classList.add('hidden');}catch(e){}if(ARC_ON&&k===2)html+=arcEnd(true);fadeTo(0);if(document.pointerLockElement)document.exitPointerLock();const r=REC.n[k];if(!RUN.dev)r.won++;if(k===3&&!ARC_ON&&!RUN.dev)REC.done=1;if(k===2)r.best=1620;else if(!r.best||G.rt<r.best)r.best=Math.round(G.rt);(ARC_ON?arcWin():achWin(k));if(!ARC_ON&&CP&&CP.night===k)cpClear();saveRec();
  $('#winT').textContent=title;$('#winS').textContent=subt;$('#winP').innerHTML=html;$('#winN').classList.toggle('hidden',ARC_ON||!(k<3||(k===3&&n4Unlocked())));$('#winN').dataset.k=k+1;$('#win').classList.remove('hidden');showRoomUI(false);}
 
 
@@ -3415,7 +3495,7 @@ function render(){
   LR=[5.2,1.4,G.hallR||3.4,15,48];
   if(G.mode==='h1'&&G.h1){const HL=h1Lights();LP=HL.LP;LC=HL.LC;LR=HL.LR;}
   if(n4&&n4.dawn>0){const w=n4.dawn;fogOut=fogOut.map((v,i)=>lerp(v,[0.5,0.52,0.58][i],w));ambOut=ambOut.map((v,i)=>lerp(v,[0.5,0.52,0.6][i],w));fogDo=lerp(fogDo,0.016,w);}
- }else{const E=G.mode==='n1'?n1Env():n3Env();fogOut=E.fog;ambOut=E.amb;fogDo=E.fogD;LP=E.LP;LC=E.LC;LR=E.LR;}
+ }else{const E=G.mode==='fr'?frEnv():G.mode==='n1'?n1Env():(G.dayMix?dayEnv(n3Env(),G.dayMix):n3Env());fogOut=E.fog;ambOut=E.amb;fogDo=E.fogD;LP=E.LP;LC=E.LC;LR=E.LR;}
  const yaw=G.yaw+(isRoom&&G.mode==='n2'&&G.ui==='room'&&G.state==='play'?(G.mx-0.5)*0.14*SET.parallax:0),pt=G.pitch;
  const fwd=[Math.sin(yaw)*Math.cos(pt),Math.sin(pt),-Math.cos(yaw)*Math.cos(pt)];
  const V=M4.look(G.eye,[G.eye[0]+fwd[0],G.eye[1]+fwd[1],G.eye[2]+fwd[2]],[0,1,0]);
@@ -3423,7 +3503,7 @@ function render(){
  gl.bindFramebuffer(gl.FRAMEBUFFER,FB.fb);gl.viewport(0,0,FB.w,FB.h);
  gl.clearColor(fogOut[0],fogOut[1],fogOut[2],1);gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);gl.enable(gl.DEPTH_TEST);gl.disable(gl.CULL_FACE);
  gl.useProgram(P1);
- gl.uniformMatrix4fv(U.uV,false,V);gl.uniformMatrix4fv(U.uPr,false,Pm);gl.uniform2f(U.uRes,FB.w,FB.h);gl.uniform1f(U.uSnap,SET.snap?1:0);const freeRoam=G.mode==='h1'||G.mode==='ep'||G.mode==='n3';gl.uniform1f(U.uAff,SET.affine?(freeRoam&&isRoom?0:1):0);if(isRoom)gl.uniform2f(U.uAffR,1.2,3.5);else gl.uniform2f(U.uAffR,freeRoam?6.0:4.0,freeRoam?14.0:10.0);
+ gl.uniformMatrix4fv(U.uV,false,V);gl.uniformMatrix4fv(U.uPr,false,Pm);gl.uniform2f(U.uRes,FB.w,FB.h);gl.uniform1f(U.uSnap,SET.snap?1:0);const freeRoam=G.mode==='h1'||G.mode==='ep'||G.mode==='n3'||G.mode==='fr';gl.uniform1f(U.uAff,SET.affine?(freeRoam&&isRoom?0:1):0);if(isRoom)gl.uniform2f(U.uAffR,1.2,3.5);else gl.uniform2f(U.uAffR,freeRoam?6.0:4.0,freeRoam?14.0:10.0);
  gl.uniform3fv(U['uLP[0]'],LP);gl.uniform3fv(U['uLC[0]'],LC);gl.uniform1fv(U['uLR[0]'],LR);gl.uniform1i(U.uTx,0);gl.activeTexture(gl.TEXTURE0);
  const sp=G.spot;gl.uniform3fv(U.uSP,sp?sp.p:[0,-99,0]);gl.uniform3fv(U.uSD,sp?sp.d:[0,-1,0]);gl.uniform3fv(U.uSC,sp?sp.c:[0,0,0]);gl.uniform1f(U.uSR,sp?sp.r:1);
  [A.p,A.n,A.t,A.c].forEach(a=>gl.enableVertexAttribArray(a));
@@ -3477,21 +3557,22 @@ function renderArc(){const b=$('#arcBody');if(!b)return;
  b.innerHTML=ARCK.map(([k,l,d])=>{const v=REC.arc[k],lab=k==='len'?ARCLEN[v].toString().replace('.',',')+' perc':ARCV[v];
   return `<div class="mi arow" data-act="arc_${k}" data-arc="${k}" data-d="${d}"><span class="al">${l}</span><span class="av"><b class="aa" data-ad="-1">‹</b><span style="color:${ARCC[v]}">${lab}</span><b class="aa" data-ad="1">›</b></span></div>`;}).join('')+
   `<div class="arcsum">Nehézség: <b>${['Kevesebb','Normál','Rémálom','Brutális'][Math.min(3,Math.round(arcScore()/6))]}</b> · ${arcScore()}/18 pont${ARCK.every(([k])=>REC.arc[k]===3)?' · <b style="color:#5a0a20">MINDEN BRUTÁLIS</b>':''}</div>`+
-  `<div class="mi ncard arcgo" data-act="arcgo"><div class="nnum">${ic('play')}</div><div><div class="nt">INDÍTÁS</div><div class="nd">II. ÉJSZAKA · SZILVESZTER · 14:30</div></div></div>`;
+  `<div class="mi arow" data-act="arcweek" data-d="A heti kihívás minden héten más, fix beállításokat ad mindenkinek. Pontszámod a heti rekordtáblára kerül."><span class="al">HETI KIHÍVÁS ${weekId()}</span><span class="av"><span style="color:${REC.arcWeekOn?'#5a8a2a':'#8a6a50'}">${REC.arcWeekOn?'BE':'KI'}</span>${REC.arcWeek&&REC.arcWeek[weekId()]?' · rekord: '+REC.arcWeek[weekId()]:''}</span></div><div class="mi ncard arcgo" data-act="arcgo"><div class="nnum">${ic('play')}</div><div><div class="nt">INDÍTÁS</div><div class="nd">II. ÉJSZAKA · SZILVESZTER · 14:30</div></div></div>`;
  const f=menuItems()[MENU.foc];$('#arcDesc').textContent=f&&f.dataset.d?f.dataset.d:'Állítsd be, mennyire legyen nehéz a szilveszteri éjszaka. A különleges achievementekhez a BRUTÁLIS fokozat kell.';}
-function arcAdj(k,d){REC.arc[k]=(REC.arc[k]+d+4)%4;saveRec();S.tick();const f=MENU.foc;renderArc();MENU.foc=f;refreshFocus();}
+function arcAdj(k,d){if(REC.arcWeekOn){REC.arcWeekOn=false;toast('Heti kihívás kikapcsolva (egyéni beállítás).','#c9bc9f');}REC.arc[k]=(REC.arc[k]+d+4)%4;saveRec();S.tick();const f=MENU.foc;renderArc();MENU.foc=f;refreshFocus();}
 function arcWin(){const v=ARCK.map(([k])=>REC.arc[k]);ach('ar_win');if(v.some(x=>x===3))ach('ar_one');if(v.every(x=>x>=2))ach('ar_nm');if(v.every(x=>x===3))ach('ar_brutal');
  REC.arcBest=Math.max(REC.arcBest||0,arcScore());saveRec();}
 /* ---- story panel ---- */
 function storyPanel(){const m=storyMax();[1,2,3].forEach(k=>{const c=document.querySelector(`.ncard[data-act="n${k}"]`);if(!c)return;const lk=k>m;c.classList.toggle('locked',lk);
   const de=c.querySelector('.nde');if(de){if(!de.dataset.o)de.dataset.o=de.innerHTML;de.innerHTML=lk?`${ic('lock')} Zárolva. A történet sorrendben halad: előbb teljesítsd a(z) ${['','I.','II.'][k-1]} éjszakát.`:de.dataset.o;}});
  const ci=$('#contItem');if(ci){const ok=CP&&!(CP.night===4&&!n4Unlocked());ci.classList.toggle('hidden',!ok);if(ok)ci.querySelector('.nd').textContent=CP.label;}
+ {const cc=$('#c2card');if(cc){const lk=!storyDone();cc.classList.toggle('locked',lk);const de=$('#c2de');if(de){if(!de.dataset.o)de.dataset.o=de.innerHTML;de.innerHTML=lk?`${ic('lock')} Zárolva. Előbb fejezd be az I. fejezetet (a III. éjszakáig).`:de.dataset.o;}const ns=$('#nstc2');if(ns)ns.innerHTML=REC.c2done?(REC.c2done>=3?ic('star')+' titkos befejezés':REC.c2done>=2?ic('check')+' jó befejezés':ic('skull')+' rossz befejezés'):'';}const jd=$('#jrnD');if(jd)jd.textContent=`${Object.keys(REC.lore||{}).filter(k=>LOREALL.includes(k)).length} / ${LOREALL.length} nyom`;}
  const ai=document.querySelector('.mi[data-act="arc"]');if(ai)ai.innerHTML=storyDone()?'ARCADE':`ARCADE <small style="opacity:.6">${ic('lock')}</small>`;}
 /* ---- checkpoints ---- */
 const CPKEY='szilveszter_cp_v1';let CP=null;try{CP=JSON.parse(localStorage.getItem(CPKEY)||'null');}catch(e){}
-function cpSave(id,data){if(ARC_ON||RUN.dev)return;const night={n1seg:1,h1:1,n2:2,n3rep:3,n3ken:3,n3code:3,n3house:3,n4:4}[id]||0;
+function cpSave(id,data){if(ARC_ON||RUN.dev)return;const night={n1seg:1,h1:1,n2:2,n3rep:3,n3ken:3,n3code:3,n3house:3,n4:4,d31:2,d31town:2,c2house:'c2',c2town:'c2',c2drive:'c2',c2hill:'c2'}[id]||0;
  const lab={n1seg:()=>'I. éjszaka · '+(N1D[data.seg]?N1D[data.seg].sh:''),h1:()=>'I. éjszaka · otthon',n2:()=>'II. éjszaka · '+clockStr(data.gm),n3rep:()=>'III. éjszaka · a kutyák otthon vannak',
-  n3ken:()=>'III. éjszaka · bezárva a kennelbe',n3code:()=>'III. éjszaka · a kulcsszéfnél',n3house:()=>'III. éjszaka · a sötét házban',n4:()=>'IV. éjszaka · '+clockStr(data.gm||290)}[id];
+  n3ken:()=>'III. éjszaka · bezárva a kennelbe',n3code:()=>'III. éjszaka · a kulcsszéfnél',n3house:()=>'III. éjszaka · a sötét házban',n4:()=>'IV. éjszaka · '+clockStr(data.gm||290),d31:()=>'Szilveszter napja · otthon',d31town:()=>'Szilveszter napja · Hársfa utca',c2house:()=>'II. fejezet · otthon',c2town:()=>'II. fejezet · Hársfa utca',c2drive:()=>'II. fejezet · a Hollókői úton',c2hill:()=>'II. fejezet · a kőfejtőnél'}[id];
  CP={id,night,label:lab?lab():id,data,rd:RUN.diff,t:Date.now()};try{localStorage.setItem(CPKEY,JSON.stringify(CP));}catch(e){}
  if(id!=='n1seg'||data.seg!=='park')toast(ic('check')+' Checkpoint','#c9bc9f');}
 function cpClear(){CP=null;try{localStorage.removeItem(CPKEY);}catch(e){}}
@@ -3508,6 +3589,12 @@ const CPF={
  n3ken(d){startN3();G.tq=[];const n=G.n3;n3SetDogsHome();n.caught=true;G.rt=d.rt||300;n.bats.forEach(b=>b.got=true);n3KennelStart(true);},
  n3code(d){startN3();G.tq=[];const n=G.n3;n3SetDogsHome();n.caught=true;G.rt=d.rt||360;n.bats.forEach(b=>b.got=true);n3CodeStart(d);},
  n3house(d){if(!G.n3)startN3();G.rt=d.rt||420;startN3End(true);},
+ d31(d){startD31(d);},
+ d31town(d){d31TownStart(d);},
+ c2house(d){C2S=null;startC2({state:d.state,fresh:true,gm:d.gm});},
+ c2town(d){C2S=JSON.parse(JSON.stringify(d.state||c2New()));c2TownGo(d.gm||960);},
+ c2drive(d){C2S=JSON.parse(JSON.stringify(d.state||c2New()));driveStart();},
+ c2hill(d){C2S=JSON.parse(JSON.stringify(d.state||c2New()));hillStart(true);},
  n4(d){startN4();G.tq=[];G.rt=50;G.gm=d.gm||290;const n=G.n4;n.intro=99;n.ups=d.ups!=null?d.ups:70;n.bat=d.bat!=null?d.bat:55;n.cpd=1;}
 };
 function cpGo(cp){if(!cp)return;MENU.night=cp.night;hideMenu();$('#menu').classList.remove('paused');if(document.pointerLockElement)document.exitPointerLock();
@@ -3563,7 +3650,7 @@ function n3xBuild(){if(N3X.built)return;n3Build();const pb=BS,pg=GEO_MAX;BS='yar
  BS=pb;GEO_MAX=pg;N3X.built=true;n3xHide();}
 function n3xHide(){if(!N3X.built)return;N3X.kz.forEach(m=>m.visible=false);Object.values(N3X.o).forEach(a=>a.forEach(m=>m.visible=false));N3X.safe.visible=N3X.safeL.visible=false;}
 /* ---- kennel ---- */
-function n3KennelStart(fromCP){const n=G.n3,c=n.cre;n3xBuild();n.x=0.9;n.z=7.0;n.yaw=0.2;n.pitch=-0.1;n.force=null;n.lamp=false;n.noLamp=true;n.locked=true;n.phase='kennel';n.caught=true;c.st='house';
+function n3KennelStart(fromCP){const n=G.n3,c=n.cre;later(9,()=>{if(G.mode==='n3'&&G.n3&&G.n3.phase==='kennel'){sub('<i>A kutyatál aljába valaki belekarcolta: NE NÉZZ AZ ABLAKRA.</i>',4.5);lore('tal');}});n3xBuild();n.x=0.9;n.z=7.0;n.yaw=0.2;n.pitch=-0.1;n.force=null;n.lamp=false;n.noLamp=true;n.locked=true;n.phase='kennel';n.caught=true;c.st='house';
  N3.gateO.visible=false;N3.gateC.forEach(m=>m.visible=true);N3.lampM.visible=true;N3.patch.visible=true;N3X.kz.forEach(m=>m.visible=true);
  n.kMax=n.kT=105*DF();n.items={plier:false,wire:false};n.doom=false;n.hs=3;n.silT=6;n.noise=0;n.searched={};
  const ids=shuffle(N3K_SPOTS.map(s=>s[0]));n.loot={};n.loot[ids[0]]='plier';n.loot[ids[1]]='wire';n.loot[ids[2]]='note';n.loot[ids[3]]='rat';
@@ -3684,7 +3771,7 @@ function n3eHud(){const h=G.h1,e=G.ne;$('#h2loc').innerHTML=`${ic('home')} OTTHO
 function n3eUpd(dt){const h=G.h1,e=G.ne;if(!e)return;e.t+=dt;
  const placeFig=()=>{const yaw=Math.atan2(h.x-e.fx,h.z-e.fz),j=SET.jsmode==='reduced'?0:(Math.random()<0.08?rnd(-0.06,0.06):0),mm=M4.trs(e.fx+j,e.fy,e.fz,yaw+j*4);NE.fig.model=NE.eye.model=mm;};
  if(G.spot){let f=1;if(e.flick>0){e.flick-=dt;f=Math.random()<0.5?0.1:1;}if(e.st==='fig'||e.st==='rush')f*=Math.random()<0.25?0.15:1;G.spot.c=G.spot.c.map(v=>v*f);}
- if(e.st==='enter'){if(h.z<0.35||e.t>24){e.st='hall';e.t=0;H1.doors.room.tgt=0;S.bang(0.25,panOf([2,1,-1.3]));G.shake=0.3;sub('<i>A szobád ajtaja magától bevágódik. A kilincs nem enged.</i>',4);}}
+ if(e.st==='enter'){if(h.z<0.35||e.t>24){e.st='hall';e.t=0;H1.doors.room.tgt=0;S.bang(0.25,panOf([2,1,-1.3]));G.shake=0.3;sub('<i>A szobád ajtaja magától bevágódik. A kilincs nem enged.</i>',4);later(4.5,()=>{if(G.n3end){sub('<i>A monitorod magától bekapcsol, pedig nincs áram. Fehér betűk: „fordulj meg.”</i>',4);lore('monitor');}});}}
  else if(e.st==='hall'){e.stepT-=dt;if(e.t>1.5&&e.stepT<=0&&e.t<8){e.stepT=0.6;S.step(0.09,panOf([6.5,3,0.5]));}
   if(e.t>2.5&&!e.m1){e.m1=1;sub('<i>*Léptek. Fölötted. Valaki az emeleten járkál.*</i>',4);later(2,()=>ppop('nincs_ott','fent vagyok.'));}
   const look=Math.abs(angDiff(Math.atan2(8-h.x,-(-2.1-h.z)),h.yaw))<0.7;
@@ -3761,9 +3848,10 @@ function curUpd(){const el=CUR.el||(CUR.el=document.getElementById('cur'));if(!e
  document.body.classList.toggle('nocur',play);
  let need=G.state==='play'&&!document.pointerLockElement;
  if(need&&G.mode==='n1'&&!G.ch&&!G.mg)need=false;
+ if(need&&G.mode==='fr'&&!G.ch&&!G.mg&&G.fr&&(G.fr.lock||G.fr.car||LOOKFB))need=false;
  if(need&&!G.mg&&!G.ch&&((G.mode==='h1'&&G.h1&&G.h1.lock&&!G.h1.ui)||(G.mode==='n3'&&G.n3&&G.n3.force)))need=false;
  if(need&&LOOKFB&&(G.mode==='h1'||G.mode==='n3')&&!G.mg&&!G.ch&&!(G.h1&&G.mode==='h1'&&(G.h1.sit||G.h1.ui)))need=false;
- if(G.state==='js')need=false;
+ if(G.state==='js'||G.mid)need=false;
  el.style.display=need?'block':'none';if(!need)return;
  el.style.transform=`translate(${CUR.x}px,${CUR.y}px)`;el.classList.toggle('hot',CUR.hot||cv.style.cursor==='pointer');}
 /* ================= v15: KEY TURN / CLIMB / STORY FLAGS ================= */
@@ -3835,7 +3923,8 @@ function n3DogBolt(d,i){const n=G.n3,o=n.dogs[1-i];let best=null,bd=-1;N3.SPOTS.
 const SUBQ={q:[],cur:null};
 function subQUpd(dt){if(SUBQ.cur)SUBQ.cur.age+=dt;if(SUBQ.q.length&&(G.subT<=0||!SUBQ.cur||SUBQ.cur.age>=SUBQ.cur.min)){const n=SUBQ.q.shift();SUBQ.cur=null;sub(n.t,n.d,true);}}
 var LOOKFB=false;
-document.addEventListener('pointerlockerror',()=>{if(!LOOKFB){LOOKFB=true;toast('Az egér rögzítése itt nem elérhető. Nézelődés: mozgasd az egeret, a képernyő szélén folyamatosan fordul.','#e8d890');}});
+document.addEventListener('pointerlockchange',()=>{if(document.pointerLockElement){LOCKREQ.fails=0;if(LOOKFB){LOOKFB=false;}}});
+document.addEventListener('pointerlockerror',()=>{if(!LOCKREQ.user)return;LOCKREQ.fails++;if(LOCKREQ.fails<3)return;if(!LOOKFB){LOOKFB=true;toast('Az egér rögzítése itt nem elérhető. Nézelődés: mozgasd az egeret, a képernyő szélén folyamatosan fordul.','#e8d890');}});
 function lookFB(dt){if(!LOOKFB||document.pointerLockElement||G.state!=='play'||G.mg||G.ch)return;const o=(G.mode==='h1'&&G.h1&&!G.h1.sit&&!G.h1.lock)?G.h1:(G.mode==='n3'&&G.n3&&!G.n3.locked)?G.n3:null;if(!o)return;
  const ex=G.mx<0.06?-1:G.mx>0.94?1:0,ey=G.my<0.06?-1:G.my>0.94?1:0;if(ex)o.dyaw+=ex*dt*520;if(ey)o.dpitch+=ey*dt*260;}
 /* --- night II interactive tutorial --- */
@@ -3854,12 +3943,506 @@ function tutEnd(){const s=G.tut;if(!s)return;s.on=false;G.tut=null;const el=$('#
 function tutUpd(dt){const s=G.tut;if(!s||!s.on)return;s.t+=dt;if(TUT2[s.i].ok(s)){s.i++;s.t=0;s.turn=0;S.good();if(s.i>=TUT2.length){tutEnd();return;}tutRender();}}
 function tutTurn(dir){if(G.tut&&G.tut.on)G.tut.turn=dir;}
 
+/* ================= v20: FREE-ROAM ENGINE · DIALOGUE · JOURNAL ================= */
+const FRS={};
+const LORE=[
+ // I. fejezet
+ {id:'plakat',c:'I',t:'Kifakult plakát',x:'Egy villanyoszlopon, félig letépve: „KERESSÜK – Varga Dániel (16), 2006. december 31. óta”. A fotó helyén csak egy rozsdás tűzőkapocs.'},
+ {id:'graffiti',c:'I',t:'Felirat az aluljáróban',x:'Valaki fekete festékkel, csupa nagybetűvel felírta a falra: NINCS OTT. Alá kisebb betűkkel: „…de mindig hallja.”'},
+ {id:'doboz',c:'I',t:'Doboz a dolgozószobában',x:'Az előző tulajdonosoktól maradt itt. Egy CD van benne: „KÖDFALVA CS 1.6 · 2006 · Dani – NE NYÚLJ HOZZÁ!”'},
+ {id:'rozi',c:'II',t:'Rozi néni emlékei',x:'„Abban a házban, ahol ti laktok, régen a Vargáék laktak. Volt egy fiuk, Dani. Meg egy fekete kutyájuk. Szilveszter éjjel mindkettő eltűnt.”'},
+ {id:'feri',c:'II',t:'Feri bácsi a padon',x:'„A köd mindig visszajön. Olyat keres, aki egyedül van. 58-ban a bányászokat vitte el, 2006-ban azt a gyereket.”'},
+ {id:'foto',c:'II',t:'Fénykép a pénztárnál',x:'A boltos néni pultján egy keretes fotó: egy fiú egy fekete kutyával a hóban. A keret sarkába tűzve: „Dani és Fecske, 2005”.'},
+ {id:'kamera',c:'II',t:'A biztonsági kamera',x:'A bolt kameraképén ott álltál a pultnál, mögötted pedig egy csuklyás alak. Megfordultál: senki.'},
+ {id:'dcmsg',c:'II',t:'Üzenet éjfélkor',x:'nincs_ott, 00:00: „boldog új évet. 2006 óta itt vagyok. ugyanabban a szobában.”'},
+ {id:'ejfel',c:'II',t:'Valaki a kerítésnél',x:'Az éjféli visszaszámlálás utolsó másodpercében, a tűzijáték fényében valaki állt a kerítés mögött. Senki más nem látta.'},
+ {id:'tal',c:'III',t:'Karcolás a tálon',x:'A kutyatál aljába valaki belekarcolta: NE NÉZZ AZ ABLAKRA. Régi karcolás, nem apa írása.'},
+ {id:'monitor',c:'III',t:'Áram nélkül',x:'A sötét házban a monitor magától bekapcsolt, pedig nem volt áram. A képernyőn: „fordulj meg.”'},
+ {id:'n4tag',c:'IV',t:'Ismeretlen felhasználó',x:'A szerver tagjai között „nincs_ott” soha nem szerepelt. Mégis mindig online volt.'},
+ // II. fejezet
+ {id:'cikk',c:'C2',t:'Ködfalvi Hírek, 2007. január 3.',x:'„Szilveszter éjjel nyoma veszett a 16 éves Varga Dánielnek. A fiú a Hársfa utca 12. alatti családi házból tűnt el, ahol egyedül töltötte az éjszakát. A keresőcsapatok a Hollókői kőfejtőnél is kutattak, eredménytelenül.”'},
+ {id:'bany1958',c:'C2',t:'Hollókő, 1958',x:'Helytörténeti blog: „1958. december 31-én hét bányász rekedt a Hollókői kőfejtő tárnájában. A túlélők szerint a ködöt a bánya mélyéből érezték feljönni. A tárnát lezárták.”'},
+ {id:'legenda',c:'C2',t:'A Ködember legendája',x:'Néprajzi gyűjtés: „Az óév utolsó éjszakáin a köd lejön a hegyről. Azt viszi el, aki egyedül van, és akit senki nem hív haza a nevén.”'},
+ {id:'forum',c:'C2',t:'Dani utolsó fórumbejegyzése',x:'2006.12.31. 23:47 – nincs_ott: „Fecske kiszökött a petárdák miatt, a hegy felé futott. Megyek utána. Admin AFK. Ha nem jövök vissza, mondjátok meg anyunak, hogy nincs ott semmi a ködben. Nincs ott semmi.”'},
+ {id:'pm',c:'C2',t:'Privát üzenet dzsonitól',x:'2007.01.01. 03:12 – dzsoni: „tesó bocs hogy nem mentem át, buliban voltam. anyád itt sír nálunk. hol vagy? írj vissza.” (olvasatlan)'},
+ {id:'terkep',c:'C2',t:'Dani térképe',x:'Kézzel rajzolt térkép a fórum mellékletében: a Hollókői út, a kápolnarom, a kőfejtő és egy X a lezárt tárna előtt. Mellé írva: „Fecske kedvenc helye. Itt nem szól a petárda.”'},
+ {id:'naplo',c:'C2',t:'Dani naplója',x:'„Dec. 31. A köd nem gonosz. Csak éhes. A kutyák érzik, ezért ugatnak. Ha egyszer valaki ezt olvassa: ne hagyd egyedül a kutyáidat szilveszterkor.”'},
+ {id:'nyakorv',c:'C2',t:'Fecske nyakörve',x:'Kopott vörös nyakörv, rajta egy bádogbiléta: FECSKE · HÁRSFA U. 12. A tárna rácsára akadt fenn, mintha valaki odaakasztotta volna.'},
+ {id:'nokia',c:'C2',t:'Egy régi telefon',x:'Egy lemerült, karcos mobil. Egy töltőpakliról életre kel: egy el nem küldött SMS, 2006.12.31. 23:58: „anyu, megvan fecske. jövök haza. itt valaki áll a ködben”'},
+ {id:'marika',c:'C2',t:'Egy anya üzenete',x:'Marika néni a pult mögül: „Ha valaha megtalálod… mondd meg neki, hogy nem haragszom. Hogy hazavárom. Minden szilveszterkor hazavárom.”'}];
+const LORE1=LORE.filter(l=>l.c!=='C2').map(l=>l.id),LOREALL=LORE.map(l=>l.id);
+if(!REC.lore)REC.lore={};if(!REC.story)REC.story={};
+function lore(id,silent){if(RUN.dev&&!DEV.unl)return;if(REC.lore[id])return false;const L=LORE.find(l=>l.id===id);if(!L)return false;REC.lore[id]=Date.now();saveRec();if(!silent){toast(ic('glass')+' Új napló-bejegyzés: '+L.t,'#e8d890');S.pick&&S.pick();}
+ const n1=LORE1.every(i=>REC.lore[i]);if(n1)ach('lore1');if(LOREALL.every(i=>REC.lore[i]))ach('lore_all');return true;}
+function journalHTML(){const grp={I:'I. ÉJSZAKA',II:'SZILVESZTER',III:'III. ÉJSZAKA',IV:'IV. ÉJSZAKA',C2:'II. FEJEZET · NINCS OTT'};const showC2=storyDone()||LORE.some(l=>l.c==='C2'&&REC.lore[l.id]);
+ return Object.keys(grp).filter(g=>g!=='C2'||showC2).map(g=>{const ls=LORE.filter(l=>l.c===g);return `<div class="jgrp">${grp[g]} <small>${ls.filter(l=>REC.lore[l.id]).length}/${ls.length}</small></div>`+ls.map(l=>REC.lore[l.id]?`<div class="jent"><b>${l.t}</b><br>${l.x}</div>`:`<div class="jent jno">? ? ?</div>`).join('');}).join('');}
+function journalOpen(){if(document.pointerLockElement)softUnlock();mgOpen({render(){$('#mgbox').innerHTML=`<div class="mgT">${ic('glass')} NAPLÓ · ${Object.keys(REC.lore).filter(k=>LOREALL.includes(k)).length}/${LOREALL.length}</div><div class="jwrap">${journalHTML()}</div><div class="mgH"><kbd>J</kbd> / <kbd>E</kbd> / jobb klikk: bezár</div>`;},
+ key(c){if(c==='KeyJ'||c==='KeyE'||c==='Enter')this.close();},close(){mgClose();}});}
+/* ---- dialogue ---- */
+function dlg(lines,cb){let i=0;if(document.pointerLockElement)softUnlock();const fin=(f)=>{mgClose();$('#mg').classList.remove('dlgm');if(f)f();else if(cb)cb();};
+ const o={noX:true,render(){const L=lines[i];$('#mg').classList.add('dlgm');$('#mgbox').innerHTML=`<div class="dlgn">${L.n||''}</div><div class="dlgt">${L.t}</div>`+(L.opts?`<div class="dlgo">${L.opts.map((p,k)=>`<div class="dlgb" data-k="${k}"><kbd>${k+1}</kbd> ${p.l}</div>`).join('')}</div>`:`<div class="dlgh">tovább: <kbd>E</kbd> / kattintás</div>`);
+   $('#mgbox').querySelectorAll('.dlgb').forEach(b=>b.onclick=ev=>{ev.stopPropagation();this.pickO(+b.dataset.k);});},
+  next(){const L=lines[i];if(L.opts)return;if(L.f)L.f();i++;S.tick&&S.tick();if(i>=lines.length)fin();else this.render();},
+  pickO(k){const L=lines[i];const p=L.opts&&L.opts[k];if(!p)return;S.sel();if(p.then){lines=lines.slice(0,i+1).concat(p.then);i++;if(p.f)p.f();if(i>=lines.length)fin();else this.render();}else fin(p.f||null);},
+  key(c){const L=lines[i];if(L.opts){const k='Digit1 Digit2 Digit3 Digit4'.split(' ').indexOf(c);if(k>=0)this.pickO(k);return;}if(c==='KeyE'||c==='Space'||c==='Enter')this.next();},
+  click(e){if(e&&e.target&&e.target.closest&&e.target.closest('.dlgb'))return;this.next();}};
+ mgOpen(o);}
+/* ---- NPCs ---- */
+function faceTex(fem,beard){return mk(32,64,(x,w,h0)=>{nf(x,w,h0,[214,180,152],10);x.scale(1,64/48);const h=48;x.fillStyle='rgba(120,70,50,.25)';x.fillRect(0,0,w,6);x.fillStyle='#3a2a20';x.fillRect(7,17,6,1);x.fillRect(19,17,6,1);x.fillStyle='#f2ece4';x.fillRect(8,20,5,3);x.fillRect(19,20,5,3);x.fillStyle='#2a1c14';x.fillRect(10,20,2,3);x.fillRect(21,20,2,3);x.fillStyle='rgba(120,70,50,.35)';x.fillRect(15,23,2,6);x.fillRect(14,29,4,1);x.fillStyle=fem?'#9a3a3a':'#7a4a3a';x.fillRect(12,34,8,2);if(fem){x.fillStyle='rgba(200,90,90,.18)';x.fillRect(5,26,5,3);x.fillRect(22,26,5,3);}if(beard){x.fillStyle='rgba(90,80,70,.55)';x.fillRect(6,31,20,10);x.fillStyle='#7a4a3a';x.fillRect(12,34,8,2);}});}
+function npcMake(scene,o){const pb=BS;BS=scene;BG=undefined;const s=o.s||1;if(!T.faceN){T.faceN=faceTex(false);T.faceNF=faceTex(true);T.faceNB=faceTex(false,true);}
+ const K=scene==='room'?'in':'out';
+ const body=M(sGeo(personGeo(!!o.robe),s),o.tex||T.jacket,{kind:K,tint:o.tint||[0.5,0.5,0.55]});
+ const head=M(sGeo(g().box(-0.1,1.46,-0.11,0.1,1.76,0.11,4),s),o.face||T.skin,{kind:K,tint:o.skin||[0.95,0.8,0.7]});
+ const hg=g().box(-0.11,1.68,-0.12,0.11,1.8,0.08,4);if(o.robe){hg.box(-0.12,1.4,-0.13,0.12,1.8,-0.03,4);hg.box(-0.125,1.45,-0.03,-0.1,1.78,0.07,4);hg.box(0.1,1.45,-0.03,0.125,1.78,0.07,4);}const hair=M(sGeo(hg,s),T.hair,{kind:K,tint:o.hair||[0.25,0.2,0.15]});
+ const fm=M(sGeo(g().quad([-0.1,1.46,0.113],[0.2,0,0],[0,0.3,0],[0,0,1],1,1),s),o.fface||(o.robe?T.faceNF:T.faceN),{kind:K,tint:[1,1,1],decal:1});
+ BS=pb;const n={body,head,hair,fm,x:o.x,z:o.z,yaw:o.yaw||0,y:o.y||0,face:!!o.look,name:o.name,ph:rnd(6)};npcPlace(n);return n;}
+function npcPlace(n){const m=M4.trs(n.x,n.y+Math.sin(n.ph)*0.006,n.z,n.yaw);n.body.model=n.head.model=n.hair.model=m;if(n.fm)n.fm.model=m;}
+function npcShow(n,v){n.body.visible=n.head.visible=n.hair.visible=v;if(n.fm)n.fm.visible=v;}
+function npcUpd(n,dt){if(!n||!n.body.visible)return;n.ph+=dt*2;if(n.face&&G.fr){const d=Math.hypot(G.fr.x-n.x,G.fr.z-n.z);if(d<5){const ty=Math.atan2(G.fr.x-n.x,G.fr.z-n.z);n.yaw+=angDiff(ty,n.yaw)*Math.min(1,dt*3);}}npcPlace(n);}
+/* ---- free roam controller ---- */
+function frStart(sc,o){o=o||{};hideScreens();$('#dash').classList.add('hidden');const S0=FRS[sc];S0.build();SCN=S0.scn||sc;const keep=o.keepG?G:null;
+ G=baseG('fr');if(keep){G.rt=keep.rt;}G.gm=o.gm||S0.gm||900;G.dark=o.dark!=null?o.dark:(S0.dark!=null?S0.dark:0.5);G.dayMix=0;G.fov=SET.fov;
+ G.fr={sc,x:o.x||0,y:0,z:o.z||0,yaw:o.yaw||0,pitch:0,dyaw:0,dpitch:0,lamp:!!o.lamp,hasLamp:!!o.hasLamp,lock:false,noMove:false,stepT:0,obj:o.obj||'',loc:S0.loc||'',chap:o.chap||'d31',car:null,hudT:0};
+ if(S0.enter)S0.enter(o);showRoomUI(true);fadeTo(0);}
+function frCol(x,z,R){const S0=FRS[G.fr.sc];for(const b of S0.col){if(x>b[0]-R&&x<b[2]+R&&z>b[1]-R&&z<b[3]+R)return true;}const B=S0.bounds;if(B&&(x<B[0]||x>B[2]||z<B[1]||z>B[3]))return true;return false;}
+function frTarget(){const f=G.fr;if(G.mg||G.ch||f.lock||f.car)return null;const S0=FRS[f.sc],r={o:G.eye,d:fwd3()};let best=null,bt=9;
+ for(const it of S0.it){if(it.cond&&!it.cond())continue;const t=rayBox(r,it.b);if(t<0||t>(it.r||2.6))continue;if(t<bt){bt=t;best=it;}}return best;}
+function frInteract(){const t=frTarget();if(t)t.c();}
+function frUpd(dt){const f=G.fr,S0=FRS[f.sc];if(f.car){frCarUpd(dt);return;}
+ const free=!f.lock&&!G.mg&&!G.ch;
+ if(free){f.yaw+=f.dyaw*0.0024;f.pitch=clamp(f.pitch-f.dpitch*0.0024,-1.2,1.2);}f.dyaw=f.dpitch=0;
+ if(f.look){const L=f.look;L.t+=dt;const k=sstep(clamp(L.t/L.d,0,1));f.yaw=L.from[0]+angDiff(L.to[0],L.from[0])*k;f.pitch=lerp(L.from[1],L.to[1],k);if(L.t>=L.d)f.look=null;}
+ let moving=false;
+ if(free&&!f.noMove){const fw=(KEYS.KeyW||KEYS.ArrowUp?1:0)-(KEYS.KeyS||KEYS.ArrowDown?1:0),st=(KEYS.KeyD?1:0)-(KEYS.KeyA?1:0);
+  if(fw||st){const run=KEYS.ShiftLeft||KEYS.ShiftRight,sp=(run?3.1:1.65)*dt,l=Math.hypot(fw,st),dx=(Math.sin(f.yaw)*fw+Math.cos(f.yaw)*st)/l*sp,dz=(-Math.cos(f.yaw)*fw+Math.sin(f.yaw)*st)/l*sp;
+   if(!frCol(f.x+dx,f.z,0.3))f.x+=dx;if(!frCol(f.x,f.z+dz,0.3))f.z+=dz;moving=true;f.stepT-=dt*(run?1.7:1);if(f.stepT<=0){f.stepT=0.52;(S0.grassAt&&S0.grassAt(f.x,f.z)?S.grass:S.step)(0.07,rnd(-0.1,0.1));}}}
+ f.y=S0.ground?S0.ground(f.x,f.z):0;const bob=moving?Math.sin(G.rt*9)*0.03:0;
+ G.eye=[f.x,f.y+1.62+bob,f.z];G.yaw=f.yaw;G.pitch=f.pitch;G.fov=SET.fov;G.rt+=dt;
+ if(f.lamp&&f.hasLamp){const fl=0.93+Math.random()*0.07;G.spot={p:[f.x,G.eye[1]-0.2,f.z],d:fwd3(),c:[2.3*fl,2.2*fl,1.9*fl],r:20};}else G.spot=null;
+ if(S0.upd)S0.upd(dt);fwUpd(dt);
+ const t=frTarget();$('#h2prompt').innerHTML=t?`<kbd>E</kbd> ${typeof t.l==='function'?t.l():t.l}`:(document.pointerLockElement!==cv&&!LOOKFB&&!G.mg&&!G.ch&&!f.lock?'<span style="opacity:.6">kattints a képernyőre az egeres nézéshez</span>':'');
+ f.hudT-=dt;if(f.hudT<=0){f.hudT=0.25;frHud();}}
+function frHud(){const f=G.fr,S0=FRS[f.sc];$('#h2loc').innerHTML=`${ic(S0.icon||'home')} ${f.loc||S0.loc||''}`;$('#h2obj').innerHTML=f.obj||'';$('#h2items').innerHTML=S0.items?S0.items():'';$('#h2m').innerHTML=S0.meters?S0.meters():'';
+ $('#clock').textContent=clockStr(G.gm);$('#date').textContent=S0.date?S0.date():'';}
+function frKey(e){const f=G.fr;if(e.code==='KeyE'&&!e.repeat)frInteract();else if(e.code==='KeyF'&&f.hasLamp){f.lamp=!f.lamp;S.click();}else if(e.code==='KeyJ')journalOpen();else if(f.car)frCarKey(e);}
+function frMouseDown(e){if(G.mg){if(document.pointerLockElement===cv&&G.mg.click&&e.button===0)G.mg.click({target:document.body});return;}if(G.fr.lock)return;if(document.pointerLockElement!==cv){tryLock(true);if(!LOOKFB)return;}if(e.button===0)frInteract();}
+function frEnv(){const S0=FRS[G.fr.sc];return S0.env();}
+function frLook(tx,tz,ty,d){const f=G.fr;const yaw=Math.atan2(tx-f.x,-(tz-f.z)),pit=Math.atan2((ty||1.5)-(f.y+1.62),Math.hypot(tx-f.x,tz-f.z));f.look={t:0,from:[f.yaw,f.pitch],to:[yaw,pit],d:d||0.8};}
+function lampsEnv(lamps,base){const e=G.eye;const ls=lamps.map(l=>({l,dd:Math.hypot(l.p[0]-e[0],l.p[2]-e[2])})).sort((a,b)=>a.dd-b.dd).slice(0,4);const LP=[],LC=[],LR=[];
+ for(let i=0;i<4;i++){const o=ls[i];if(!o){LP.push(0,-50,0);LC.push(0,0,0);LR.push(1);continue;}const l=o.l,k=l.k==null?1:l.k;LP.push(...l.p);LC.push(l.c[0]*k,l.c[1]*k,l.c[2]*k);LR.push(l.r);}
+ LP.push(...G.fwPos);LC.push(G.fwCol[0]*G.fw*2.6,G.fwCol[1]*G.fw*2.6,G.fwCol[2]*G.fw*2.6);LR.push(50);return Object.assign({LP,LC,LR},base);}
+function dayEnv(E,w){E.fog=E.fog.map((v,i)=>lerp(v,[0.56,0.57,0.6][i],w));E.amb=E.amb.map((v,i)=>lerp(v,[0.62,0.62,0.66][i],w));E.fogD=lerp(E.fogD,0.03,w);return E;}
+
+/* ================= v20: TOWN (Hársfa utca) ================= */
+const TW={built:false,lamps:[],npc:{}};
+T.abc=mk(128,32,(x,w,h)=>{x.fillStyle='#1a2a1a';x.fillRect(0,0,w,h);x.strokeStyle='#d8c070';x.lineWidth=2;x.strokeRect(2,2,w-4,h-4);x.font='bold 17px sans-serif';x.textAlign='center';x.fillStyle='#f0d890';x.fillText('SARKI ABC',64,22);});
+T.animal=mk(32,64,(x,w,h)=>{x.fillStyle='#0b0b0d';x.fillRect(0,0,w,h);x.fillStyle='#c01818';for(let i=0;i<5;i++){x.beginPath();x.moveTo(3+i*6,22);x.lineTo(6+i*6,34);x.lineTo(9+i*6,22);x.fill();x.beginPath();x.moveTo(3+i*6,46);x.lineTo(6+i*6,34);x.lineTo(9+i*6,46);x.fill();}x.fillStyle='#e8e8e8';x.font='bold 7px sans-serif';x.textAlign='center';x.fillText('ANIMAL',16,14);x.fillStyle='#888';x.fillRect(0,0,w,3);x.fillRect(0,h-3,w,3);});
+T.sign=mk(64,32,(x,w,h)=>{x.fillStyle='#e8e2d0';x.fillRect(0,0,w,h);x.strokeStyle='#222';x.lineWidth=2;x.strokeRect(1,1,w-2,h-2);x.fillStyle='#1a1a1a';x.font='bold 10px sans-serif';x.textAlign='center';x.fillText('HOLLÓKŐ',30,14);x.fillText('4 km',30,26);x.beginPath();x.moveTo(52,10);x.lineTo(60,16);x.lineTo(52,22);x.fill();});
+T.camimg=mk(128,64,(x,w,h)=>{x.fillStyle='#1e2a24';x.fillRect(0,0,w,h);});
+function camDraw(fig){const c=document.createElement('canvas');c.width=256;c.height=160;const x=c.getContext('2d');x.fillStyle='#26302a';x.fillRect(0,0,256,160);
+ x.strokeStyle='#4a5a4e';for(let i=0;i<6;i++){x.strokeRect(20+i*30,30,22,90);}x.fillStyle='#3a4a40';x.fillRect(150,70,90,30);
+ x.fillStyle='#10140f';x.beginPath();x.arc(150,72,9,0,7);x.fill();x.fillRect(141,80,18,45);
+ if(fig){x.fillStyle='#050605';x.beginPath();x.arc(118,66,10,0,7);x.fill();x.beginPath();x.moveTo(104,64);x.lineTo(118,50);x.lineTo(132,64);x.fill();x.fillRect(106,74,24,56);x.fillStyle='#e01010';x.fillRect(113,65,3,2);x.fillRect(121,65,3,2);}
+ const d=x.getImageData(0,0,256,160);for(let i=0;i<d.data.length;i+=4){const n=(Math.random()-0.5)*40,g=(d.data[i]+d.data[i+1]+d.data[i+2])/3+n;d.data[i]=g*0.8;d.data[i+1]=g*1.05;d.data[i+2]=g*0.85;}x.putImageData(d,0,0);
+ for(let y=0;y<160;y+=3){x.fillStyle='rgba(0,0,0,.25)';x.fillRect(0,y,256,1);}x.fillStyle='#e8f0e0';x.font='bold 10px monospace';x.fillText('CAM 01  2026-12-31  13:4'+(fig?'7':'6'),8,152);x.fillStyle='#e02020';x.fillText('● REC',200,14);return c.toDataURL();}
+function townBuild(){if(TW.built)return;const pb=BS,pg=GEO_MAX;BS='town';GEO_MAX=2.2;BG=undefined;const d={ox:0,L:110,lamps:TW.lamps};
+ wGround(d,T.grass,[0.5,0.56,0.42],90);wStrip(d,-3.5,3.5,T.asphalt,[0.85,0.85,0.88],0.25);wStrip(d,3.5,6,T.concrete,[0.9,0.9,0.9],0.5,0.016);wStrip(d,-6,-3.5,T.concrete,[0.9,0.9,0.9],0.5,0.016);
+ // fences with gaps
+ const FZ=(x,z0,z1)=>wFenceZ(d,x,z0,z1,1.3);
+ FZ(6.2,-20,6);FZ(6.2,8.5,24);FZ(6.2,26.5,55.5);FZ(6.2,72.5,110);FZ(-6.2,-20,6.2);FZ(-6.2,8,29);FZ(-6.2,31.5,110);
+ // houses
+ wHouse(d,9,0,17,14,5.2);wHouse(d,9,18,16,32,4.8);wHouse(d,9,36,16,50,5);wHouse(d,9,78,17,92,5.4);
+ wHouse(d,-17,0,-9,14,4.6);wHouse(d,-17,52,-9,66,5);wHouse(d,-16,70,-9,84,4.8);wHouse(d,-17,90,-10,104,5.2);
+ // shop
+ const W=T.wall,wt=[0.78,0.76,0.7];
+ MO(g().box(6.4,0,56,6.6,3.2,63,1/2).box(6.4,0,65.5,6.6,3.2,72,1/2).box(6.4,2.3,63,6.6,3.2,65.5,1/2).box(6.6,0,55.8,18,3.2,56,1/2).box(6.6,0,72,18,3.2,72.2,1/2).box(18,0,55.8,18.2,3.2,72.2,1/2),W,{tint:wt});
+ MO(g().quad([6.6,3.2,56],[11.4,0,0],[0,0,16],[0,-1,0],4,6),T.ceil);MO(g().quad([6.6,0.01,56],[11.4,0,0],[0,0,16],[0,1,0],6,8),T.tiles,{tint:[0.8,0.8,0.75]});
+ MO(g().box(6.3,3.2,55.6,18.4,3.5,72.4,1),T.roof);MO(g().quad([6.34,2.4,62.2],[0,0,4.2],[0,0.75,0],[-1,0,0],1,1),T.abc,{emis:[0.9,0.9,0.9]});
+ MO(g().box(13,0,58,15,1.05,62,1),T.kwood,{tint:[0.7,0.5,0.35]});MO(g().box(8.8,0,66,12.4,1.8,67,1).box(8.8,0,60,12,1.8,61,1).box(7,0,71.2,17.8,2.1,71.9,1),T.books,{tint:[0.8,0.75,0.7]});
+ MO(g().box(16.8,0,64,17.8,2,68,1),T.white,{tint:[0.85,0.88,0.92]});TW.fridge=MO(g().quad([16.78,0.2,64.1],[0,0,3.8],[0,1.7,0],[-1,0,0],1,1),T.glass,{tint:[0.4,0.5,0.6],emis:[0.35,0.45,0.55]});
+ TW.cans=MO(g().box(16.85,1.0,64.4,17.0,1.2,64.55,1).box(16.85,1.0,64.7,17.0,1.2,64.85,1).box(16.85,1.0,65.0,17.0,1.2,65.15,1).box(16.85,1.0,65.3,17.0,1.2,65.45,1),T.animal,{emis:[0.3,0.3,0.3]});
+ TW.mon=MO(g().box(13.2,1.05,58.3,13.7,1.4,58.8,1),T.white,{tint:[0.15,0.15,0.15]});TW.monS=MO(g().quad([13.19,1.08,58.33],[0,0,0.44],[0,0.29,0],[-1,0,0],1,1),T.camimg,{emis:[0.6,0.7,0.6]});
+ TW.photo=MO(g().box(13.1,1.05,61.2,13.18,1.3,61.55,1),T.photo,{emis:[0.15,0.15,0.15]});
+ [[10,60],[10,68],[15,64]].forEach(p=>TW.lamps.push({p:[p[0],3.0,p[1]],c:[1.2,1.25,1.3],r:8,shop:true}));
+ MO(g().box(9.5,3.12,59.9,10.5,3.18,60.1,1).box(9.5,3.12,67.9,10.5,3.18,68.1,1).box(14.5,3.12,63.9,15.5,3.18,64.1,1),T.white,{emis:[1,1,1]});
+ // street lamps
+ for(const z of [4,24,46,66,88])wLamp(d,-5.4,z);for(const z of [14,36,78,100])wLamp(d,5.4,z);
+ TW.lamps.forEach(l=>{if(!l.shop)l.street=true;});
+ wTrees(d,T.tree,26,20,40);wBush(d,30,7,9.5,0.5,1.2);
+ // woodpile, bench, playground, petárda box, sign, car
+ TW.wood=MO(g().box(-5.9,0,2,-4.6,0.55,4,1),T.kwood,{tint:[0.55,0.38,0.24]});
+ MO(g().box(-5.9,0.42,44.8,-5.3,0.48,47.2,1).box(-5.95,0.48,44.8,-5.85,0.95,47.2,1).box(-5.85,0,45,-5.75,0.42,45.2,1).box(-5.85,0,46.8,-5.75,0.42,47,1),T.kwood,{tint:[0.45,0.32,0.2]});
+ MO(g().box(-12,0,25,-11.6,2.4,25.4,2).box(-9,0,25,-8.6,2.4,25.4,2).box(-12,2.3,25.1,-8.6,2.45,25.3,2).box(-15,0,33,-13,1.6,34,1),T.plastic,{tint:[0.8,0.25,0.15]});
+ MO(g().box(7.4,0,26.6,7.9,0.35,27.2,1),T.white,{tint:[0.75,0.15,0.1],emis:[0.12,0.03,0.02]});
+ MO(g().box(1.4,0,103,1.5,2.2,103.1,1),T.plastic,{tint:[1.2,1.2,1.2]});MO(g().quad([0.8,1.6,103.12],[1.3,0,0],[0,0.65,0],[0,0,1],1,1),T.sign,{tint:[1,1,1]});
+ TW.car=MO(g().box(3.75,0.3,3.2,5.55,1.05,7.6,1).box(3.9,1.05,4.3,5.4,1.6,6.6,1),T.white,{tint:[0.32,0.4,0.36]});TW.carW=MO(g().box(3.7,0,3.6,5.6,0.45,4.2,1).box(3.7,0,6.6,5.6,0.45,7.2,1),T.white,{tint:[0.05,0.05,0.05]});
+ // NPCs
+ TW.npc.rozi=npcMake('town',{x:-6.9,z:7.1,yaw:Math.PI/2,tint:[0.45,0.3,0.42],hair:[0.8,0.8,0.8],name:'Rozi néni',look:true,robe:true});
+ TW.npc.laci=npcMake('town',{x:7.0,z:25.2,yaw:-Math.PI/2,tint:[0.2,0.25,0.38],hair:[0.18,0.14,0.1],name:'Laci',look:true});
+ TW.npc.feri=npcMake('town',{x:-5.55,z:46,yaw:Math.PI/2,y:0,tint:[0.32,0.3,0.24],hair:[0.85,0.85,0.85],name:'Feri bácsi',look:false});
+ TW.npc.k1=npcMake('town',{x:-8.6,z:30,yaw:Math.PI/2,s:0.72,tint:[0.7,0.2,0.15],hair:[0.3,0.2,0.1],name:'Zsebi',look:true});
+ TW.npc.k2=npcMake('town',{x:-9.4,z:31.4,yaw:Math.PI/2,s:0.66,tint:[0.2,0.5,0.25],hair:[0.12,0.1,0.08],name:'Kicsi',look:true});
+ TW.npc.marika=npcMake('town',{x:16,z:60,yaw:-Math.PI/2,tint:[0.6,0.2,0.25],hair:[0.45,0.3,0.2],name:'Marika néni',look:true});
+ TW.ghost=MO(figGeo(),T.hair,{tint:[0.08,0.08,0.09]});TW.ghost.visible=false;
+ BS=pb;GEO_MAX=pg;TW.built=true;}
+const TWCOL=[[6.1,-20,6.4,6],[6.1,8.5,6.4,24],[6.1,26.5,6.4,55.8],[6.1,72.2,6.4,110],[-6.4,-20,-6.1,6.2],[-6.4,8,-6.1,29],[-6.4,31.5,-6.1,110],
+ [6.4,55.8,6.6,63],[6.4,65.5,6.6,72.2],[6.6,55.6,18.2,56],[6.6,72,18.2,72.4],[18,55.6,18.4,72.4],[13,58,15,62],[8.8,66,12.4,67],[8.8,60,12,61],[7,71.2,17.8,71.9],[16.8,64,17.8,68],
+ [-5.95,44.8,-5.3,47.2],[-5.9,2,-4.6,4],[1.3,102.9,1.6,103.2]];
+function townColList(){const L=TWCOL.slice();if(TW.car&&TW.car.visible)L.push([3.7,3.2,5.6,7.6]);return L;}
+FRS.town={scn:'town',loc:'HÁRSFA UTCA',icon:'home',build:townBuild,col:TWCOL,bounds:[-6.4,-18,18.4,104],
+ ground:()=>0,grassAt:()=>false,
+ date:()=>G.fr.chap==='c2'?'JAN 03 · 2027':'DEC 31 · 2026',
+ env(){const dk=G.dark,on=dk>0.45;TW.lamps.forEach(l=>{l.k=l.shop?1:(on?1:0);});const day=1-clamp((dk-0.2)/0.8,0,1);
+  return lampsEnv(TW.lamps,{fog:[lerp(0.12,0.5,day),lerp(0.125,0.51,day),lerp(0.145,0.54,day)],amb:[lerp(0.1,0.5,day),lerp(0.1,0.5,day),lerp(0.12,0.54,day)],fogD:lerp(0.065,0.045,day)});},
+ items(){const f=G.fr;if(f.chap==='d31'){const D=f.d;return `<span class="it">${ic('money')} ${D.money} Ft</span>`+Object.keys(D.bag).filter(k=>D.bag[k]).map(k=>`<span class="it on">${ic('check')} ${SHOPI[k].n}${D.bag[k]>1?' ×'+D.bag[k]:''}</span>`).join('')+(D.carry?`<span class="it">${ic('box')} tűzifa</span>`:'');}
+  if(f.chap==='c2')return c2Items();return '';},
+ enter(o){this.col=townColList();const f=G.fr;npcShow(TW.npc.k1,true);npcShow(TW.npc.k2,true);TW.car.visible=TW.carW.visible=f.chap==='c2';this.col=townColList();
+  TW.cans.visible=true;T.camimg&&0;},
+ upd(dt){for(const k in TW.npc)npcUpd(TW.npc[k],dt);const f=G.fr;if(f.chap==='d31')d31TownUpd(dt);else if(f.chap==='c2')c2TownUpd(dt);},
+ it:[]};
+/* ---- interactions ---- */
+FRS.town.it=[
+ {b:[7.8,0,6,8.6,1.6,8.5],l:()=>G.fr.chap==='c2'?'Hazamenni (gépezni)':'Hazamenni',c:()=>townHome()},
+ {b:[-7.4,0,6.5,-6.4,1.8,7.7],l:'Rozi néni',c:()=>talk('rozi')},
+ {b:[6.5,0,24.6,7.5,1.9,25.8],l:'Laci',c:()=>talk('laci')},
+ {b:[-6.1,0,45.4,-5.0,1.6,46.6],l:'Feri bácsi',c:()=>talk('feri')},
+ {b:[-10,0,29.4,-8.1,1.4,32],l:'Zsebi és Kicsi',c:()=>talk('kids')},
+ {b:[15.5,0,59.4,16.5,1.9,60.6],l:'Marika néni',c:()=>talk('marika')},
+ {b:[13.1,1.0,58.2,13.8,1.5,58.9],l:'Biztonsági kamera képe',c:()=>camLook()},
+ {b:[13.0,1.0,61.1,13.25,1.35,61.6],l:'Fénykép',c:()=>photoLook()},
+ {b:[16.6,0,64,17.8,2,68],l:'Hűtő',c:()=>{sub('<i>Sorban az Animal-dobozok. Fizetni a pultnál kell.</i>',3);}},
+ {b:[-6,0,2,-4.5,0.7,4],l:'Tűzifa',c:()=>woodPick(),cond:()=>G.fr.chap==='d31'&&G.fr.d.rozi===1&&!G.fr.d.carry},
+ {b:[3.7,0,3.2,5.6,1.7,7.6],l:()=>'Apa Suzukija',c:()=>c2Car(),cond:()=>G.fr.chap==='c2'},
+ {b:[0.7,1.4,102.9,2.2,2.4,103.3],l:'Útjelző tábla',c:()=>sub('<i>HOLLÓKŐ 4 km. Az út a ködbe vész.</i>',3)}];
+function townHome(){const f=G.fr;if(f.chap==='d31')d31Home();else c2Home();}
+function camLook(){const f=G.fr;const first=!f.camSeen;f.camSeen=1;softUnlock();
+ mgOpen({render(){$('#mgbox').innerHTML=`<div class="mgT">${ic('cam')} CAM 01</div><img src="${camDraw(first)}" style="width:100%;image-rendering:pixelated;border:2px solid #222">`+`<div class="mgH">kattints vagy <kbd>E</kbd>: bezár</div>`;},
+  key(c){if(c==='KeyE'||c==='Enter'||c==='Space')this.close();},click(){this.close();},close(){mgClose();if(first){S.sting(0.5);G.shake=0.3;frLook(G.fr.x+3,G.fr.z,1.5,0.35);sub('<i>A képen ott állsz a pultnál… mögötted pedig valaki. Hátrafordulsz: senki.</i>',5);lore('kamera');}}});}
+function photoLook(){sub('<i>Egy fiú egy fekete kutyával a hóban. A keret sarkában: „Dani és Fecske, 2005”.</i>',5);lore('foto');}
+/* ---- D31 afternoon ---- */
+const SHOPI={tejfol:{n:'tejföl',p:450,d:'Anya kérte a lencséhez. Kötelező.'},virsli:{n:'virsli',p:690,d:'A kutyáknak. Este gyorsabban jönnek a hívásra.'},animal:{n:'Animal',p:490,d:'Energiaital éjszakára. Ébren tart, de ne vidd túlzásba.',max:3},elem:{n:'elem',p:890,d:'Tartalék elem a zseblámpába. Hosszabban világít.'},petarda:{n:'petárda',p:990,d:'Egy doboz a barátoknak. Kevesebbet nyaggatnak, de a kutyák idegesebbek.'}};
+function d31TownStart(fromCP){const d=(fromCP&&fromCP.d)||{money:2000+(REC.story.d31m||0),bag:{},rozi:0,carry:false,laci:null,kids:null,feri:false};
+ frStart('town',{chap:'d31',x:7.2,z:7.25,yaw:-Math.PI/2+0.4,dark:0.3,gm:800,obj:''});G.fr.d=d;G.fr.loc='HÁRSFA UTCA · DÉLUTÁN';d31Obj();
+ if(!fromCP){later(0.6,()=>sub('<i>Szilveszter délután. A köd már most kúszik be az utcába. A Sarki ABC az utca végén van, jobb oldalt.</i>',6));}
+ cpSave('d31town',{d:JSON.parse(JSON.stringify(d))});}
+function d31Obj(){const f=G.fr,D=f.d;f.obj=!D.bag.tejfol?'Menj el a Sarki ABC-be (az utca végén, jobbra), és vegyél tejfölt anyának. Ha marad pénz: Animal estére.':'Menj haza (a kapu a házatok előtt).';}
+function d31TownUpd(dt){const f=G.fr,D=f.d;G.gm=Math.min(868,G.gm+dt/5);
+ if(Math.random()<dt*0.12){const p=[9,0.5,27+rnd(-2,2)];S.bang(clamp(6/Math.hypot(p[0]-f.x,p[2]-f.z),0.05,0.5),panOf(p));if(D.laci!=='nice')G.fw=Math.max(G.fw,0.1);}
+ if(Math.random()<dt*0.05&&Math.hypot(f.x+9,f.z-30)<15)S.bang(0.15,panOf([-9,0,30]));}
+function woodPick(){const D=G.fr.d;D.carry=true;S.pick();sub('<i>Felkapsz egy köteg fát. Vidd Rozi néninek a kapuhoz.</i>',3);}
+function talk(who){const f=G.fr;if(f.chap==='c2')return c2Talk(who);const D=f.d;
+ if(who==='rozi'){
+  if(D.carry){D.carry=false;D.logs=(D.logs||0)+1;S.step(0.2,0);if(D.logs<3){sub(`<i>Lerakod a fát. Még ${3-D.logs} köteg.</i>`,2.5);return;}D.rozi=2;ach('d31_rozi');
+   dlg([{n:'Rozi néni',t:'Jaj, aranyos vagy, kicsim! A térdem már nem a régi.'},{n:'Rozi néni',t:'Tudod, abban a házban, ahol ti laktok, régen a Vargáék laktak. Volt egy fiuk, Dani. Ugyanígy szerette a gépet, mint te.'},{n:'Rozi néni',t:'Meg volt egy fekete kutyája. Szilveszter éjjel mindkettő eltűnt. Azóta sem kerültek elő.'},{n:'Rozi néni',t:'Na, tessék, ezt fogadd el. Elem, a zseblámpádba. Ilyenkor sosem lehet tudni.'}],()=>{D.bag.elemRozi=1;lore('rozi');toast(ic('battery')+' Kaptál egy csomag elemet','#bcd');});return;}
+  if(D.rozi===1){sub('<i>Rozi néni: „A fa ott van a járdán, kicsim. Három köteg.”</i>',3);return;}
+  if(D.rozi===2){sub('<i>Rozi néni: „Vigyázz magadra éjjel. És a kutyáidra.”</i>',3);return;}
+  dlg([{n:'Rozi néni',t:'Szervusz, kicsim! Boldog szilvesztert! Lerakták a tűzifát a járdára, de a térdem… nem tudnál segíteni behordani?',opts:[
+   {l:'Persze, segítek.',f:()=>{D.rozi=1;sub('Hordd át a <b>tűzifát</b> a járdáról Rozi néni kapujához (3 köteg).',5);}},
+   {l:'Bocsi, most sietek.',f:()=>{sub('<i>Rozi néni: „Persze, persze. Siess csak.”</i>',3);}}]}]);}
+ else if(who==='laci'){
+  if(D.laci){sub(D.laci==='nice'?'<i>Laci: „Mondtam, a tér felé lövöm. Nyugi.”</i>':D.laci==='rude'?'<i>Laci rád se néz. Meggyújt egy petárdát.</i>':'<i>Laci: „Este hallani fogod, öcsém!”</i>',3);return;}
+  dlg([{n:'Laci',t:'Na, öcsém! Ma este akkora durrogtatás lesz, hogy beleremeg az utca. Minden évben így csinálom.'},{n:'Laci',t:'Minél hangosabb, annál jobb. Hogy… mindegy. Hogy ne lehessen hallani semmit.',opts:[
+   {l:'Megtennéd, hogy nem a kerítésünknél? A kutyák nagyon félnek.',f:()=>{D.laci='nice';dlg([{n:'Laci',t:'…Igazad van. A kutyák. Jó, a tér felé lövöm.'},{n:'Laci',t:'Volt egy haverom, aki a ti házatokban lakott. Neki is volt kutyája. Mindegy. Boldog újévet.'}]);}},
+   {l:'Rakd fel magadnak a petárdáidat.',f:()=>{D.laci='rude';dlg([{n:'Laci',t:'Na, majd meglátjuk éjjel, ki fél jobban.'}]);}},
+   {l:'Adsz egyet? Este felrobbantanám.',f:()=>{D.laci='buddy';D.bag.petardaLaci=1;dlg([{n:'Laci',t:'Na, ez a beszéd! Tessék, egy „Kobra”. De ne a kutyák mellett, jó?'}]);}}]}]);}
+ else if(who==='feri'){D.feri=true;
+  dlg([{n:'Feri bácsi',t:'…Látod, fiam, hogy jön le a köd a hegyről? Mindig így kezdődik.'},{n:'Feri bácsi',t:'Ötvennyolcban gyerek voltam. Akkor a bányászokat vitte el a Hollókőn. Hét embert.'},{n:'Feri bácsi',t:'Kétezer-hatban meg azt a Varga gyereket. Láttam, ahogy felfelé fut a hegyi úton. Mögötte ment valaki. Valaki, akinek nem volt árnyéka.'},{n:'Feri bácsi',t:'A köd mindig visszajön. Olyat keres, aki egyedül van. Ma éjjel ne nézz ki az ablakon. És ne aludj el.'}],()=>lore('feri'));}
+ else if(who==='kids'){
+  if(D.kids){sub(D.kids==='gave'?'<i>Zsebi: „Köszi, tesó! Te jó fej vagy.”</i>':'<i>A gyerekek röhögnek a hátad mögött.</i>',3);return;}
+  dlg([{n:'Zsebi',t:'Tesó! Adsz kétszázat? Kéne még petárda.'},{n:'Kicsi',t:'Légyszi! A te házadban kísért, tudtad? Mindenki tudja.',opts:[
+   {l:'Tessék, itt a kétszáz. (−200 Ft)',f:()=>{if(D.money>=200){D.money-=200;D.kids='gave';sub('<i>Zsebi: „Köszi, tesó! Te jó fej vagy. Ha valami kell, csak szólj!”</i>',4);}else sub('<i>Nincs annyi pénzed.</i>',2);}},
+   {l:'Húzzatok haza.',f:()=>{D.kids='no';later(0.8,()=>{S.bang(0.6,0.2);G.shake=0.4;startle&&startle(null);sub('<i>Egy petárda robban a lábad előtt. A gyerekek röhögve elfutnak.</i>',3.5);npcShow(TW.npc.k1,false);npcShow(TW.npc.k2,false);});}}]}]);}
+ else if(who==='marika'){
+  dlg([{n:'Marika néni',t:'Szia, kicsim! Boldog szilvesztert! Mit adhatok?'}],()=>shopOpen());}}
+function shopOpen(){const D=G.fr.d;softUnlock();
+ mgOpen({render(){const rows=Object.keys(SHOPI).map(k=>{const it=SHOPI[k],n=D.bag[k]||0,mx=it.max||1,can=n<mx&&D.money>=it.p;return `<div class="shr${n?' on':''}"><div><b>${it.n}</b> <small>${it.p} Ft</small><br><span>${it.d}</span></div><button data-b="${k}" ${can?'':'disabled'}>${n?(n<mx?'MÉG EGY':'MEGVAN'):'MEGVESZEM'}${n>1?' ('+n+')':''}</button></div>`;}).join('');
+   $('#mgbox').innerHTML=`<div class="mgT">${ic('money')} SARKI ABC <small style="float:right">${D.money} Ft</small></div>${rows}<div class="mgH">kattints a termékre · <kbd>E</kbd> / jobb klikk: kész</div>`;
+   $('#mgbox').querySelectorAll('[data-b]').forEach(b=>b.onclick=ev=>{ev.stopPropagation();const k=b.dataset.b,it=SHOPI[k];if(D.money<it.p)return;D.money-=it.p;D.bag[k]=(D.bag[k]||0)+1;S.pick();if(k==='animal'&&D.bag.animal===1)sub('<i>Marika néni: „Animal? Egész éjjel gépezni fogsz, mi? A fiam is mindig ezt itta.”</i>',4.5);this.render();d31Obj();});},
+  key(c){if(c==='KeyE'||c==='Enter')this.close();},close(){mgClose();d31Obj();if(!D.bag.tejfol)sub('<i>A tejfölt el ne felejtsd, mert anya megöl.</i>',3);}});}
+function d31Home(){const f=G.fr,D=f.d;if(!D.bag.tejfol){sub('<i>Tejföl nélkül nem mehetsz haza. Anya megöl.</i>',3);return;}
+ REC.story.d31=Object.assign(REC.story.d31||{},{animal:D.bag.animal||0,virsli:!!D.bag.virsli,elem:!!(D.bag.elem||D.bag.elemRozi),petarda:!!(D.bag.petarda||D.bag.petardaLaci),rozi:D.rozi===2,laci:D.laci,kids:D.kids,feri:D.feri});saveRec();
+ f.lock=true;S.creak(0.2,0,1);fadeTo(1);later(1.2,()=>{SCN='room';newGame();G.storyN2=true;audioLevels();showCard(2);if(!REC.tut2)setTimeout(()=>{if(G.mode==='n2'&&G.state==='play'&&!G.arcade)tutStart();},4200);});}
+
+/* ================= v20: DEC 31 MORNING · NIGHT II ADDITIONS · CH1 ENDINGS ================= */
+const D31={built:false};
+function d31Build(){if(D31.built)return;D31.mom=npcMake('room',{x:3.25,z:3.55,yaw:Math.PI,tint:[0.55,0.25,0.3],hair:[0.35,0.22,0.12],name:'Anya',look:true,robe:true});
+ D31.dad=npcMake('yard',{x:1.9,z:5.35,yaw:0,tint:[0.25,0.3,0.35],hair:[0.2,0.18,0.15],name:'Apa',look:true,fface:T.faceNB});
+ const pb=BS;BS='yard';BG=undefined;D31.plank=MO(g().box(-0.4,0.05,5.9,1.0,1.1,5.98,1),T.kwood,{tint:[0.75,0.55,0.35]});BS=pb;D31.built=true;d31Hide();}
+function d31Hide(){if(!D31.built)return;npcShow(D31.mom,false);npcShow(D31.dad,false);D31.plank.visible=false;}
+function startD31(fromCP){if(!fromCP){REC.story.d31={};REC.story.d31m=0;saveRec();}d31Build();H1_NOCP=true;try{startH1();}finally{H1_NOCP=false;}G.tq=[];sub('',0);$('#ppop').classList.add('hidden');RUN.n1=null;
+ G.d31={st:fromCP&&fromCP.st||'cook',money:0,cook:null,plank:null};G.gm=fromCP&&fromCP.gm||630;G.dark=0.15;G.dayMix=0.9;
+ const h=G.h1;Object.assign(h,{x:0.4,y:0,z:0.2,yaw:Math.PI*0.5,pitch:-0.05,st:'d31',power:true,lamp:false,pc:'off',noteRead:true});Object.values(H1.lamps).forEach(l=>l.on=false);['room','kit','liv'].forEach(k=>{if(H1.lamps[k])H1.lamps[k].on=true;});
+ FIG.visible=false;N3.cre.visible=N3.creE.visible=false;npcShow(D31.mom,G.d31.st!=='shop');npcShow(D31.dad,true);D31.plank.visible=G.d31.st==='shop';
+ G.xit=H1.it.filter(it=>it.pri===1).concat([{z:['kitchen'],b:[2.85,0,3.1,3.65,1.9,4.0],l:'Anya',c:()=>d31Mom(),pri:3}]);
+ G.xitY=H1Y.it.filter(it=>it.pri===1).concat([{b:[1.4,0,4.9,2.4,1.9,5.8],l:'Apa',c:()=>d31Dad(),pri:3},{b:[7.9,0,17.4,11.2,2.2,18.4],l:'Kapu (Hársfa utca)',c:()=>d31Gate(),pri:2}]);
+ G.xhud=d31Hud;G.xupd=null;cpSave('d31',{st:G.d31.st,gm:G.gm,money:G.d31.money});fadeTo(0);
+ later(0.5,()=>sub('<i>December 31., délelőtt. Anya és apa hazaértek a mamától. A konyhából lencse és sült hagyma illata jön.</i>',6));}
+function d31Hud(){const h=G.h1,D=G.d31;$('#h2loc').innerHTML=`${ic('home')} OTTHON · ${h.sc==='yard'?'KERT':(H1.zones.find(z=>z.id===h.zone)||{name:''}).name}`;$('#h2m').innerHTML='';
+ $('#h2items').innerHTML=REC.story.d31m?`<span class="it">${ic('money')} +${REC.story.d31m} Ft anyától</span>`:'';
+ $('#h2obj').innerHTML={cook:'Segíts anyának a konyhában: szerencselencse.',plank:'Menj ki a kertbe, és segíts apának a kennelnél.',shop:'Menj el a boltba: a kerti kapun át ki az utcára.'}[D.st]||'';
+ $('#h2prompt').innerHTML=(()=>{const t=h1Target();return t?`<kbd>E</kbd> ${typeof t.l==='function'?t.l():t.l}`:'';})();$('#clock').textContent=clockStr(G.gm);$('#date').textContent='DEC 31 · 2026';}
+function d31Mom(){const D=G.d31;if(D.st!=='cook'){sub(D.st==='plank'?'<i>Anya: „Apád kint vár a kennelnél.”</i>':'<i>Anya: „Tejföl! Ne felejtsd el!”</i>',3);return;}
+ dlg([{n:'Anya',t:'Na végre, felkeltél! Dél van, kicsim.'},{n:'Anya',t:'Segíts a lencsével. Szilveszterkor lencsét kell enni, az hozza a pénzt és a szerencsét. Itt a recept, csináld sorban.'}],()=>cookGame());}
+function cookGame(){softUnlock();const ord=['hagyma','lencse','babérlevél','víz'],all=shuffle(['hagyma','lencse','babérlevél','víz','fahéj','csokoládé']);const st={i:0,miss:0,ph:'add',heat:55,stir:70,t:0,ok:0,drift:rnd(-1,1)};const D=G.d31;
+ mgOpen({render(){if(st.ph==='add'){$('#mgbox').innerHTML=`<div class="mgT">${ic('fire')} SZERENCSELENCSE</div><div class="kpw"><div class="note kpn"><div class="nh">Anya receptje</div>${ord.map((o,k)=>`<b>${k+1}.</b> ${k<st.i?'<s>'+o+'</s>':o}`).join('<br>')}<br><small>Sorrendben tedd a lábasba!</small></div><div class="ckb">${all.map(o=>`<button data-o="${o}">${o}</button>`).join('')}</div></div><div class="mgH">kattints a hozzávalókra a recept sorrendjében</div>`;
+   $('#mgbox').querySelectorAll('[data-o]').forEach(b=>b.onclick=ev=>{ev.stopPropagation();const o=b.dataset.o;if(o===ord[st.i]){st.i++;S.pick();if(st.i>=ord.length){st.ph='cook';st.t=0;sub('<i>Anya: „Most kevergesd, és figyelj a lángra!”</i>',3);}this.render();}else{st.miss++;S.err();sub(o==='csokoládé'||o==='fahéj'?'<i>Anya: „Csokit a lencsébe?! Te jó ég.”</i>':'<i>Anya: „Nem, nem, az még nem jön!”</i>',2.5);}});}
+  else $('#mgbox').innerHTML=`<div class="mgT">${ic('fire')} FŐZÉS</div><div class="mgD">Tartsd a lángot a zöld sávban (<kbd>A</kbd>/<kbd>D</kbd>), és kevergesd (<kbd>SPACE</kbd> / <kbd>E</kbd> nyomkodva), hogy ne égjen le!</div><div class="qlab">LÁNG</div><div class="mbar ckh"><i id="ckz"></i><b id="ckm"></b></div><div class="qlab">KEVERÉS</div><div class="mbar"><i id="cks"></i></div><div class="mbar tbar"><i id="ckt" style="width:100%"></i></div>`;},
+  upd(dt){if(st.ph!=='cook')return;st.t+=dt;st.drift+=rnd(-1,1)*dt*2;st.drift=clamp(st.drift,-1.6,1.6);st.heat=clamp(st.heat+st.drift*dt*14+((KEYS.KeyD||KEYS.ArrowRight)?28*dt:0)-((KEYS.KeyA||KEYS.ArrowLeft)?28*dt:0),0,100);st.stir=Math.max(0,st.stir-dt*16);
+   if(st.heat>=40&&st.heat<=70&&st.stir>25)st.ok+=dt;const m=document.getElementById('ckm'),s=document.getElementById('cks'),tt=document.getElementById('ckt');if(m)m.style.left=st.heat+'%';if(s){s.style.width=st.stir+'%';s.style.background=st.stir<25?'#d23a1a':'';}if(tt)tt.style.width=Math.max(0,100-st.t/10*100)+'%';
+   if(st.t>=10){mgClose();const good=st.ok>=7.5&&st.miss===0;D.cook=good?'perfect':st.ok>=5?'ok':'burnt';
+    if(good){REC.story.d31m=500;saveRec();ach('d31_lencse');}D.st='plank';npcShow(D31.mom,true);cpSave('d31',{st:'plank',gm:G.gm});
+    dlg([{n:'Anya',t:good?'Hű, ez tökéletes lett! Tessék, itt egy ötszázas, vegyél magadnak valamit a boltban.':st.ok>=5?'Na, egész jó lett. Kicsit sós, de jó.':'Kicsit… odaégett. Sebaj, majd apád megeszi.'},{n:'Anya',t:'Most menj ki apádhoz, a kennelnél szöszöl. Aztán el kéne menni a boltba tejfölért.'}]);}},
+  key(c){if(st.ph==='cook'&&(c==='Space'||c==='KeyE')){st.stir=Math.min(100,st.stir+11);tone({f:rnd(300,420),dur:.03,g:.03,type:'triangle'});}}});}
+function d31Dad(){const D=G.d31;if(D.st==='cook'){sub('<i>Apa: „Előbb segíts anyádnak, aztán gyere.”</i>',3);return;}if(D.st==='shop'){sub('<i>Apa: „Tejföl, fiam. Tejföl.”</i>',3);return;}
+ dlg([{n:'Apa',t:'Na, itt vagy. Fogd meg ezt a deszkát. Felszögelem a kennel elé, hogy éjjel ne lássák a villanásokat.'},{n:'Apa',t:'Tavaly Bodri majdnem kiásta magát a petárdák miatt. Na, üsd be a szögeket, én tartom.'}],()=>plankGame());}
+function plankGame(){softUnlock();const D=G.d31,st={n:0,need:4,hits:0,miss:0,x:0,dir:1,zone:rnd(0.3,0.7),done:false};
+ mgOpen({render(){$('#mgbox').innerHTML=`<div class="mgT">${ic('hammer')} SZÖGELÉS</div><div class="mgD">Üss, amikor a jel a zöld sávban van (<kbd>E</kbd> / <kbd>SPACE</kbd> / kattintás). Szögenként két jó ütés kell.</div><div class="ctb"><div class="ctz" id="plz" style="left:${(st.zone-0.08)*100}%;width:16%"></div><div class="ctm" id="plm"></div></div><div class="qlab">SZÖGEK: ${st.n}/${st.need} · elgörbült: ${st.miss}</div>`;},
+  upd(dt){if(st.done)return;st.x+=st.dir*dt*(1.0+st.n*0.15);if(st.x>1){st.x=1;st.dir=-1;}if(st.x<0){st.x=0;st.dir=1;}const m=document.getElementById('plm');if(m)m.style.left=st.x*100+'%';},
+  hit(){if(st.done)return;if(Math.abs(st.x-st.zone)<0.08){st.hits++;S.hammer?S.hammer(0.3):S.bang(0.2,0);G.shake=0.12;if(st.hits>=2){st.hits=0;st.n++;st.zone=rnd(0.2,0.8);}}else{st.miss++;S.err();sub('<i>Apa: „Au! A szög elgörbült. Semmi baj, van még.”</i>',2);}
+   if(st.n>=st.need){st.done=true;mgClose();D.plank=st.miss<=2;REC.story.d31=Object.assign(REC.story.d31||{},{plank:D.plank});saveRec();D.st='shop';D31.plank.visible=true;cpSave('d31',{st:'shop',gm:G.gm});
+    dlg([{n:'Apa',t:D.plank?'Szép munka! Ez kibírja az éjszakát.':'Hát… kicsit ferde, de majd megtartja.'},{n:'Apa',t:'Este mi lent leszünk a nappaliban. Te úgyis a gép előtt ülsz, mi? Csak a kutyákra figyelj.'},{n:'Apa',t:'Anyád tejfölt akar a lencséhez. Ugorj el a Sarki ABC-be, a kerti kapun át gyorsabb.'}]);return;}this.render();},
+  key(c){if(c==='KeyE'||c==='Space')this.hit();},click(){this.hit();}});}
+function d31Gate(){const D=G.d31;if(D.st!=='shop'){sub('<i>Előbb segíts otthon.</i>',2.5);return;}const h=G.h1;h.lock=true;S.creak(0.2,0,1);fadeTo(1);later(1.0,()=>{d31Hide();G.d31=null;G.xit=G.xitY=G.xhud=null;d31TownStart();});}
+/* ---- night II: story consequences, Animal fatigue ---- */
+function n2S(){return (!ARC_ON&&!RUN.dev&&REC.story.d31)||{};}
+function n2DogF(){const s=n2S();let f=1;if(s.virsli)f*=1.1;if(s.plank)f*=1.1;if(s.laci==='nice')f*=1.12;if(s.laci==='rude')f*=0.86;if(s.petarda)f*=0.92;return f;}
+function n2PhoneF(){return n2S().petarda?1.3:1;}
+const ANIM={built:false};
+function animBuild(){if(ANIM.built)return;const pb=BS;BS='room';BG=undefined;ANIM.c=[0,1,2].map(i=>M(g().box(0.6+i*0.1,0.76,-1.62,0.67+i*0.1,0.91,-1.55,1),T.animal,{kind:'in',emis:[0.12,0.12,0.12]}));BS=pb;ANIM.built=true;animShow(0);}
+function animShow(n){if(!ANIM.built)return;ANIM.c.forEach((m,i)=>m.visible=i<n);}
+function fatInit(){animBuild();const s=n2S();G.cans=ARC_ON?2:(s.animal!=null?s.animal:1);G.fat=0;G.fatT=0;G.sleepT=0;G.jit=0;G.drinks=[];animShow(G.cans);}
+function fatUpd(dt,dg){if(G.cans==null)fatInit();if(G.gm>1320&&!G.mid)G.fat=Math.min(100,G.fat+dg*0.36);G.jit=Math.max(0,G.jit-dt);
+ const b=G.fat>45?Math.min(2.4,(G.fat-45)/24):0,el=cv;el.style.filter=b>0.05?`blur(${b.toFixed(2)}px) brightness(${(1-b*0.06).toFixed(2)})`:'';
+ if(G.fat>72&&!G.mid){G.fatT-=dt;if(G.fatT<=0){G.fatT=rnd(18,30);G.sleepT=1.3;S.breath&&S.breath(0,0.2);sub('<i>Lecsukódik a szemed…</i>',1.5);}}
+ if(G.sleepT>0){G.sleepT-=dt;$('#fade').style.transition='none';$('#fade').style.opacity=G.sleepT>0?Math.min(0.96,Math.sin(Math.PI*clamp(1-G.sleepT/1.3,0,1))*1.1):0;if(G.sleepT<=0){$('#fade').style.opacity=0;$('#fade').style.transition='';}}
+ if(G.fat>50&&!G.fatMsg){G.fatMsg=1;sub(G.cans>0?'<i>Ásítasz. Egy Animal jól jönne. (az asztalon, a monitor mellett)</i>':'<i>Ásítasz. Bárcsak vettél volna Animalt.</i>',5);}}
+function drinkAnimal(){if(!(G.cans>0)){sub('<i>Üres. Csak az illata maradt.</i>',2);return;}G.cans--;animShow(G.cans);G.fat=Math.max(0,G.fat-58);G.fatMsg=0;S.click();tone({f:180,dur:.25,g:.06,type:'sawtooth',lp:900});
+ G.drinks.push(G.rt);G.drinks=G.drinks.filter(t=>G.rt-t<90);if(G.drinks.length>=2){G.jit=12;sub('<i>Túl sok Animal. Remeg a kezed, kalapál a szíved.</i>',3.5);}else sub('<i>Pssszt. Egy Animal. Kitisztul a fejed.</i>',3);
+ G.drunk=(G.drunk||0)+1;if(G.drunk>=3)ach('animal3');}
+function fatClear(){cv.style.filter='';}
+/* ---- midnight countdown ---- */
+const MID={built:false};
+function midBuild(){if(MID.built)return;n3Build();MID.mom=npcMake('yard',{x:3.4,z:3.2,yaw:Math.PI,tint:[0.55,0.25,0.3],hair:[0.35,0.22,0.12],robe:true});MID.dad=npcMake('yard',{x:4.3,z:3.4,yaw:Math.PI,tint:[0.25,0.3,0.35],hair:[0.2,0.18,0.15],fface:T.faceNB});MID.built=true;midHide();}
+function midHide(){if(!MID.built)return;npcShow(MID.mom,false);npcShow(MID.dad,false);}
+function midStart(){midBuild();closeOv();G.mid={t:0,c:10};SCN='yard';npcShow(MID.mom,true);npcShow(MID.dad,true);G.eye=[3.9,1.62,1.3];G.yaw=Math.PI;G.pitch=0.12;G.dark=1;G.hallI=0;showRoomUI(false);$('#hud').classList.add('hidden');$('#chaosWrap').classList.add('hidden');$('#hint').textContent='';
+ MID.mom.yaw=MID.dad.yaw=Math.PI;npcPlace(MID.mom);npcPlace(MID.dad);sub('<i>Anya kiabál fel: „Gyere le! Mindjárt éjfél!” Leszaladsz a kertbe.</i>',4);G.n3=G.n3||null;}
+function midUpd(dt){const m=G.mid;m.t+=dt;G.rt+=dt;G.eye[1]=1.62;const ty=Math.PI+Math.sin(m.t*0.4)*0.25+(G.mx-0.5)*0.5;G.yaw+=angDiff(ty,G.yaw)*Math.min(1,dt*3);G.pitch+=(0.18-(G.my-0.5)*0.3-G.pitch)*Math.min(1,dt*3);
+ if(m.t>4&&m.c>0&&m.t>4+(10-m.c)){sub(`<b style="font-size:28px">${m.c}…</b>`,1.1);tone({f:440+(10-m.c)*20,dur:.08,g:.05,type:'square'});m.c--;if(m.c===0)m.zero=m.t+1;}
+ if(m.zero&&m.t>=m.zero&&!m.boom){m.boom=1;sub('<b style="font-size:30px">BOLDOG ÚJ ÉVET!</b>',3.5);for(let i=0;i<10;i++)setTimeout(()=>{if(G.mid)fwNear(rnd(8,22));},i*260);S.bark(0.3,0.2);G.fw=1.2;}
+ if(m.boom&&m.t>m.zero+2.6&&!m.fig){m.fig=1;N3.cre.visible=N3.creE.visible=true;N3.cre.model=N3.creE.model=M4.trs(-1.8,0,17.4,0);setTimeout(()=>{N3.cre.visible=N3.creE.visible=false;},1300);S.sting(0.4);lore('ejfel');}
+ if(m.boom&&m.t>m.zero+5&&!m.end){m.end=1;sub('<i>Anya megölel. Apa a kutyákra néz: „Na, menj vissza a géphez, admin úr.”</i>',4);}
+ if(m.end&&m.t>m.zero+8.5&&!m.back){m.back=1;fadeTo(1);setTimeout(()=>{midHide();if(G.mode!=='n2')return;SCN='room';G.mid=null;G.gm=Math.max(G.gm,1443);G.eye=[0,1.2,0.35];showRoomUI(true);fadeTo(0);if(G.state==='play'&&G.mode==='n2'&&G.dc){dcCreepy('boldog új évet. 2006 óta itt vagyok. ugyanabban a szobában.');lore('dcmsg');}},900);}
+ if(Math.random()<dt*1.5)fwNear(rnd(12,30));fwUpd(dt);}
+/* ---- arcade weekly challenge ---- */
+function weekId(){const d=new Date(),y=d.getUTCFullYear(),s=new Date(Date.UTC(y,0,1)),w=Math.ceil(((d-s)/864e5+s.getUTCDay()+1)/7);return y+'-H'+String(w).padStart(2,'0');}
+function weekPreset(){let h=0;for(const c of weekId())h=(h*31+c.charCodeAt(0))>>>0;const o={};ARCK.forEach(([k],i)=>{o[k]=1+((h>>>(i*3))%3);});return o;}
+function arcScore2(won){const s=G.stats||{};return Math.max(0,(s.good||0)*100-(s.bad||0)*150-(s.miss||0)*60+Math.round((G.gm-900)*4)+(won?3000:0)+ARCK.reduce((a,[k])=>a+REC.arc[k]*250,0));}
+function arcEnd(won){if(!ARC_ON||!G.stats)return '';const sc=arcScore2(won);let txt=`<br>ARCADE pontszám: <b>${sc}</b>`;if(REC.arcWeekOn){const w=weekId();REC.arcWeek=REC.arcWeek||{};const best=REC.arcWeek[w]||0;if(sc>best){REC.arcWeek[w]=sc;txt+=' · <b>új heti rekord!</b>';}else txt+=` · heti rekord: ${best}`;if(won)ach('week_win');saveRec();}return txt;}
+/* ---- chapter 1 endings ---- */
+function end1Score(){const s=REC.story.d31||{};let k=0;if(s.rozi)k++;if(s.laci==='nice')k++;if(s.plank)k++;if(REC.story.virsli==='home')k++;if(!REC.story.keyLost)k++;if(s.kids==='gave')k++;return k;}
+function end1Kind(){return end1Score()>=4?'good':'bad';}
+
+/* ================= v20: CHAPTER II · NINCS OTT ================= */
+let C2S=null;if(!REC.n.c2)REC.n.c2={won:0,best:0};
+function c2New(){return {kw:{nincs_ott:1},f:{},keys:false,dest:false,items:{},pwFail:0,forum:false,visits:0};}
+const C2K={};
+function c2Keys(){if(C2K.m)return;const pb=BS;BS='room';BG=undefined;if(!T.ckey)T.ckey=mk(16,16,(x,w,h)=>{x.fillStyle='#5a3a22';x.fillRect(0,0,w,h);x.fillStyle='#2a1a10';x.fillRect(7,0,2,4);x.fillStyle='#d8b850';x.beginPath();x.arc(8,6,3,0,7);x.fill();x.fillStyle='#5a3a22';x.beginPath();x.arc(8,6,1.4,0,7);x.fill();x.fillStyle='#c8c8d0';x.fillRect(7,8,2,7);x.fillRect(9,11,2,1);x.fillRect(9,13,2,1);x.fillStyle='#1a1a1a';x.fillRect(4,9,3,5);});C2K.m=M(g().box(2.55,1.36,-2.59,2.71,1.52,-2.55,1),T.ckey,{kind:'in',emis:[0.35,0.32,0.25]});BS=pb;C2K.m.visible=false;}
+function c2Obj(){const s=C2S,f=s.f;if(!s.items.read)return 'Ülj le a géphez a szobádban, és nézz utána: ki az a „nincs_ott”?';
+ if(!s.forum&&!(f.rozi&&f.laci&&f.feri))return 'Kérdezd ki a szomszédokat a Hársfa utcában (Rozi néni, Laci, Feri bácsi, Marika néni a boltban).';
+ if(!s.forum)return 'Próbálj belépni Dani régi fórumába a gépen. A jelszóhoz tippek: Rozi néni és az újságcikk.';
+ if(!s.keys)return 'Megvan, hová ment Dani. Vedd el apa autókulcsát az előszobában.';
+ if(!s.drove)return 'Indulj el apa Suzukijával a Hollókői kőfejtőhöz (az autó a ház előtt áll).';return 'Keresd meg Danit és Fecskét a kőfejtőnél.';}
+function c2Items(){const s=C2S;if(!s)return '';const L=[];if(s.keys)L.push(`<span class="it on">${ic('key')} autókulcs</span>`);if(s.items.nokia)L.push(`<span class="it on">${ic('phone')} régi Nokia</span>`);if(s.items.nyakorv)L.push(`<span class="it on">${ic('dog')} Fecske nyakörve</span>`);if(REC.lore.marika)L.push(`<span class="it on">${ic('heart')} Marika üzenete</span>`);return L.join('');}
+/* ---- house part (h1 controller) ---- */
+function startC2(o){o=o||{};if(!C2S||o.fresh)C2S=o.state?JSON.parse(JSON.stringify(o.state)):c2New();c2Keys();d31Build();d31Hide();
+ H1_NOCP=true;try{startH1();}finally{H1_NOCP=false;}G.tq=[];sub('',0);$('#ppop').classList.add('hidden');RUN.n1=null;G.c2=true;G.gm=o.gm||900;G.dark=0.5;G.dayMix=0.45;
+ const h=G.h1;Object.assign(h,{x:0.2,y:0,z:-0.3,yaw:0,pitch:-0.1,st:'c2',power:true,lamp:false,pc:'off',noteRead:true});Object.values(H1.lamps).forEach(l=>l.on=false);['room','kit','liv'].forEach(k=>{if(H1.lamps[k])H1.lamps[k].on=true;});
+ FIG.visible=false;N3.cre.visible=N3.creE.visible=false;C2K.m.visible=!C2S.keys;
+ G.xit=H1.it.filter(it=>it.pri===1).concat([{z:['room'],b:[-0.95,0.7,-1.95,0.45,1.35,-1.45],l:'Számítógép',c:()=>browserOpen(),pri:3},{z:['hall','stairs'],b:[2.45,1.3,-2.6,2.8,1.6,-2.45],l:'Apa autókulcsa',c:()=>{C2S.keys=true;C2K.m.visible=false;S.pick();sub('<i>Apa tartalék kulcsa a régi Suzukihoz. Meg fogja érteni. Remélhetőleg.</i>',4);},cond:()=>!C2S.keys,pri:3}]);
+ G.xitY=H1Y.it.filter(it=>it.pri===1).concat([{b:[7.9,0,17.4,11.2,2.2,18.4],l:'Kapu (Hársfa utca)',c:()=>c2ToTown(),pri:2}]);
+ G.xhud=c2Hud;if(o.yard){h1GoYard();const hh=G.h1;hh.x=9.4;hh.z=16.6;hh.yaw=0;}
+ cpSave('c2house',{state:C2S,gm:G.gm});fadeTo(0);
+ if(!o.yard&&!C2S.started){C2S.started=1;later(0.6,()=>sub('<i>2027. január 3., vasárnap délután. A szüleid visszavitték a tálakat a mamához, estére jönnek. A köd nem oszlik.</i>',6));later(7,()=>sub('<i>Négy éjszaka. Egy név, ami mindig ott volt: „nincs_ott”. Ideje kideríteni, ki ez.</i>',5.5));}}
+function c2Hud(){const h=G.h1;$('#h2loc').innerHTML=`${ic('home')} OTTHON · ${h.sc==='yard'?'KERT':(H1.zones.find(z=>z.id===h.zone)||{name:''}).name}`;$('#h2m').innerHTML='';$('#h2items').innerHTML=c2Items();$('#h2obj').innerHTML=c2Obj();
+ $('#h2prompt').innerHTML=(()=>{const t=h1Target();return t?`<kbd>E</kbd> ${typeof t.l==='function'?t.l():t.l}`:'';})();$('#clock').textContent=clockStr(G.gm);$('#date').textContent='JAN 03 · 2027';}
+function c2ToTown(){const h=G.h1;h.lock=true;S.creak(0.2,0,1);fadeTo(1);const gm=G.gm;later(1.0,()=>c2TownGo(gm));}
+function c2TownGo(gm){frStart('town',{chap:'c2',x:7.2,z:7.25,yaw:-Math.PI/2,dark:0.62,gm});G.fr.loc='HÁRSFA UTCA · ALKONY';G.fr.obj=c2Obj();cpSave('c2town',{state:C2S,gm:G.gm});}
+function c2Home(){const f=G.fr;f.lock=true;S.creak(0.2,0,1);fadeTo(1);later(1.0,()=>startC2({yard:true,gm:G.gm}));}
+function c2TownUpd(dt){const f=G.fr;G.gm=Math.min(1080,G.gm+dt/5);f.obj=c2Obj();}
+/* ---- browser ---- */
+const NRM=s=>s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^a-z0-9_ ]/g,' ').replace(/\s+/g,' ').trim();
+const WEB=[
+ {id:'srv',kw:['nincs_ott','nincs ott','nincsott','kodfalva cs','cs szerver','szerver'],t:'KÖDFALVA CS 1.6 – szerverlista (archív)',u:'archiv.kodfalvacs.extra.hu',s:'Ködfalva CS 1.6 szerver, 2004–2007. Adminok: nincs_ott, dzsoni. A szerver 2007 januárjában megszűnt.',
+  p:()=>`<h3>KÖDFALVA CS 1.6</h3><p>Közösségi Counter-Strike szerver, Ködfalva, 2004–2007.</p><p><b>Adminok:</b><br>• <b>nincs_ott</b> (alapító, a szerver nála futott otthon)<br>• dzsoni</p><p>Fórum: <u>kodfalvacs fórum (archív)</u>. Az utolsó bejegyzés dátuma: 2006.12.31.</p><p style="opacity:.6">„A szerver 2007. január 2-án leállt. Köszönünk mindent.”</p>`,un:['fórum','dzsoni','eltűnt']},
+ {id:'cikk',kw:['eltunt','varga','dani','daniel','kodfalva 2006','2006 szilveszter','hars','eltunes'],t:'Ködfalvi Hírek – Szilveszter éjjel eltűnt egy fiú (2007.01.03.)',u:'kodfalvihirek.hu/archiv/2007/01/03',s:'Szilveszter éjjel nyoma veszett a 16 éves Varga Dánielnek…',
+  p:()=>`<h3>Szilveszter éjjel eltűnt egy 16 éves fiú</h3><p><i>Ködfalvi Hírek, 2007. január 3.</i></p><p>Szilveszter éjjel nyoma veszett a 16 éves <b>Varga Dánielnek</b>. A fiú a <b>Hársfa utca 12.</b> alatti családi házból tűnt el, ahol egyedül töltötte az éjszakát; szülei rokonoknál voltak. A család kutyája is eltűnt.</p><p>A rendőrség és a helyi önkéntesek a <b>Hollókői kőfejtőnél</b> is kutattak, de eredménytelenül. Az édesanya, aki a Hársfa utcai Sarki ABC-ben dolgozik, kéri, hogy aki bármit tud, jelentkezzen.</p><p style="opacity:.7">„Csak azt mondják, nincs ott. Sehol nincs ott” – mondta lapunknak.</p>`,un:['hollókő','fecske'],lore:'cikk'},
+ {id:'bany',kw:['holloko','banya','1958','kofejto','taran','tarna'],t:'Helytörténet: A hollókői bányaszerencsétlenség, 1958',u:'kodfalva-helytortenet.blog.hu',s:'1958. december 31-én hét bányász rekedt a tárnában…',
+  p:()=>`<h3>A hollókői bányaszerencsétlenség</h3><p>1958. december 31-én este hét bányász rekedt a Hollókői kőfejtő tárnájában. A túlélők elmondása szerint „a köd a bánya mélyéből jött fel”, és olyan sűrű volt, hogy a lámpák fénye sem hatolt át rajta.</p><p>A tárnát 1959-ben lezárták és ráccsal elzárták. A helyiek azóta sem járnak fel szilveszterkor a hegyre.</p><p>Az út: Ködfalvától 4 km, a Hollókői úton felfelé, a kápolnaromnál balra.</p>`,un:['ködember'],lore:'bany1958'},
+ {id:'leg',kw:['kodember','legenda','kod','rem','szellem'],t:'Néprajzi gyűjtés: A Ködember',u:'nepmonda.hu/kodember',s:'Az óév utolsó éjszakáin a köd lejön a hegyről…',
+  p:()=>`<h3>A Ködember</h3><p>„Az óév utolsó éjszakáin a köd lejön a hegyről. Azt viszi el, aki egyedül van, és akit senki nem hív haza a nevén. Akit elvitt, az ott marad a ködben, és minden évben visszajön oda, ahol utoljára otthon volt.”</p><p style="opacity:.7">Gyűjtötte: Kertész Ilona, Ködfalva, 1962.</p>`,lore:'legenda'},
+ {id:'fecske',kw:['fecske','kutya','elveszett'],t:'Apróhirdetés: Elveszett kutya (2007)',u:'apro.kodfalva.hu',s:'Elveszett Fecske, fekete keverék kutya, vörös nyakörv…',p:()=>`<h3>Elveszett kutya</h3><p>Fekete keverék szuka, <b>Fecske</b> névre hallgat. Vörös nyakörv, bádogbiléta. Szilveszter éjjel szökött el a Hársfa utcából. Becsületes megtaláló jelentkezzen a Sarki ABC-ben!</p>`},
+ {id:'forum',kw:['forum','kodfalvacs','belepes','login','jelszo'],t:'kodfalvacs fórum – Bejelentkezés (archív)',u:'archiv.kodfalvacs.extra.hu/forum',s:'A fórum archivált tartalma csak bejelentkezés után olvasható.',p:null,login:true},
+ {id:'animal',kw:['animal','energiaital'],t:'ANIMAL energiaital – 500 ml vadállati energia',u:'animal-drink.hu',s:'Ébren tart. Egész éjjel. Akkor is, ha nem akarod.',p:()=>`<h3>ANIMAL</h3><p>Vadállati energia. 500 ml.<br><small>Fogyasztását 16 év alatt, terhesség idején és szilveszter éjjel egyedül nem javasoljuk.</small></p>`},
+ {id:'meta',kw:['kulonos szilveszter','strange new year','claude'],t:'Különös Szilveszter',u:'github.com/…',s:'Egy PS1-stílusú horrorjáték. Te most benne vagy.',p:()=>`<h3>Különös Szilveszter</h3><p>Ne nézz hátra.</p>`}];
+const FORUM=`<h3>kodfalvacs fórum · nincs_ott profilja</h3>
+<div class="fpost"><b>nincs_ott</b> · 2006.12.31. 23:47<br>Fecske kiszökött a petárdák miatt, a hegy felé futott. Megyek utána. Admin AFK. Ha nem jövök vissza, mondjátok meg anyunak, hogy nincs ott semmi a ködben. Nincs ott semmi.</div>
+<div class="fpost"><b>nincs_ott</b> · 2006.12.31. 22:10<br>boldog szilvesztert mindenkinek. én itthon adminkodok, a szüleim a nagyinál. fecske remeg a petárdáktól, szegény.</div>
+<div class="fpost pm"><b>Privát üzenet · dzsoni</b> · 2007.01.01. 03:12 · <i>olvasatlan</i><br>tesó bocs hogy nem mentem át, buliban voltam. anyád itt sír nálunk. hol vagy? írj vissza.</div>
+<div class="fpost"><b>Melléklet: terkep.jpg</b><br><div class="fmap"><svg viewBox="0 0 200 110"><path d="M10 100 C 50 90, 60 60, 100 55 S 150 30, 180 20" stroke="#5a3a1a" stroke-width="3" fill="none" stroke-dasharray="6 4"/><text x="8" y="96" font-size="8">Ködfalva</text><rect x="95" y="44" width="10" height="8" fill="#6a5a4a"/><text x="78" y="40" font-size="7">kápolnarom</text><circle cx="170" cy="22" r="10" fill="none" stroke="#3a3a3a"/><text x="140" y="44" font-size="7">kőfejtő / tárna</text><text x="165" y="26" font-size="12" fill="#a01010">X</text></svg></div>„Fecske kedvenc helye. Itt nem szól a petárda.”</div>`;
+function browserOpen(){softUnlock();const s=C2S;const st={q:'',page:null,res:null,login:false};C2S.visits++;
+ const chips=()=>Object.keys(s.kw).map(k=>`<span class="bchip" data-q="${k}">${k}</span>`).join('');
+ const search=q=>{const n=NRM(q);st.q=q;st.page=null;st.login=false;if(!n){st.res=[];return;}st.res=WEB.filter(w=>w.kw.some(k=>{const kk=NRM(k);return n.includes(kk)||(kk.length>3&&kk.includes(n))||n.split(' ').some(t=>t.length>2&&kk.split(' ').includes(t));}));S.click();};
+ const openR=w=>{if(w.login){st.login=true;st.page=null;return;}st.page=w;s.items.read=1;if(w.un)w.un.forEach(k=>s.kw[k]=1);if(w.lore)lore(w.lore);};
+ mgOpen({big:true,render(){let body='';
+   if(st.login&&!s.forum)body=`<div class="bpage"><h3>kodfalvacs fórum · Bejelentkezés</h3><p>Felhasználónév: <b>nincs_ott</b></p><p>Jelszó: <input id="bpw" type="password" autocomplete="off" spellcheck="false"> <button id="bgo">BELÉPÉS</button></p>${s.pwFail>=2?'<p class="bhint">Jelszó-emlékeztető: „a legjobb barátom + amikor születtem”</p>':''}${s.pwFail?'<p class="berr">Hibás jelszó.</p>':''}</div>`;
+   else if(st.login&&s.forum)body=`<div class="bpage">${FORUM}</div>`;
+   else if(st.page)body=`<div class="bpage"><div class="burl">${st.page.u}</div>${st.page.p()}</div>`;
+   else if(st.res)body=st.res.length?st.res.map((w,i)=>`<div class="bres" data-r="${i}"><div class="burl">${w.u}</div><b>${w.t}</b><div>${w.s}</div></div>`).join(''):`<div class="bpage"><p>Nincs találat erre: <b>${st.q.replace(/</g,'')}</b></p></div>`;
+   else body=`<div class="bpage bhome"><div class="blogo">Keresgélő</div><p>Írd be, mire vagy kíváncsi, vagy kattints egy már ismert kifejezésre lent.</p></div>`;
+   $('#mgbox').innerHTML=`<div class="bbar"><b class="bback">${ic('arrowR')}</b><input id="bq" value="${(st.q||'').replace(/"/g,'')}" placeholder="Keresés…" autocomplete="off" spellcheck="false"><button id="bs">KERESÉS</button></div><div class="bchips">${chips()}</div><div class="bbody">${body}</div><div class="mgH"><kbd>ENTER</kbd>: keresés · <kbd>ESC</kbd> / ✕: felállni a géptől</div>`;
+   const q=$('#bq');if(q){q.addEventListener('focus',()=>q.select());if(!st.page&&!st.login)q.focus();}
+   const self=this;$('#bs').onclick=ev=>{ev.stopPropagation();search($('#bq').value);self.render();};
+   $('#mgbox').querySelectorAll('.bchip').forEach(c=>c.onclick=ev=>{ev.stopPropagation();search(c.dataset.q);self.render();});
+   $('#mgbox').querySelectorAll('.bres').forEach(r=>r.onclick=ev=>{ev.stopPropagation();openR(st.res[+r.dataset.r]);self.render();});
+   const bb=$('#mgbox').querySelector('.bback');if(bb)bb.onclick=ev=>{ev.stopPropagation();if(st.page||st.login){st.page=null;st.login=false;}else{st.res=null;st.q='';}self.render();};
+   const bg=$('#bgo');if(bg){const pw=$('#bpw');pw.focus();const tryPw=()=>{if(NRM(pw.value).replace(/ /g,'')==='fecske1990'){s.forum=true;s.dest=true;S.unlock&&S.unlock();['forum','pm','terkep'].forEach(k=>lore(k,k!=='forum'));sub('<i>Bejutottál. Dani utolsó bejegyzése szilveszter éjjel, 23:47-kor született.</i>',5);}else{s.pwFail++;S.err();}self.render();};bg.onclick=ev=>{ev.stopPropagation();tryPw();};pw.onkeydown=ev=>{if(ev.key==='Enter'){ev.preventDefault();tryPw();}};}},
+  keyRaw(e){const t=e.target;if(e.key==='Escape'){this.close();e.preventDefault();return true;}if(t&&t.id==='bq'){if(e.key==='Enter'){search(t.value);this.render();e.preventDefault();}return true;}if(t&&t.id==='bpw')return true;return false;},
+  key(){},esc(){this.close();},close(){mgClose();$('#mg').classList.remove('bigm');const h=G.h1;if(h)h.sit=null;}});
+ $('#mg').classList.add('bigm');}
+/* ---- town talk (ch2) ---- */
+function c2Talk(who){const s=C2S,f=s.f;
+ if(who==='rozi'){f.rozi=1;s.kw.fecske=1;dlg([{n:'Rozi néni',t:'Szervusz, kicsim. Sápadt vagy. Rosszul aludtál?'},{n:'Te',t:'Rozi néni… mit tud a Varga fiúról? Daniról?'},{n:'Rozi néni',t:'Jaj, Dani… Okos gyerek volt. Mindig a gép előtt ült, mint te. Sokszor vigyáztam rá, amikor kicsi volt.'},{n:'Rozi néni',t:'Volt egy fekete kutyája, Fecske. Imádta. Mindenhez a kutyája nevét használta: jelszónak, a biciklilakatra… még a születési évét is mindig mögé írta, hogy ne felejtse el.'},{n:'Rozi néni',t:'Szilveszterkor eltűntek. Mindketten. Az anyja azóta is ott áll a boltban minden nap.'}],()=>lore('rozi',true));}
+ else if(who==='feri'){f.feri=1;s.kw['hollókő']=1;dlg([{n:'Feri bácsi',t:'Tudtam, hogy egyszer kérdezni fogsz. Abban a házban laksz.'},{n:'Feri bácsi',t:'Azon az éjjelen a Hollókői úton futott felfelé, a kutya után. A kápolnaromnál balra fordult, a kőfejtő felé. Ott, ahol ötvennyolcban a bányászok.'},{n:'Feri bácsi',t:'A köd a tárnából jön. Ha felmész, vigyél lámpát. És ha szólít, ne a nevedet mondd. Az övét.'}],()=>lore('feri',true));}
+ else if(who==='laci'){f.laci=1;s.kw.dzsoni=1;dlg([{n:'Laci',t:'…Dani. Húsz éve senki nem kérdezett róla.'},{n:'Laci',t:'A legjobb haverom volt. Én voltam a „dzsoni” a szerveren. Szilveszterkor át kellett volna mennem hozzá, de elmentem buliba.'},{n:'Laci',t:'Írtam neki éjjel. Sosem olvasta el. Azóta durrogtatok minden évben, olyan hangosan, ahogy csak lehet. Hogy ne halljam, ahogy hív.'},{n:'Laci',t:'A kőfejtőhöz járt mindig Fecskével. A kápolnarom volt a „bázisa”. Ha felmész… mondd meg neki, hogy sajnálom.'}]);}
+ else if(who==='marika'){dlg([{n:'Marika néni',t:'Szia, kicsim. Vasárnap csak délig vagyok nyitva, de neked kiszolgállak. Mi kell?',opts:[
+   {l:'Danit keresem. A fiát.',then:[{n:'Marika néni',t:'…'},{n:'Marika néni',t:'Húsz éve senki nem mondta ki a nevét ebben a boltban.'},{n:'Marika néni',t:'A rendőrök azt mondták: nincs ott. A hegyen se, a bányában se. „Nincs ott, asszonyom.” Mintha ettől könnyebb lett volna.'},{n:'Marika néni',t:'Ha valaha megtalálod… mondd meg neki, hogy nem haragszom. Hogy hazavárom. Minden szilveszterkor hazavárom.'}],f:()=>{f.marika=1;}},
+   {l:'Csak egy Animalt kérek.',then:[{n:'Marika néni',t:'A fiam is mindig ezt itta. Tessék, ajándék.'}]}]}],()=>{if(f.marika){lore('marika');lore('foto',true);}});}
+ else if(who==='kids'){const gave=REC.story.d31&&REC.story.d31.kids==='gave';
+  if(s.items.nokia){sub('<i>Zsebi: „A telefont ne mutasd senkinek, tesó.”</i>',3);return;}
+  if(gave){dlg([{n:'Zsebi',t:'Tesó! Te vagy az, aki adott kétszázat szilveszterkor!'},{n:'Kicsi',t:'Találtunk valamit a hollókői úton, a kápolna alatt. Egy régi telefont. Fura. Néha magától rezeg.'},{n:'Zsebi',t:'Neked adjuk. Mi nem merjük megtartani.'}],()=>{s.items.nokia=1;lore('nokia');});}
+  else dlg([{n:'Zsebi',t:'Mit akarsz? Szilveszterkor nem adtál semmit.'},{n:'Kicsi',t:'Azt mondják, a hegyen van egy telefon, ami magától rezeg. De neked nem mondjuk meg, hol.'}]);}}
+/* ---- car ---- */
+function c2Car(){const s=C2S;if(!s.keys){sub('<i>Zárva. Az autókulcs otthon van, az előszobában.</i>',3);return;}if(!s.dest&&!(s.f.feri&&s.f.laci)){sub('<i>Még nem tudom, hová menjek. Kérdezd ki a szomszédokat, vagy nézz utána a gépen.</i>',4);return;}
+ const f=G.fr;f.lock=true;S.creak(0.15,0,1.4);fadeTo(1);s.drove=1;later(1.2,()=>driveStart());}
+function menuJournal(){let e=document.getElementById('jrnM');if(!e){e=document.createElement('div');e.id='jrnM';document.body.appendChild(e);e.addEventListener('mousedown',ev=>{if(ev.target===e||(ev.target.closest&&ev.target.closest('.jx'))){e.classList.add('hidden');S.sel();}});}
+ e.innerHTML=`<div class="mgbox jbox"><div class="mgT">${ic('glass')} NAPLÓ · ${Object.keys(REC.lore||{}).filter(k=>LOREALL.includes(k)).length}/${LOREALL.length}</div><div class="jwrap">${journalHTML()}</div><div class="mgb jx" style="margin-top:12px;cursor:pointer">BEZÁR</div></div>`;e.classList.remove('hidden');}
+
+/* ================= v20: DRIVE · HOLLÓKŐ QUARRY · ENDINGS ================= */
+const RD={built:false,P:[],lamps:[]};
+function triQ(geo,a,b,c,d,ua,ub,uc,ud,col){const n=[0,1,0];col=col||[1,1,1];geo.push(a,n,ua,col);geo.push(c,n,uc,col);geo.push(b,n,ub,col);geo.push(a,n,ua,col);geo.push(d,n,ud,col);geo.push(c,n,uc,col);}
+function roadBuild(){if(RD.built)return;const pb=BS,pg=GEO_MAX;BS='road';GEO_MAX=0;BG=undefined;const P=RD.P;let x=0,z=0,y=0,a=0;
+ for(let i=0;i<=420;i++){P.push([x,y,z,a]);a+=Math.sin(i*0.045)*0.034+Math.sin(i*0.013+1)*0.022;x+=Math.sin(a)*5;z+=Math.cos(a)*5;y+=0.11+Math.sin(i*0.05)*0.05;}
+ const road=g(),sh=g(),gr=g(),ln=g();const W=3.6;
+ for(let i=0;i<P.length-1;i++){const p=P[i],q=P[i+1],pa=[Math.cos(p[3]),-Math.sin(p[3])],qa=[Math.cos(q[3]),-Math.sin(q[3])];const L=(o,pt,pp,dy)=>[pt[0]+pp[0]*o,pt[1]+(dy||0),pt[2]+pp[1]*o];
+  triQ(road,L(-W,p,pa),L(W,p,pa),L(W,q,qa),L(-W,q,qa),[0,i*1.4],[2,i*1.4],[2,i*1.4+1.4],[0,i*1.4+1.4]);
+  if(i%3===0)triQ(ln,L(-0.08,p,pa,0.02),L(0.08,p,pa,0.02),L(0.08,q,qa,0.02),L(-0.08,q,qa,0.02),[0,0],[1,0],[1,1],[0,1]);
+  for(const s of [-1,1]){triQ(sh,L(s*W,p,pa),L(s*(W+1.2),p,pa,-0.1),L(s*(W+1.2),q,qa,-0.1),L(s*W,q,qa),[0,0],[1,0],[1,1],[0,1]);
+   triQ(gr,L(s*(W+1.2),p,pa,-0.1),L(s*40,p,pa,s>0?-9:7),L(s*40,q,qa,s>0?-9:7),L(s*(W+1.2),q,qa,-0.1),[0,i],[12,i],[12,i+1],[0,i+1]);}}
+ MO(road,T.asphalt,{tint:[0.8,0.8,0.84]});MO(ln,T.white,{tint:[0.9,0.9,0.85],emis:[0.15,0.15,0.12],decal:1});MO(sh,T.gravel,{tint:[0.7,0.68,0.62]});MO(gr,T.grass,{tint:[0.32,0.4,0.3]});
+ const tr=g(),posts=g();for(let i=2;i<P.length-2;i++){const p=P[i],pa=[Math.cos(p[3]),-Math.sin(p[3])];for(let k=0;k<2;k++){const s=Math.random()<0.5?-1:1,o=s*rnd(7,26),X=p[0]+pa[0]*o,Z=p[2]+pa[1]*o,Y=p[1]+(s>0?-9:7)*(Math.abs(o)-4.8)/35.2;const H=rnd(6,11),Wd=rnd(2.5,4);tr.quad([X-Wd/2,Y,Z],[Wd,0,0],[0,H,0],[0,0,-1],1,1);tr.quad([X,Y,Z-Wd/2],[0,0,Wd],[0,H,0],[-1,0,0],1,1);}
+  if(i%5===0)for(const s of [-1,1]){const X=p[0]+pa[0]*s*(W+0.6),Z=p[2]+pa[1]*s*(W+0.6);posts.box(X-0.06,p[1],Z-0.06,X+0.06,p[1]+0.9,Z+0.06,1);}}
+ MO(tr,T.pine);MO(posts,T.white,{tint:[0.9,0.9,0.9],emis:[0.25,0.22,0.15]});
+ const sp=P[150],sa=[Math.cos(sp[3]),-Math.sin(sp[3])];MO(g().box(sp[0]+sa[0]*4.8-0.05,sp[1],sp[2]+sa[1]*4.8-0.05,sp[0]+sa[0]*4.8+0.05,sp[1]+2.2,sp[2]+sa[1]*4.8+0.05,1),T.plastic,{tint:[1.2,1.2,1.2]});
+ MO(g().quad([sp[0]+sa[0]*4.2,sp[1]+1.6,sp[2]+sa[1]*4.2],[sa[0]*1.3,0,sa[1]*1.3],[0,0.65,0],[Math.sin(sp[3]),0,Math.cos(sp[3])],1,1),T.sign,{tint:[1,1,1]});
+ RD.fig=MO(figGeo(),T.hair,{tint:[0.06,0.06,0.07]});RD.figE=MO(g().box(-0.07,1.64,0.121,-0.03,1.67,0.135,1).box(0.03,1.64,0.121,0.07,1.67,0.135,1),T.white,{tint:[0,0,0],emis:[1.6,0.1,0.05]});RD.fig.visible=RD.figE.visible=false;
+ BS=pb;GEO_MAX=pg;RD.built=true;}
+FRS.road={scn:'road',loc:'HOLLÓKŐI ÚT',icon:'route',build:roadBuild,col:[],bounds:null,ground:()=>0,date:()=>'JAN 03 · 2027',
+ env(){const c=G.fr.car,th=c?c.fogK:1;return lampsEnv([],{fog:[0.1,0.105,0.125],amb:[0.13,0.135,0.16],fogD:0.042*th});},it:[]};
+function driveStart(){frStart('road',{chap:'c2',dark:1,gm:1050});const f=G.fr;f.loc='HOLLÓKŐI ÚT';f.obj='Hajts fel a Hollókői kőfejtőhöz.';f.lock=true;const P=RD.P;
+ f.car={i:0,x:P[1][0],z:P[1][2],y:P[1][1],h:P[1][3],v:0,steer:0,fogK:1,ev:{},hit:false,sh:0};$('#dash').classList.remove('hidden');showRoomUI(true);
+ cpSave('c2drive',{state:C2S});later(0.8,()=>sub('<i>Beindul a motor. A rádióban csak recsegés. <b>W</b>: gáz · <b>S</b>: fék · <b>A/D</b>: kormány</i>',6));}
+function frCarKey(e){}
+function frCarUpd(dt){const f=G.fr,c=f.car,P=RD.P;G.rt+=dt;G.gm+=dt/8;
+ const acc=(KEYS.KeyW||KEYS.ArrowUp)?7:0,br=(KEYS.KeyS||KEYS.ArrowDown)?14:0;const st=((KEYS.KeyA||KEYS.ArrowLeft)?1:0)-((KEYS.KeyD||KEYS.ArrowRight)?1:0);
+ c.steer+=(st*0.55-c.steer)*Math.min(1,dt*5);
+ if(acc)c.v=Math.min(16.5,c.v+acc*dt);if(br)c.v=c.v>0?Math.max(0,c.v-br*dt):Math.max(-3,c.v-3*dt);c.v-=c.v*0.12*dt;
+ c.h+=c.steer*c.v*0.055*dt;c.x+=Math.sin(c.h)*c.v*dt;c.z+=Math.cos(c.h)*c.v*dt;
+ let bi=c.i,bd=1e9;for(let k=Math.max(0,c.i-4);k<Math.min(P.length-1,c.i+8);k++){const d=Math.hypot(P[k][0]-c.x,P[k][2]-c.z);if(d<bd){bd=d;bi=k;}}c.i=bi;const p=P[bi],pa=[Math.cos(p[3]),-Math.sin(p[3])];const off=(c.x-p[0])*pa[0]+(c.z-p[2])*pa[1];
+ if(Math.abs(off)>3.4){c.v*=1-1.6*dt;c.sh=0.08;if(Math.random()<dt*6)S.grass(0.1,0);}else c.sh=0;if(Math.abs(off)>8){c.x-=pa[0]*Math.sign(off)*dt*6;c.z-=pa[1]*Math.sign(off)*dt*6;c.v*=0.9;}
+ const q=P[Math.min(P.length-1,bi+1)];c.y=lerp(c.y,p[1],Math.min(1,dt*6));
+ const shk=c.sh?rnd(-c.sh,c.sh):0;G.eye=[c.x+Math.sin(c.h)*0.2,c.y+1.18+shk+Math.sin(G.rt*14)*0.004*c.v/10,c.z+Math.cos(c.h)*0.2];c.lk=clamp((c.lk||0)+f.dyaw*0.0024,-1.2,1.2);c.lp=clamp((c.lp||0)-f.dpitch*0.0024,-0.5,0.4);f.dyaw=f.dpitch=0;if(!MB.r){c.lk*=1-Math.min(1,dt*0.8);c.lp*=1-Math.min(1,dt*0.8);}const tY=Math.PI-c.h+c.lk;G.yaw=tY;G.pitch=Math.atan2(q[1]-p[1],5)*0.6-0.04+c.lp;
+ const fl=0.95+Math.random()*0.05;G.spot={p:[G.eye[0],G.eye[1]-0.45,G.eye[2]],d:[Math.sin(c.h)*0.985,-0.1,Math.cos(c.h)*0.985],c:[3.4*fl,3.2*fl,2.6*fl],r:36};
+ if(Math.random()<dt*4)tone({f:60+c.v*4,dur:.12,g:.015+c.v*0.0012,type:'sawtooth',lp:220});
+ const pr=bi/(P.length-1),E=c.ev;$('#dashV').textContent=Math.round(Math.abs(c.v)*3.6);f.hudT-=dt;if(f.hudT<=0){f.hudT=0.25;frHud();}
+ if(pr>0.1&&!E.r1){E.r1=1;$('#dashR').textContent='RÁDIÓ: ……nincs……ott……';noise({f:900,dur:2.2,g:0.05});sub('<i>*A rádió recseg. Egy hang a zajban: „…nincs… ott…”*</i>',4);}
+ if(pr>0.16&&!E.r2){E.r2=1;$('#dashR').textContent='RÁDIÓ: — nincs adás —';}
+ if(pr>0.3)c.fogK=lerp(c.fogK,1.6,dt*0.3);
+ if(pr>0.42&&!E.f1){E.f1=1;const s=P[Math.min(P.length-1,bi+12)],sa=[Math.cos(s[3]),-Math.sin(s[3])];E.f1p=[s[0]+sa[0]*6,s[1],s[2]+sa[1]*6];RD.fig.visible=RD.figE.visible=true;RD.fig.model=RD.figE.model=M4.trs(E.f1p[0],E.f1p[1],E.f1p[2],Math.PI+s[3]);}
+ if(E.f1&&!E.f1d&&Math.hypot(E.f1p[0]-c.x,E.f1p[2]-c.z)<9){E.f1d=1;S.whoosh();setTimeout(()=>{RD.fig.visible=RD.figE.visible=false;},350);sub('<i>Valaki állt az út szélén. A visszapillantóban már nincs ott.</i>',4);}
+ if(pr>0.68&&!E.f2){E.f2=1;const s=P[Math.min(P.length-1,bi+9)];E.f2p=[s[0],s[1],s[2]];E.f2i=Math.min(P.length-1,bi+9);RD.fig.visible=RD.figE.visible=true;RD.fig.model=RD.figE.model=M4.trs(s[0],s[1],s[2],Math.PI+s[3]);S.sting(0.35);}
+ if(E.f2&&!E.f2d&&bi>E.f2i+2){E.f2d=1;RD.fig.visible=RD.figE.visible=false;sub('<i>Kikerülted. A visszapillantóban senki.</i>',3);}
+ if(E.f2&&!E.f2d){const d=Math.hypot(E.f2p[0]-c.x,E.f2p[2]-c.z);if(d<1.9&&Math.abs(c.v)>2.5){E.f2d=1;c.hit=true;RD.fig.visible=RD.figE.visible=false;c2Flash();S.bang(0.5,0);S.shriek(0.3,0);c.v*=0.3;later(1.2,()=>sub('<i>Átmentél rajta. Nincs semmi az úton. Semmi.</i>',4));}
+  else if(Math.abs(c.v)<0.8&&d<16){E.stopT=(E.stopT||0)+dt;if(E.stopT>1.4){E.f2d=1;RD.fig.visible=RD.figE.visible=false;S.whoosh();sub('<i>Megálltál. Az alak lassan oldalra lép, és beleolvad a ködbe.</i>',4);}}}
+ if(pr>0.975&&!E.end){E.end=1;c.v=0;if(!c.hit)ach('drive_clean');fadeTo(1);later(1.4,()=>{$('#dash').classList.add('hidden');hillStart();});}}
+/* ---- Hollókő quarry ---- */
+const HL={built:false,lamps:[]};
+function hillBuild(){if(HL.built)return;const pb=BS,pg=GEO_MAX;BS='hill';GEO_MAX=2;BG=undefined;
+ MO(g().quad([-60,0,-40],[120,0,0],[0,0,140],[0,1,0],40,46,[1,1,1],12,14),T.dirt,{tint:[0.55,0.52,0.48]});
+ MO(g().quad([-3,0.01,-10],[6,0,0],[0,0,44],[0,1,0],2,14,[1,1,1],2,8),T.gravel,{tint:[0.7,0.68,0.64],decal:1});
+ const R=T.stone,rt=[0.62,0.6,0.58];MO(g().box(46,0,24,52,13,76,1/3).box(16,0,72,52,14,78,1/3).box(16,0,18,46,6,22,1/3).box(-30,0,70,16,9,76,1/3),R,{tint:rt});
+ // mine entrance
+ MO(g().box(45.6,0,53,46.1,3.2,53.3,1).box(45.6,0,56.7,46.1,3.2,57,1).box(45.6,3.0,53,46.1,3.4,57,1),T.kwood,{tint:[0.4,0.3,0.2]});MO(g().quad([45.95,0,53.3],[0,0,3.4],[0,3,0],[-1,0,0],1,1),T.white,{tint:[0,0,0],decal:1});
+ const bars=g();for(let i=0;i<9;i++)bars.box(45.5,0,53.45+i*0.38,45.56,3.0,53.5+i*0.38,1);bars.box(45.5,1.4,53.3,45.56,1.48,56.8,1).box(45.5,2.7,53.3,45.56,2.78,56.8,1);HL.bars=MO(bars,T.rail,{tint:[0.45,0.3,0.22]});
+ MO(g().quad([45.4,1.7,57.2],[0,0,1.2],[0,0.6,0],[-1,0,0],1,1),T.note,{tint:[0.9,0.85,0.7],emis:[0.1,0.08,0.05]});
+ HL.collar=MO(g().box(45.44,0.98,54.92,45.5,1.08,55.14,1),T.white,{tint:[0.7,0.05,0.05],emis:[0.25,0.02,0.02]});
+ // chapel ruin
+ const ch=g();ch.box(-3.5,0,28,-3.1,3.2,36,1/2).box(3.1,0,28,3.5,2.6,36,1/2).box(-3.5,0,35.6,3.5,3.6,36,1/2).box(-3.5,0,28,-1,2.2,28.4,1/2).box(1,0,28,3.5,1.8,28.4,1/2);MO(ch,T.stone,{tint:[0.7,0.66,0.6]});
+ MO(g().box(-0.06,3.6,35.7,0.06,4.6,35.9,1).box(-0.35,4.15,35.7,0.35,4.27,35.9,1),T.kwood,{tint:[0.35,0.25,0.18]});MO(g().box(-0.9,0,34.6,0.9,0.95,35.5,1),T.stone,{tint:[0.6,0.58,0.55]});
+ HL.bag=MO(g().box(1.6,0,31.5,2.2,0.45,31.9,1),T.jacket,{tint:[0.22,0.3,0.2]});HL.nokia=MO(g().box(-0.15,0.95,34.9,0.08,0.99,35.15,1),T.white,{tint:[0.25,0.28,0.3],emis:[0.05,0.25,0.1]});
+ HL.candle=MO(g().box(0.4,0.95,35,0.5,1.07,35.1,1),T.white,{tint:[0.5,0.05,0.02],emis:[1,0.3,0.1]});
+ HL.car=MO(g().box(1.8,0.3,6,3.6,1.05,10.4,1).box(1.95,1.05,7.1,3.45,1.6,9.4,1),T.white,{tint:[0.32,0.4,0.36]});
+ MO(g().quad([17,0,24],[0,0,48],[0,1.6,0],[-1,0,0],48/0.25,6.4),T.wire,{tint:[0.6,0.6,0.62]});
+ wTrees({ox:0,L:100,lamps:[]},T.pine,34,10,40,-1,7,3);
+ HL.cre=MO(figGeo(),T.hair,{tint:[0.05,0.05,0.06]});HL.creE=MO(g().box(-0.07,1.64,0.121,-0.03,1.67,0.135,1).box(0.03,1.64,0.121,0.07,1.67,0.135,1),T.white,{tint:[0,0,0],emis:[1.6,0.1,0.05]});
+ HL.boy=MO(personGeo(false).box(-0.1,1.46,-0.11,0.1,1.76,0.11,4),T.white,{tint:[0.45,0.5,0.6],emis:[0.16,0.19,0.26]});HL.dog=MO(g().box(-0.2,0.25,-0.4,0.2,0.6,0.4,1).box(-0.12,0.5,0.35,0.12,0.75,0.6,1).box(-0.15,0,-0.3,0.15,0.3,0.3,1),T.fur,{tint:[0.08,0.08,0.08],emis:[0.2,0.22,0.28]});
+ [HL.cre,HL.creE,HL.boy,HL.dog].forEach(m=>m.visible=false);
+ HL.lamps.push({p:[0.45,1.3,35],c:[1,0.4,0.15],r:6},{p:[45,1.5,55],c:[0.7,0.1,0.06],r:7},{p:[2.7,1,11],c:[1.4,1.3,1.0],r:9});
+ BS=pb;GEO_MAX=pg;HL.built=true;}
+FRS.hill={scn:'hill',loc:'HOLLÓKŐI KŐFEJTŐ',icon:'route',build:hillBuild,bounds:[-28,-12,45.3,70],ground:()=>0,date:()=>'JAN 03 · 2027',
+ col:[[46,24,52,76],[16,72,52,78],[16,18,46,22],[-30,70,16,76],[-3.5,28,-3.1,36],[3.1,28,3.5,36],[-3.5,35.6,3.5,36],[-3.5,28,-1,28.4],[1,28,3.5,28.4],[-0.9,34.6,0.9,35.5],[1.8,6,3.6,10.4],[16.9,24,17.1,44],[16.9,49,17.1,72]],
+ env(){const k=0.7+Math.random()*0.3;HL.lamps[0].k=k;HL.candle.emis=[k,0.3*k,0.1*k];const g2=HL.good||0;return lampsEnv(HL.lamps,{fog:[lerp(0.085,0.4,g2),lerp(0.09,0.42,g2),lerp(0.11,0.48,g2)],amb:[lerp(0.11,0.4,g2),lerp(0.115,0.42,g2),lerp(0.14,0.48,g2)],fogD:lerp(0.04,0.025,g2)});},
+ items:()=>c2Items(),
+ meters(){const f=G.fr;return f.hasLamp?hudBar('flashlight','ELEM',HL.bat,'#d8c060'):'';},
+ upd(dt){const f=G.fr;if(!(f.lamp&&f.hasLamp))G.spot={p:[2.7,0.85,10.6],d:[-0.06,-0.03,1],c:[2.6,2.5,2.1],r:40};hillUpd(dt);},it:[]};
+FRS.hill.it=[
+ {b:[1.8,0,6,3.6,1.7,10.4],l:()=>G.fr.hasLamp?'Apa Suzukija':'Kesztyűtartó: zseblámpa',c:()=>{const f=G.fr;if(!f.hasLamp){f.hasLamp=true;f.lamp=true;S.pick();sub('<i>Apa zseblámpája a kesztyűtartóban. <b>F</b>: be/ki.</i>',4);}else sub('<i>Nem megyek el, amíg nem találom meg.</i>',3);}},
+ {b:[1.5,0,31.4,2.3,0.6,32],l:'Régi hátizsák',c:()=>{if(!C2S.items.naplo){C2S.items.naplo=1;S.pick();lore('naplo');dlg([{n:'Dani naplója',t:'„Dec. 31. A köd nem gonosz. Csak éhes. A kutyák érzik, ezért ugatnak.”'},{n:'Dani naplója',t:'„Ha egyszer valaki ezt olvassa: ne hagyd egyedül a kutyáidat szilveszterkor. És ha szólít, mondd ki a nevemet. Akkor tudni fogom, hogy valaki még emlékszik.”'}]);}else sub('<i>Átázott, üres hátizsák.</i>',2);}},
+ {b:[-0.3,0.9,34.8,0.2,1.05,35.25],l:'Egy régi telefon',c:()=>{C2S.items.nokia=1;HL.nokia.visible=false;S.pick();lore('nokia');sub('<i>Egy karcos, régi telefon. Elküldetlen SMS 2006.12.31. 23:58-ról: „anyu, megvan fecske. jövök haza. itt valaki áll a ködben”</i>',7);},cond:()=>!C2S.items.nokia},
+ {b:[45.2,0.6,54.5,45.7,1.3,55.5],l:'Vörös nyakörv',c:()=>{C2S.items.nyakorv=1;HL.collar.visible=false;S.pick();lore('nyakorv');sub('<i>FECSKE · HÁRSFA U. 12. Valahol a tárna mélyén mintha egy kutya nyüszítene.</i>',6);hillAwake();},cond:()=>!C2S.items.nyakorv},
+ {b:[44.8,0,53,45.6,3.2,57],l:()=>C2S.items.nyakorv?'Szólítani a tárnába':'A tárna rácsa',c:()=>C2S.items.nyakorv?hillFinal():sub('<i>Rozsdás rács, mögötte koromsötét. A rácson valami vörös akadt fenn.</i>',4)},
+ {b:[45.3,1.6,57.1,45.6,2.4,58.5],l:'Tábla',c:()=>sub('<i>„HOLLÓKŐI TÁRNA · 1958 · BELÉPNI TILOS”. Alatta hét név, és valaki filccel odaírta: DANI.</i>',6)}];
+function hillStart(fromCP){frStart('hill',{chap:'c2',x:1,z:12.6,yaw:Math.PI,dark:1,gm:1080,hasLamp:false});const f=G.fr;HL.bat=100;HL.cr={st:'off',x:0,z:60,t:rnd(70,95),fl:0};HL.good=0;
+ HL.nokia.visible=!C2S.items.nokia;HL.collar.visible=!C2S.items.nyakorv;[HL.cre,HL.creE,HL.boy,HL.dog].forEach(m=>m.visible=false);f.loc='HOLLÓKŐI KŐFEJTŐ';f.obj='Keresd meg Danit és Fecskét. A kápolnarom előtted, a kőfejtő jobbra, a tárna a sziklafalban.';
+ cpSave('c2hill',{state:C2S});later(0.6,()=>sub('<i>A kőfejtő. Az autó lámpája egy kápolnarom falát világítja meg. Fent a sziklafalban egy ráccsal lezárt, fekete nyílás.</i>',6));}
+function hillAwake(){const c=HL.cr;if(c.st==='off'){c.st='stalk';c.t=0;const a=G.fr.yaw+Math.PI;c.x=G.fr.x+Math.sin(a)*16;c.z=G.fr.z-Math.cos(a)*16;S.growl(0.25,0);sub('<i>*Mögötted megreccsen a kavics.*</i>',3);}}
+function hillUpd(dt){const f=G.fr,c=HL.cr;if(f.lamp&&f.hasLamp){HL.bat=Math.max(0,HL.bat-dt*(REC.story.d31&&REC.story.d31.elem?0.25:0.4));if(HL.bat<=0){f.lamp=false;sub('<i>Lemerült a lámpa.</i>',3);}}
+ if(c.st==='off'){c.t-=dt;if(c.t<=0)hillAwake();return;}if(c.st==='final'||c.st==='gone')return;
+ const dx=f.x-c.x,dz=f.z-c.z,d=Math.hypot(dx,dz);const toC=Math.atan2(c.x-f.x,-(c.z-f.z)),lit=f.lamp&&f.hasLamp&&Math.abs(angDiff(toC,f.yaw))<0.32&&d<15&&!G.mg;
+ if(c.st==='stalk'){if(lit){c.st='flee';c.fl=3.5;S.shriek(0.2,panOf([c.x,0,c.z]));}else{const sp=1.25*(SET.diff===2?1.25:1);c.x+=dx/d*sp*dt;c.z+=dz/d*sp*dt;if(d<1.3&&!G.mg)jumpscare('creature');if(Math.random()<dt*0.5)S.step(clamp(4/d,0.03,0.3),panOf([c.x,0,c.z]));}}
+ else if(c.st==='flee'){c.fl-=dt;c.x-=dx/d*4*dt;c.z-=dz/d*4*dt;if(c.fl<=0){c.st='stalk';const a=f.yaw+Math.PI+rnd(-0.8,0.8);c.x=f.x+Math.sin(a)*15;c.z=f.z-Math.cos(a)*15;}}
+ c.x=clamp(c.x,-27,44);c.z=clamp(c.z,-11,69);const tw=SET.jsmode!=='reduced'&&Math.random()<0.06?rnd(-0.08,0.08):0;HL.cre.visible=HL.creE.visible=true;HL.cre.model=HL.creE.model=M4.trs(c.x+tw,0,c.z,Math.atan2(dx,dz)+tw*5);HL.creE.emis=lit?[2.6,0.25,0.12]:[1.3,0.1,0.05];
+ G.tension=Math.max(G.tension||0,clamp(1-d/20,0,1));}
+function hillFinal(){const f=G.fr,c=HL.cr;c.st='final';f.lock=true;HL.cre.visible=HL.creE.visible=true;HL.cre.model=HL.creE.model=M4.trs(45.8,0,55,-Math.PI/2);frLook(45.8,55,1.6,1.2);S.growl(0.4,0);
+ const knowName=!!REC.lore.cikk,msg=!!REC.lore.marika,phone=!!C2S.items.nokia;
+ const opts=[];if(knowName)opts.push({l:'„Dani! Varga Dani! Megtaláltam Fecskét. Anyukád hazavár.”',f:()=>c2End(msg&&phone?'good':'half')});
+ opts.push({l:'„Ki vagy te?”',f:()=>c2End('bad')},{l:'„Hagyj békén! Menj vissza a ködbe!”',f:()=>c2End('bad')});
+ later(1.4,()=>dlg([{n:'',t:'<i>A rács mögött, a ködben ott áll. A vörös szemek nem pislognak. A tárna mélyéről halk nyüszítés hallatszik.</i>'},{n:'???',t:'<i>…nincs… ott…</i>',opts}]));}
+function c2End(kind){const f=G.fr;if(kind==='good'){const secret=LOREALL.every(i=>REC.lore[i]);
+  S.whimper(0.3,0);HL.cre.visible=HL.creE.visible=false;HL.boy.visible=HL.dog.visible=true;HL.boy.model=M4.trs(45.8,0,55.4,-Math.PI/2);HL.dog.model=M4.trs(45.8,0,54.5,-Math.PI/2);
+  sub('<i>A köd megremeg. A vörös szemek kialszanak. Egy fiú áll a rács mögött, mellette egy fekete kutya.</i>',6);
+  later(6,()=>dlg([{n:'Dani',t:'…Anyu vár?'},{n:'Te',t:'Minden szilveszterkor. Azt üzeni, nem haragszik.'},{n:'Dani',t:'Mondd meg dzsoninak, hogy nem haragszom rá. És… vigyázz a kutyáidra.'},{n:'',t:'<i>Fecske ugat egyet. A fiú megfordul, és a kutyával együtt besétál a tárna fényébe. A köd lassan felszáll a hegyről.</i>'}],()=>{
+   HL.good=0.001;const iv=setInterval(()=>{HL.good=Math.min(1,(HL.good||0)+0.02);if(HL.good>=1)clearInterval(iv);},60);later(1.5,()=>{HL.boy.visible=HL.dog.visible=false;});ach('c2_good');if(secret)ach('c2_secret');REC.c2done=Math.max(REC.c2done||0,secret?3:2);saveRec();
+   later(5,()=>{fadeTo(1);});later(7,()=>showWin('c2',secret?'FECSKE':'HAZAVÁRUNK','2027. JANUÁR 3. · HOLLÓKŐ',`Másnap elvitted a régi telefont Marika néninek. Sokáig nem szólt semmit. Aztán megölelt.<br>Laci aznap este nem durrogtatott.<br><br><i>A szerveren megjelent egy utolsó sor: „nincs_ott kilépett.”</i>${secret?'<br><br><b>Éjjel Marika néni telefonja rezegni kezdett. Egy üzenet egy 2006-os számról: „anyu, megvan fecske. köszönöm, hogy vártál.”</b>':''}<br><br>Idő: ${fmtTime(G.rt)}`));}));}
+ else if(kind==='half'){sub('<i>A szemek megrebbennek. Mintha… hallaná. Aztán a köd újra összezárul.</i>',5);later(3,()=>dlg([{n:'???',t:'<i>…anyu… nem… hiszi… nincs ott…</i>'},{n:'',t:'<i>Valami hiányzik. Valami, amit csak az anyja mondhat el neki. Vagy amit ő maga írt meg, és sosem küldött el.</i>'}],()=>{REC.c2done=Math.max(REC.c2done||0,1);saveRec();jumpscare('creature');}));}
+ else{sub('<i>A rács hangos csattanással kivágódik.</i>',3);S.bang(0.5,0);later(1.2,()=>{ach('c2_bad');REC.c2done=Math.max(REC.c2done||0,1);saveRec();jumpscare('creature');});G.c2bad=1;}}
+function c2Flash(){let e=document.getElementById('c2fl');if(!e){e=document.createElement('div');e.id='c2fl';document.body.appendChild(e);}e.style.transition='none';e.style.opacity=0.9;void e.offsetWidth;e.style.transition='opacity .9s';e.style.opacity=0;}
+
 /* ================= LOOP ================= */
 let last=performance.now(),fpsN=0,fpsT=0;
 function frame(now){
  const dt=Math.min(0.05,(now-last)/1000);last=now;timeAcc+=dt;
  if(G.mode!=='h1')h1Idle();
- if(G.state==='play'){const gdt=DEV.fast?dt*4:dt;if(G.mode==='n1')n1Upd(gdt);else if(G.mode==='n3')n3Upd(gdt);else if(G.mode==='ep')epUpd(gdt);else if(G.mode==='n4')n4Upd(gdt);else if(G.mode==='h1')h1Upd(gdt);else updPlay(gdt);tqUpd();}
+ if(G.state==='play'){const gdt=DEV.fast?dt*4:dt;if(G.mode==='n1')n1Upd(gdt);else if(G.mode==='n3')n3Upd(gdt);else if(G.mode==='ep')epUpd(gdt);else if(G.mode==='n4')n4Upd(gdt);else if(G.mode==='h1')h1Upd(gdt);else if(G.mode==='fr')frUpd(gdt);else updPlay(gdt);tqUpd();}
  else if(G.state==='js'){G.jsT+=dt;drawJS(G.jsT,G.jsType);fwUpd(dt);if(G.jsT>(G.jsDur||1.9))gameOver();}
  else if(G.state==='ending'){updEnding(dt);fwUpd(dt);dogsUpd(dt);}
  else if(G.state==='menu'||G.state==='splash'){G.yawT=G.yaw=timeAcc*0.055;G.dark=1;menuMusic(dt);fwUpd(dt);const pu=0.55+0.45*Math.sin(timeAcc*1.7);EMBER.emis=[1.4*pu,0.35*pu,0.05];}
@@ -3872,7 +4455,7 @@ function frame(now){
   if(SHEET){const sw=Math.sin(timeAcc*0.9)*0.25+Math.sin(timeAcc*2.3)*0.06;SHEET.model=M4.mul(M4.trs(-3.15,1.85,10.22,0),M4.rx(sw));}
   const pw=G.mode==='n4'?0:1;if(TVWIN){const f=pw*(0.5+0.5*Math.sin(timeAcc*7)*Math.sin(timeAcc*2.1));TVWIN.emis=[0.25*f,0.35*f,0.8*f];}if(YBULB)YBULB.emis=[1.0*pw,0.62*pw,0.28*pw];if(NWIN)NWIN.emis=[1.0*pw,0.78*pw,0.38*pw];}
  sparkUpd(dt);curUpd();
- if(G.mode==='n2'||G.mode==='n4'||G.state==='menu'||G.state==='splash')updCam(dt);
+ if((G.mode==='n2'&&!G.mid)||G.mode==='n4'||G.state==='menu'||G.state==='splash')updCam(dt);
  scrT-=dt;if(scrT<=0){scrT=0.25;drawScreens();}
  render();
  fpsN++;fpsT+=dt;if(fpsT>=0.5){if(SET.fps)$('#fps').textContent=Math.round(fpsN/fpsT)+' FPS · '+FB.w+'×'+FB.h;fpsN=0;fpsT=0;}
