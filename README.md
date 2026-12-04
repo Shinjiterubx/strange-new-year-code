@@ -102,12 +102,6 @@ Nincs telepítés és nincs build.
 2. Nyisd meg egy modern böngészőben (Chrome, Edge vagy Firefox).
 3. Kattints bele, és tegyél fel fejhallgatót. 🎧
 
-**GitHub Pages:**
-1. A repó *Settings → Pages* menüjében válaszd a `main` ágat és a `/ (root)` mappát.
-2. A játék elérhető lesz a `https://<felhasználónév>.github.io/<repó>/` címen.
-
-> Ha beágyazott előnézetben (pl. iframe) az egér rögzítése nem engedélyezett, a játék a képernyő szélén forduló kamerára vált.
-
 ### Irányítás
 
 | Rész | Irányítás |
